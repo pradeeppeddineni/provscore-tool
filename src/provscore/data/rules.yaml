@@ -1,0 +1,514 @@
+catalog_version: '1'
+feature_params:
+  text:
+    tools_regex: (?i)\b(claude|anthropic|copilot|cursor|codex|chatgpt|openai|gpt|devin|openhands|gemini|jules|llm|aider|cline|windsurf|agent)\b
+    trailer_regex: (?im)^\s*(co-authored-by|signed-off-by|assisted-by|generated-by|change-id|reviewed-by)\s*:.*$
+    ai_words:
+    - additionally
+    - align with
+    - bolster
+    - crucial
+    - deep dive
+    - delve
+    - enduring
+    - enhance
+    - garner
+    - interplay
+    - intricate
+    - intricacies
+    - landscape
+    - meticulous
+    - pivotal
+    - quietly
+    - robust
+    - showcase
+    - tapestry
+    - testament
+    - underscore
+    - valuable
+    - vibrant
+    - seamless
+    - streamline
+    - comprehensive
+    - leverage
+    - ensure
+    - ensures
+    - ensuring
+    - facilitate
+    - utilize
+    - notably
+    - furthermore
+    - moreover
+    - significantly
+  patch:
+    night_local_hour_lt: 6
+    gap_fast_s: 60
+    gap_medium_s: 300
+    after_open_grace_s: 60
+  review:
+    fast_reply_s: 120
+  gql:
+    rewritten_gap_s: 60
+    after_open_grace_s: 60
+  branch:
+    agent_prefixes:
+    - codex
+    - copilot
+    - claude
+    - cursor
+    - devin
+    - jules
+    - openhands
+    - sweep
+    - aider
+    - gemini
+    - amp
+    - factory
+    - droid
+    - windsurf
+    - cline
+    - kiro
+    - opencode
+    - codegen
+    - tembo
+    - charlie
+    - mentat
+    fresh_fork_days: 1.0
+clean:
+  html_comment: <!--.*?-->
+  checkbox_line: ^\s*(?:[-*+]|\d+\.)?\s*\[\s*[xX ]?\s*\]
+  trace_patterns:
+  - co-authored-by:[^\n]*(claude|anthropic)|noreply@anthropic\.com|generated with \[?claude code
+  - co-authored-by:[^\n]*copilot|198982749\+copilot
+  - chatgpt\.com/codex|co-authored-by:[^\n]*codex
+  - cursoragent@cursor\.com|co-authored-by:[^\n]*cursor|cursor\.com/(background-agent|agents)|open in cursor
+  - app\.devin\.ai|devin-ai-integration
+  - openhands@all-hands\.dev|co-authored-by:[^\n]*openhands
+  - co-authored-by:[^\n]*(gemini|jules)|jules\.google
+  disc_yes: assisted-by:|generated-by:|\bAI[- ]assisted\b|\bAI[- ]generated\b|written (primarily |mostly |partly )?(by|with)
+    (claude|codex|cursor|copilot|chatgpt|gemini|an? (ai|llm|agent))|(used|using|with the help of|help from) (claude|copilot|cursor|chatgpt|codex|gemini|an?
+    (ai|llm))|ai (disclosure|usage|use|assistance)\s*[:\-]|^\s*from (claude( code)?|codex|cursor|devin|openhands|gemini|copilot)\s*$|this
+    (pr|pull request) was (created|written|generated) (with|by) (ai|claude|codex)
+  footer: generated with \[?claude code|co-authored-by:|cursor\.com/(background-agent|agents)|open in cursor|chatgpt\.com/codex|app\.devin\.ai
+  tools: \b(claude|anthropic|copilot|cursor|codex|chatgpt|openai|gpt-?\d|devin|openhands|gemini|jules|llm|ai[- ]?(assisted|generated|agent|tool)|coding
+    agent|vibe[- ]?cod)
+  aihead: (?i)^\s*(#{1,6}|\*\*)\s*[^\n]*\b(ai|llm|genai|generative|copilot|claude|agent|automation)\b
+  field: '(?i)^\s*(?:[-*+]\s*)?\**[^:\n]{0,40}\b(ai|llm|model|tool\(s\)|tools?|client|harness|agent|autonomy|involvement|provider|trajectory|prompt|session)\b[^:\n]{0,30}\**\s*:'
+trace_body_regex: (?i)(generated with \[?(claude code|codex|cursor|copilot|gemini|aider|opencode|amp)|🤖 generated with|co-authored-by:\s*(claude|copilot|cursor|codex|gemini|devin|openhands|aider)|made
+  with cursor|\bcodex task\b|chatgpt\.com/codex/tasks|claude\.ai/code/session|app\.devin\.ai/|devin\.ai/review|cursor\.com/agents/|written
+  by devin)
+declaration:
+  yes_box:
+  - - y_used
+    - ai assistance was used
+  - - y_haveused
+    - i have used ai tools
+  - - y_did
+    - i \**did\** use ai
+  - - y_assisted
+    - ^\**ai[- ]assisted\**\s*(\(|$|:)
+  - - y_full
+    - fully ai[- ]generated
+  - - y_partial
+    - partially ai[- ]assisted
+  - - y_agentint
+    - i used an ai agent
+  - - y_consulted
+    - i consulted one or more coding ais
+  - - y_editor
+    - i used llm features of my editor
+  - - y_iamagent
+    - i am an agent or i got an agent
+  - - y_light
+    - ^\**light\**\s*[:—-]\s*ai provided
+  - - y_autonomous
+    - authored and submitted by an ai agent
+  - - y_generated
+    - ^(this pr|this change|code) (was|is) (generated|written) (with|by|using) (ai|an ai|llm|claude|copilot|cursor)
+  - - y_yesused
+    - ^yes,? (i|we) used (ai|an? llm|claude|copilot|cursor|chatgpt)
+  - - y_moderate
+    - ^\**(moderate|heavy|significant|substantial)\**\s*[:—-]\s*ai
+  no_box:
+  - &id001
+    - n_descr
+    - used to write this pull request description
+  - - n_notused
+    - i have not used any ai
+  - - n_didnot
+    - i \**did not\** use ai
+  - - n_human
+    - i am a human and didn'?t use any ai
+  - - n_none
+    - ^\**none\**\s*[:—-]\s*no (material )?ai
+  - - n_nopart
+    - no part of this (submission|pr|contribution) is (llm|ai)[- ]generated
+  - - n_nosubst
+    - ^no (substantial )?ai assistance (was )?used
+  - - n_notwritten
+    - not written by an llm or code agent
+  - - n_noai
+    - ^(no ai( tools)? (was|were)? ?used|i did not use (any )?ai|this pr (was|is) written without ai|no llm)
+  - *id001
+  - - n_noaigen
+    - ^this pr does not contain (any )?ai[- ]generated
+  field: ^\s*(?:[-*+]\s*)?\**(ai[- ]?(assistance|disclosure|usage|tools?( used)?|involvement|use|generated)|ai[- ]tools? ?/
+    ?llms that were used are|ai provider/model|llm usage|generative ai|used ai\??|was ai used\??|ai was used|ai tools? used)\**\s*[:?]\**\s*(.*)$
+  noval: ^(none|no|n/?a|nope|not used|no ai|nothing|0|false|no,.*|none\b.*|not applicable)\.?$
+  tools: \b(claude|copilot|cursor|chatgpt|gpt|codex|gemini|devin|windsurf|aider|cline|llm|ai|opus|sonnet|agent|yes|codeium|tabnine|qwen|deepseek|kiro|junie|amp|zed)\b
+  use: (?i)(\b(claude( code)?|codex|copilot|cursor|chatgpt|gemini|devin|windsurf|aider|cline)\b[^\n]{0,40}\b(helped|wrote|generated|assisted|drafted|implemented|was
+    used|used)|\b(used|using|with the help of|assisted by|generated (with|by)|written (with|by))\b[^\n]{0,25}\b(claude|codex|copilot|cursor|chatgpt|gemini|an?
+    (llm|ai)|ai tools?)\b|^\s*ai was used)
+live_unavailable:
+- ap_baseline_days
+- ap_burst_days
+- ap_cp_gain
+- ap_day_prs
+- ap_day_repos
+- ap_hour_entropy
+- ap_max_repos_day
+- ap_pr_per_active_day
+- ap_rate_ratio
+patch_columns:
+- pt_add
+- pt_add_per_commit
+- pt_after_open
+- pt_body_lines
+- pt_files
+- pt_files_per_commit
+- pt_first_to_open_min
+- pt_gap_lt300
+- pt_gap_lt60
+- pt_gap_med_s
+- pt_gap_min_s
+- pt_hour_spread
+- pt_last_to_open_min
+- pt_lines_per_min
+- pt_local_hour
+- pt_n
+- pt_night
+- pt_span_min
+- pt_subj_len
+- pt_tz
+- pt_tz0
+signal_names:
+  T1:
+    name: Em dash rate in body
+    view: text
+    column: tx_emdash_rate
+  T2:
+    name: '"## Summary" heading'
+    view: text
+    column: tx_h2_summary
+  T3:
+    name: '"## Test plan"/Testing heading'
+    view: text
+    column: tx_h2_testplan
+  T4:
+    name: '"Root cause" heading'
+    view: text
+    column: tx_h_rootcause
+  T5:
+    name: Bold lead-in bullets ("**Fix:** ...")
+    view: text
+    column: tx_bold_lead
+  T6:
+    name: Curly quotes
+    view: text
+    column: tx_curly_quote
+  T7:
+    name: Arrow characters (->, →)
+    view: text
+    column: tx_arrow_rate
+  T8:
+    name: '"not X but Y" construction'
+    view: text
+    column: tx_not_x_but_y
+  T9:
+    name: Number of headings
+    view: text
+    column: tx_n_headings
+  T10:
+    name: Inline code density
+    view: text
+    column: tx_code_inline
+  T11:
+    name: LLM-favoured words (delve, comprehensive, ...)
+    view: text
+    column: tx_aiword_rate
+  T12:
+    name: En dash rate
+    view: text
+    column: tx_endash_rate
+  T13:
+    name: Emoji rate
+    view: text
+    column: tx_emoji_rate
+  T14:
+    name: Emoji in headings
+    view: text
+    column: tx_emoji_heading
+  T15:
+    name: Share of bullet lines
+    view: text
+    column: tx_bullet_frac
+  T16:
+    name: Bold text rate
+    view: text
+    column: tx_bold_rate
+  T17:
+    name: Fenced code blocks
+    view: text
+    column: tx_code_blocks
+  T18:
+    name: Checkbox lines left after stripping
+    view: text
+    column: tx_checkbox
+  T19:
+    name: Links
+    view: text
+    column: tx_links
+  T20:
+    name: Issue references
+    view: text
+    column: tx_issue_refs
+  T21:
+    name: File paths mentioned
+    view: text
+    column: tx_file_paths
+  T22:
+    name: Mean sentence length
+    view: text
+    column: tx_sent_mean
+  T23:
+    name: Sentence-length spread
+    view: text
+    column: tx_sent_sd
+  T24:
+    name: Burstiness of sentence length
+    view: text
+    column: tx_burst
+  T25:
+    name: Lines ending with colon
+    view: text
+    column: tx_colon_lines
+  T26:
+    name: Body length
+    view: text
+    column: tx_len_chars
+  T27:
+    name: Body line count
+    view: text
+    column: tx_n_lines
+  T28:
+    name: Title length
+    view: text
+    column: tx_title_len
+  T29:
+    name: Conventional-commit title (feat:, fix:)
+    view: text
+    column: tx_title_conv
+  T30:
+    name: Capitalised title
+    view: text
+    column: tx_title_cap
+  T31:
+    name: Title ends with period
+    view: text
+    column: tx_title_period
+  T32:
+    name: Non-ASCII share
+    view: text
+    column: tx_nonascii
+  T33:
+    name: First person "I"
+    view: text
+    column: tx_first_person
+  T34:
+    name: '"we" rate'
+    view: text
+    column: tx_we_rate
+  T35:
+    name: Lower-case sentence starts
+    view: text
+    column: tx_lowercase_start
+  T36:
+    name: Typo proxy
+    view: text
+    column: tx_typo_proxy
+  T37:
+    name: Exclamation marks
+    view: text
+    column: tx_exclaim
+  T38:
+    name: Questions
+    view: text
+    column: tx_question
+  T39:
+    name: Empty body
+    view: text
+    column: tx_empty_body
+  P7:
+    name: Commit timezone is UTC (+0000)
+    view: process
+    column: pt_tz0
+  P8:
+    name: Minimum gap between commits
+    view: process
+    column: pt_gap_min_s
+  P9:
+    name: Commits <60 s apart
+    view: process
+    column: pt_gap_lt60
+  P10:
+    name: Commits <5 min apart
+    view: process
+    column: pt_gap_lt300
+  P11:
+    name: Median inter-commit gap
+    view: process
+    column: pt_gap_med_s
+  P12:
+    name: First commit -> PR open time
+    view: process
+    column: pt_first_to_open_min
+  P13:
+    name: Last commit -> PR open time
+    view: process
+    column: pt_last_to_open_min
+  P14:
+    name: Commit time span
+    view: process
+    column: pt_span_min
+  P15:
+    name: Commits after open
+    view: process
+    column: pt_after_open
+  P16:
+    name: Lines written per minute
+    view: process
+    column: pt_lines_per_min
+  P17:
+    name: Files per commit
+    view: process
+    column: pt_files_per_commit
+  P18:
+    name: Lines per commit
+    view: process
+    column: pt_add_per_commit
+  P19:
+    name: Local-night commits
+    view: process
+    column: pt_night
+  P20:
+    name: Local commit hour
+    view: process
+    column: pt_local_hour
+  P21:
+    name: Spread of commit hours
+    view: process
+    column: pt_hour_spread
+  P26:
+    name: Authored vs committed date gap (rebases/amend)
+    view: process
+    column: gq_auth_commit_gap_med_s
+  P27:
+    name: Opened as draft / ready-for-review flips
+    view: process
+    column: gq_draft_flips
+  P28:
+    name: Bot reviewer present (Copilot/CodeRabbit)
+    view: process
+    column: gq_bot_reviewed
+  A6:
+    name: No association
+    view: process
+    column: as_NONE
+  A7:
+    name: Member
+    view: process
+    column: as_MEMBER
+  A8:
+    name: Prior contributor
+    view: process
+    column: as_CONTRIBUTOR
+  A9:
+    name: Account age at PR (GraphQL createdAt)
+    view: process
+    column: gq_account_age_days
+  P32:
+    name: Share of commits rewritten (committed >60 s after authored)
+    view: process
+    column: gq_frac_rewritten
+  P33:
+    name: First authored commit -> PR open (GraphQL)
+    view: process
+    column: gq_first_commit_to_open_min
+  P34:
+    name: Authored commit span (GraphQL)
+    view: process
+    column: gq_commit_span_min
+  P35:
+    name: Commits added after open
+    view: process
+    column: gq_commits_after_open
+  P36:
+    name: Commits (GraphQL)
+    view: process
+    column: gq_n_commits
+  P37:
+    name: Force-push events (GraphQL timeline)
+    view: process
+    column: gq_force_push
+  P38:
+    name: Opened as draft then marked ready
+    view: process
+    column: gq_ready_for_review
+  P39:
+    name: Author comments/reviews
+    view: process
+    column: gq_n_author_msgs
+  P40:
+    name: Human non-author comments/reviews
+    view: process
+    column: gq_n_other_msgs
+  P41:
+    name: Author reply latency to human review (GraphQL)
+    view: process
+    column: gq_reply_med_s
+  P42:
+    name: Share of author replies <2 min (GraphQL)
+    view: process
+    column: gq_reply_lt120
+  A21:
+    name: Repo owner
+    view: process
+    column: as_OWNER
+  A22:
+    name: Collaborator
+    view: process
+    column: as_COLLABORATOR
+  P49:
+    name: Commits in patch
+    view: process
+    column: pt_n
+  P50:
+    name: Lines added (patch)
+    view: process
+    column: pt_add
+  P51:
+    name: Files touched (patch)
+    view: process
+    column: pt_files
+  P52:
+    name: Median commit UTC offset
+    view: process
+    column: pt_tz
+  P53:
+    name: Commit subject length (patch)
+    view: process
+    column: pt_subj_len
+  P54:
+    name: Commit body lines (patch)
+    view: process
+    column: pt_body_lines

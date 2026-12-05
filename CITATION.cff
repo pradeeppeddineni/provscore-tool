@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "provscore: an explainable score for AI involvement in GitHub pull requests"
+type: software
+authors:
+  - family-names: Peddineni
+    given-names: Pradeep
+    email: Pradeep.peddineni@gmail.com
+license: Apache-2.0
+version: 0.1.1
+repository-code: "https://github.com/pradeeppeddineni/provscore-tool"
+keywords:
+  - github
+  - pull requests
+  - AI detection
+  - scorecard
+  - explainable

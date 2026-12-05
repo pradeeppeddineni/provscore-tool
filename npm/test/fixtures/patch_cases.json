@@ -1,0 +1,2112 @@
+[
+{
+"text": "From 0c5c7fd0a6a3a4506513270e269e0d37f2a74de4 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/2] Fix the thing\n\nBody line\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\nFrom 1738f7d93d9c172411e20b8f6b0d549b6f03675a Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 05-Mar-2026 10:00:00 +0100\nSubject: [PATCH 2/2] Fix the thing\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+++not\n+added\n-removed\n+added\n---not\n-removed\n ctx\n+++not\n-removed\n---not\n+added\n---not\n ctx\n---not\n-removed\n+added\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 1,
+"dele": 0
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 5
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 2,
+"pt_add": 5,
+"pt_files": 2,
+"pt_tz0": 0.5,
+"pt_tz": 0.5,
+"pt_local_hour": 5.0,
+"pt_night": 0.5,
+"pt_span_min": 91260.0,
+"pt_gap_med_s": 5475600.0,
+"pt_gap_min_s": 5475600.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": -1440.0,
+"pt_last_to_open_min": -92700.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 5.478791597725206e-05,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.5,
+"pt_subj_len": 13.0,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From b64ce4228c38fb2918f135d25f557203301850c5 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/5] Fix the thing\n\n indented\nCo-authored-by: Claude\nCo-authored-by: Claude\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+++not\n ctx\n ctx\n-removed\n-removed\n-removed\n+added\n---not\n ctx\n---not\n+++not\n ctx\n+++not\nFrom 1e398f1012bd4acefaecbd389be4bcfc49b64a08 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 2/5] feat: add élément 🚀\n\n indented\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n---not\n---not\n ctx\n ctx\n ctx\n---not\n+++not\n---not\n+++not\n+added\n+added\nFrom aa05e11ab2715945795e8229451abd81f1d69ed6 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 3/5] xxxxxxxxxxxxxxxx\n\nCo-authored-by: Claude\n\nCo-authored-by: Claude\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\nFrom 9c6539382b0537e65affb2297631a992f0ce5835 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 4/5] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+++not\n+++not\n+++not\nFrom 8ca8181166d2287672fdf2022a96fb1a14a0f9e7 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 5/5] \n\n\nCo-authored-by: Claude\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n+added\n-removed\n-removed\n-removed\n-removed\n+added\n+++not\n---not\n-removed\n ctx\n ctx\n+added\n-removed\n+++not\n---not\n ctx\n---not\n---not\n ctx\n-removed\n---not\n---not\n+added\n+++not\n---not\n+++not\n+++not\n+++not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 3
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 0
+},
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 16,
+"body_lines": 2,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 1
+},
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 4,
+"dele": 10
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 5,
+"pt_add": 9,
+"pt_files": 5,
+"pt_tz0": 0.6,
+"pt_tz": 0.0,
+"pt_local_hour": 0.0,
+"pt_night": 0.6,
+"pt_span_min": 91950.0,
+"pt_gap_med_s": 18900.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.25,
+"pt_gap_lt300": 0.25,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": 91770.0,
+"pt_last_to_open_min": -180.0,
+"pt_after_open": 0.2,
+"pt_lines_per_min": 9.787821774640842e-05,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 1.8,
+"pt_subj_len": 12.2,
+"pt_body_lines": 1.4
+}
+},
+{
+"text": "-- \n2.40.0\n",
+"commits": [],
+"created": 1772712000.0,
+"features": {
+"pt_n": 0,
+"pt_add": 0,
+"pt_files": 0
+}
+},
+{
+"text": "From fc132d0d113db17d30cbc97d0fef792866836886 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 1/5] feat: add élément 🚀\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+added\n+added\n+added\n---not\n-removed\n---not\n+added\n ctx\n---not\nFrom 9d33a01c353c631cdfd43f371200339d068739fa Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 2/5] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+++not\n+++not\nFrom 24e4e25a15fc899e4fd58dbe7bdc968b7afb2c68 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 3/5] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n-removed\n---not\n ctx\n-removed\n---not\n+added\n---not\n ctx\n+added\n ctx\n---not\n ctx\n-removed\n ctx\n-removed\nFrom 5464ecc280b0c08bc77024208aa4248c8857f9a4 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 26 10:00:00 GMT\nSubject: [PATCH 4/5] feat: add élément 🚀\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n---not\n+++not\n ctx\n+added\n+added\n ctx\n+++not\n ctx\n-removed\n---not\n ctx\n+++not\n ctx\n ctx\n+added\n-removed\n+added\n-removed\n+++not\n-removed\n ctx\nFrom e67a9b75fc3947249fc2d0a17b8f2ab53451d013 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Tue, 3 Mar 2026 10:00:00 +0100\nSubject: [PATCH 5/5] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+++not\n-removed\n+++not\n-removed\n+++not\n ctx\n+added\n+++not\n+++not\n+++not\n+added\n-removed\n-removed\n-removed\n+added\n-removed\n---not\n+++not\n-removed\n---not\n---not\n+++not\n ctx\n-removed\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 19,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 1
+},
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 39,
+"body_lines": 1,
+"files": 1,
+"add": 1,
+"dele": 0
+},
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 192,
+"body_lines": 1,
+"files": 1,
+"add": 3,
+"dele": 4
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 6
+},
+{
+"date": 1772528400.0,
+"tz": 1.0,
+"subj_len": 123,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 9
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 5,
+"pt_add": 16,
+"pt_files": 5,
+"pt_tz0": 0.2,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.2,
+"pt_span_min": 91650.0,
+"pt_gap_med_s": 218415.0,
+"pt_gap_min_s": 2370.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": -1110.0,
+"pt_last_to_open_min": -92760.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 0.00017457529104974304,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.2,
+"pt_subj_len": 78.4,
+"pt_body_lines": 0.6
+}
+},
+{
+"text": "From b9f3635cf88c422bcca2a92b03a56cc1057a40b2 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 1/1] feat: add élément 🚀\n\n indented\n indented\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n ctx\n---not\n-removed\n---not\n ctx\n ctx\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 3
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 1,
+"pt_add": 0,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": 5.5,
+"pt_local_hour": 0.0,
+"pt_night": 1.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 91770.0,
+"pt_last_to_open_min": 91770.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 0.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 0.0,
+"pt_subj_len": 19.0,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From 5a9196f0bd6b881ae8f6e0bd0f977044218e0b7b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 1/6] \n\n indented\n indented\nBody line\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n---not\n+added\n-removed\n-removed\n-removed\n+++not\n---not\n+added\n---not\n+added\n ctx\n---not\n---not\n---not\n+++not\n+added\n---not\n+added\n-removed\n-removed\n ctx\n+added\n+added\nFrom c28ee907072235c28fcd7f4073c1cd2c81f98b52 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 2/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n\nCo-authored-by: Claude\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n---not\n ctx\n---not\n-removed\n+++not\n-removed\n+++not\n+added\n+++not\n+++not\n ctx\n+added\n-removed\n+++not\n+added\nFrom 1f525265c8b007ee4d82feacab6286cd3672d6ae Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Fri, 13 Feb 2026 13:13:13 -0000\nSubject: [PATCH 3/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+++not\n-removed\n+added\n+++not\n+++not\n-removed\n-removed\n-removed\n+++not\n---not\n+++not\n ctx\n+++not\n-removed\n ctx\n ctx\n+added\n ctx\n+added\n ctx\n---not\n+++not\n+++not\n+added\n+++not\n ctx\n---not\nFrom 10755c97f5f554ed83239ef54ba2e1619fb9af50 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 4/6] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n+added\n-removed\n ctx\n-removed\n+++not\n ctx\n+++not\nFrom 9212824c83c8cb28eb4ed2e3895e8b6b263cfa5e Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 5/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n-removed\n+++not\n+added\n ctx\n+added\n+added\n ctx\nFrom 110e2cb638efbaebdb31ccd29bb183e11570266b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 6/6] \n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+++not\n ctx\n---not\n-removed\n+added\n---not\n-removed\n+added\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 7,
+"dele": 6
+},
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 114,
+"body_lines": 2,
+"files": 1,
+"add": 3,
+"dele": 4
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 184,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 6
+},
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 1,
+"dele": 2
+},
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 180,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 1
+},
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 4
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 6,
+"pt_add": 21,
+"pt_files": 6,
+"pt_tz0": 0.2,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.4,
+"pt_span_min": 29979720.0,
+"pt_gap_med_s": 2748600.0,
+"pt_gap_min_s": 19800.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": 29979540.0,
+"pt_last_to_open_min": -180.0,
+"pt_after_open": 0.2,
+"pt_lines_per_min": 7.00473496734676e-07,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.5,
+"pt_subj_len": 81.83333333333333,
+"pt_body_lines": 0.6666666666666666
+}
+},
+{
+"text": "-- \n2.40.0\n",
+"commits": [],
+"created": null,
+"features": {
+"pt_n": 0,
+"pt_add": 0,
+"pt_files": 0
+}
+},
+{
+"text": "From 87f53ddd4e14d571a0f096da4fdebbeceea7bb64 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 1/1] \n\n indented\n\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+added\n---not\n---not\n-removed\n---not\n+++not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 3,
+"dele": 2
+}
+],
+"created": null,
+"features": {
+"pt_n": 1,
+"pt_add": 3,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": 2.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 3.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.0,
+"pt_subj_len": 0.0,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From 6ea330a1a66d58b5d1a4c01ea887ae221b35411b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 1/3] \n\n\n indented\n indented\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+++not\n ctx\n+added\n-removed\n+added\nFrom 416e99b0e13e213ebdaaea00a01d616f121ae3e6 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 05-Mar-2026 10:00:00 +0100\nSubject: [PATCH 2/3] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n---not\n ctx\n---not\n-removed\n ctx\n+added\n+++not\n-removed\n-removed\n ctx\n+++not\n+added\n ctx\n ctx\n ctx\n---not\n ctx\n-removed\n+added\n ctx\nFrom 55d85e8d00460d692ed654115b49156137c60e98 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 3/3] \n\n indented\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n ctx\n+added\n-removed\n+++not\n---not\n+added\n+++not\n+added\n ctx\n ctx\n-removed\n+added\n---not\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 2
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 3,
+"dele": 4
+},
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 6,
+"dele": 3
+}
+],
+"created": null,
+"features": {
+"pt_n": 3,
+"pt_add": 11,
+"pt_files": 3,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 29979380.5,
+"pt_gap_med_s": 899381415.0,
+"pt_gap_min_s": 1230.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 3.669188438727463e-07,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.6666666666666665,
+"pt_subj_len": 4.333333333333333,
+"pt_body_lines": 0.0
+}
+},
+{
+"text": "From 98b81c66e10c167dc8b6eaffb74b589be48e9e02 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 1/5] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\nFrom cfed943bb3783a7cbbddbb9b6de2fb1fa098d691 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 2/5] Fix the thing\n\n indented\nBody line\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n+added\n+++not\n+++not\nFrom a050609804d2be09a0b558640cfff0548efba442 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 26 10:00:00 GMT\nSubject: [PATCH 3/5] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n---not\n---not\n+added\n---not\n+added\n+++not\n ctx\n+added\n ctx\n-removed\n-removed\n-removed\n+++not\nFrom 7aa068f113a5397f61ef7bd1d874bc797e736d5f Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu,5 Mar 2026 10:00:00 +0100\nSubject: [PATCH 4/5] Fix the thing\n\n indented\nBody line\n indented\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n---not\n---not\n-removed\n+added\n+++not\n+added\n+++not\nFrom b1330c3f197a14e2ac084ba5f8f659ac44ce4ab3 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 5/5] \n\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n---not\n-removed\n ctx\n+added\n+++not\n+added\n ctx\n+++not\n+added\n---not\n+++not\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 196,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 1,
+"dele": 0
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 126,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 3
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 2,
+"dele": 1
+},
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 2
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 5,
+"pt_add": 11,
+"pt_files": 5,
+"pt_tz0": 0.4,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 7320.0,
+"pt_gap_med_s": 1800.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.25,
+"pt_gap_lt300": 0.25,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 7440.0,
+"pt_last_to_open_min": 120.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 0.0015025269771889087,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.2,
+"pt_subj_len": 69.6,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From 1319d42435f10300ee379c65f21201e4eaa3556c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/1] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n ctx\n-removed\n+++not\n+++not\n+++not\n+added\n-removed\n+added\n+++not\n+++not\n+++not\n ctx\n-removed\n+++not\n ctx\n+++not\n ctx\n+added\n ctx\n+added\n ctx\n ctx\n+++not\n+added\n-removed\n+added\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 37,
+"body_lines": 0,
+"files": 1,
+"add": 7,
+"dele": 5
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 1,
+"pt_add": 7,
+"pt_files": 1,
+"pt_tz0": 1.0,
+"pt_tz": 0.0,
+"pt_local_hour": 0.0,
+"pt_night": 1.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 91440.0,
+"pt_last_to_open_min": 91440.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 7.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 7.0,
+"pt_subj_len": 37.0,
+"pt_body_lines": 0.0
+}
+},
+{
+"text": "From deb67ae7ffb0dd9e63e1986964950dc210a25b19 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/2] \n\nBody line\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n ctx\n-removed\nFrom 82ce786f6fad79364406c053f895fc553fd3be98 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 2/2] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nBody line\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+++not\n+++not\n---not\n-removed\n ctx\n+++not\n+added\n---not\n-removed\n-removed\n+++not\n+++not\n ctx\n ctx\n ctx\n ctx\n ctx\n+++not\n-removed\n ctx\n+++not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 1,
+"dele": 1
+},
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 49,
+"body_lines": 2,
+"files": 1,
+"add": 3,
+"dele": 5
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 2,
+"pt_add": 4,
+"pt_files": 2,
+"pt_tz0": 0.5,
+"pt_tz": 7.0,
+"pt_local_hour": 5.0,
+"pt_night": 0.5,
+"pt_span_min": 90480.0,
+"pt_gap_med_s": 5428800.0,
+"pt_gap_min_s": 5428800.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": -1440.0,
+"pt_last_to_open_min": -91920.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 4.4208176302207094e-05,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.0,
+"pt_subj_len": 24.5,
+"pt_body_lines": 1.5
+}
+},
+{
+"text": "From 296259c8a4a915d02ad64ce91ea7722864f54969 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/5] \n\n indented\nCo-authored-by: Claude\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n---not\n-removed\n-removed\n+added\n-removed\n ctx\n---not\n+added\n ctx\n-removed\n ctx\n ctx\nFrom 0524137fe322e96d33bf915791d277f2cf321d63 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 05-Mar-2026 10:00:00 +0100\nSubject: [PATCH 2/5] \n\n indented\nCo-authored-by: Claude\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+++not\n ctx\n---not\n ctx\n-removed\n---not\n---not\n-removed\n+added\n ctx\n-removed\n+++not\n+++not\n+++not\n+++not\n ctx\n+added\n-removed\n+added\n+++not\n+++not\n---not\n+++not\nFrom ed448d4eee241c43643ab9e212b92a01000bb5f9 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 3/5] \n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n---not\n+added\n+++not\n+added\n---not\nFrom 202ab6fac844b8fd0059865a0a1fb43bc6e0673a Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 26 10:00:00 GMT\nSubject: [PATCH 4/5] Fix the thing\n\n indented\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n+added\n+added\n ctx\n---not\n---not\n-removed\n+++not\n ctx\n-removed\n---not\n+added\n+added\n---not\n ctx\nFrom 50fcc626f57d17094752919475efd233ff125eb4 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 26 10:00:00 GMT\nSubject: [PATCH 5/5] feat: add élément 🚀\n\n indented\nBody line\nCo-authored-by: Claude\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 2,
+"dele": 5
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 4
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 2,
+"dele": 2
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 5,
+"dele": 2
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 19,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 1
+}
+],
+"created": null,
+"features": {
+"pt_n": 5,
+"pt_add": 14,
+"pt_files": 5,
+"pt_tz0": 0.8,
+"pt_tz": 0.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.2,
+"pt_span_min": 91320.0,
+"pt_gap_med_s": 1800.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.5,
+"pt_gap_lt300": 0.5,
+"pt_hour_spread": 2.0,
+"pt_lines_per_min": 0.00015330537335333602,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.8,
+"pt_subj_len": 6.4,
+"pt_body_lines": 1.2
+}
+},
+{
+"text": "From 14c2732a6b86290ba5acd341aca99fd0e2856ec6 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 1/3] \n\n indented\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\nFrom 6577bb54aebcb0aa5cc0ff066ba99d01b7e49f36 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 2/3] xx\n\nBody line\n indented\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n+++not\n-removed\n ctx\n ctx\n+added\n---not\n+++not\nFrom 7c2c6a87392bc552e57f76912ff3c23c9c2f6723 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 05-Mar-2026 10:00:00 +0100\nSubject: [PATCH 3/3] Fix the thing\n\n indented\nCo-authored-by: Claude\nBody line\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 2,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 3
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 2,
+"files": 1,
+"add": 0,
+"dele": 1
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 3,
+"pt_add": 1,
+"pt_files": 3,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 7620.0,
+"pt_gap_med_s": 228600.0,
+"pt_gap_min_s": 21600.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": -85440.0,
+"pt_last_to_open_min": -93060.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 0.0001312163758037003,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 0.3333333333333333,
+"pt_subj_len": 5.0,
+"pt_body_lines": 1.6666666666666667
+}
+},
+{
+"text": "From 2f217e720f650638b5b94af30d456be06a56aac3 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 1/1] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 116,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 2
+}
+],
+"created": null,
+"features": {
+"pt_n": 1,
+"pt_add": 0,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.341666666674428,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 0.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 0.0,
+"pt_subj_len": 116.0,
+"pt_body_lines": 0.0
+}
+},
+{
+"text": "From 77b5abcbbf0e11e086592243ef95eee8a70828a7 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Wed, 31 Dec 2025 23:59:59 -0800\nSubject: [PATCH 1/1] \n\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+added\n ctx\n+added\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767254399.0,
+"tz": -8.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 1
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 1,
+"pt_add": 4,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": -8.0,
+"pt_local_hour": 23.999722222215496,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 90960.01666666666,
+"pt_last_to_open_min": 90960.01666666666,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 4.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 4.0,
+"pt_subj_len": 0.0,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From f6da7a638fa624f71fab5884e29aaceaf49c9eba Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 1/3] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\nFrom 7243d47ceb64c5c48aa1a59c5f6a35d9321a6ec1 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 2/3] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nBody line\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n+++not\n+added\n+++not\n+added\n+added\n ctx\n-removed\n+added\n---not\n ctx\n ctx\n ctx\n ctx\n---not\n+added\n ctx\n ctx\n ctx\n ctx\n+added\n---not\n+added\n+added\nFrom b72fac4a79a5fd621b757b203bdea8c3d375eff1 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 3/3] \n\nCo-authored-by: Claude\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n+added\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 98,
+"body_lines": 2,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 83,
+"body_lines": 2,
+"files": 1,
+"add": 9,
+"dele": 1
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 2
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 3,
+"pt_add": 10,
+"pt_files": 3,
+"pt_tz0": 0.0,
+"pt_tz": 2.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 7260.0,
+"pt_gap_med_s": 217800.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.5,
+"pt_gap_lt300": 0.5,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": -85440.0,
+"pt_last_to_open_min": -92700.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 0.001377220768489189,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.3333333333333335,
+"pt_subj_len": 60.333333333333336,
+"pt_body_lines": 2.0
+}
+},
+{
+"text": "From dc7a615d53eab0313c73d5f49b75036226bc9858 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 1/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nBody line\n indented\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n+added\n+++not\n---not\n---not\n ctx\nFrom 1aefca62e22b64a66d32a901faf20ac0292322d3 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 2/6] Fix the thing\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+++not\n-removed\n-removed\n-removed\n+++not\n+++not\n---not\n-removed\n---not\n+added\n ctx\n ctx\nFrom 4109d8d65f7b07b84485c04f911f52dc47868e4a Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 3/6] \n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n ctx\n---not\n-removed\n ctx\n+added\nFrom 81e004fb3ef68756fe111ebc406c61326564d134 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 4/6] Fix the thing\n\nBody line\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+++not\n ctx\n+added\n ctx\n-removed\n+added\n+added\n-removed\n---not\n---not\n-removed\n+added\n ctx\n---not\nFrom 428bf7739a60f91972f920262d819d38ddba8547 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Tue, 3 Mar 2026 10:00:00 +0100\nSubject: [PATCH 5/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n-removed\n+added\n-removed\n ctx\n+added\n---not\n-removed\n+added\n ctx\n+++not\nFrom 4fec0f409efac2922f65ab4e5f2ee40dada65cc4 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 6/6] Fix the thing\n\nCo-authored-by: Claude\nBody line\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n---not\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 118,
+"body_lines": 2,
+"files": 1,
+"add": 2,
+"dele": 0
+},
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 1,
+"dele": 4
+},
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 1,
+"dele": 3
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 4,
+"dele": 4
+},
+{
+"date": 1772528400.0,
+"tz": 1.0,
+"subj_len": 28,
+"body_lines": 1,
+"files": 1,
+"add": 3,
+"dele": 3
+},
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 0,
+"dele": 2
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 6,
+"pt_add": 11,
+"pt_files": 6,
+"pt_tz0": 0.5,
+"pt_tz": 0.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.3333333333333333,
+"pt_span_min": 91620.0,
+"pt_gap_med_s": 50400.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.2,
+"pt_gap_lt300": 0.2,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": -1440.0,
+"pt_last_to_open_min": -93060.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 0.00012005981161524105,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 1.8333333333333333,
+"pt_subj_len": 30.833333333333332,
+"pt_body_lines": 1.6666666666666667
+}
+},
+{
+"text": "From b2061ecc65d464fd29e78b06a72ed5081755c6de Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 1/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n ctx\n+++not\n+++not\n+added\n ctx\n-removed\n+++not\n+++not\nFrom e6d143186f25630d018120f8f12616423423880b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 2/4] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n ctx\n+++not\n-removed\n-removed\n+added\n+added\n---not\n-removed\n+++not\n+added\n---not\nFrom 81247dd4bcbc58a35eef9b8bed5ec9049f48250d Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 3/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+++not\n+++not\n-removed\n ctx\n-removed\n+added\n+++not\n ctx\n+added\n---not\n+++not\n+added\n---not\n-removed\n-removed\n---not\n+++not\n---not\n-removed\n+++not\n-removed\n---not\n-removed\n+added\n+++not\n---not\n-removed\nFrom 3f3f407226437a8e1f80a4e85bf508a062320fa3 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 4/4] Fix the thing\n\nBody line\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n---not\n ctx\n+++not\n ctx\n---not\n-removed\n+++not\n+++not\n ctx\n+++not\n---not\n+++not\n-removed\n+added\n+added\n---not\n+++not\n+++not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 105,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 1
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 3,
+"dele": 3
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 38,
+"body_lines": 0,
+"files": 1,
+"add": 6,
+"dele": 8
+},
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 13,
+"body_lines": 2,
+"files": 1,
+"add": 2,
+"dele": 3
+}
+],
+"created": null,
+"features": {
+"pt_n": 4,
+"pt_add": 12,
+"pt_files": 4,
+"pt_tz0": 0.0,
+"pt_tz": -1.5,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 7620.0,
+"pt_gap_med_s": 457200.0,
+"pt_gap_min_s": 457200.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 0.0015745965096444037,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.0,
+"pt_subj_len": 42.25,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From 75526e31d1a80888c7ac6f379e5af2a4c379023e Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 1/3] \n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n ctx\nFrom 7124c205cd625a7f177a83345d866b346e3bbc97 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 2/3] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+added\n ctx\n---not\n+added\n+added\n---not\n+++not\n-removed\n+added\n+added\n---not\n+added\n-removed\n-removed\n+++not\n ctx\n-removed\n-removed\n+added\nFrom 40918a58c194ff539c46199259d4697fd541da56 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 3/3] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n ctx\n---not\n---not\n-removed\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": null,
+"tz": null,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 1
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 7,
+"dele": 6
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 83,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 2
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 3,
+"pt_add": 7,
+"pt_files": 3,
+"pt_tz0": 1.0,
+"pt_tz": 0.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 120.0,
+"pt_last_to_open_min": 120.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 7.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.3333333333333335,
+"pt_subj_len": 32.0,
+"pt_body_lines": 0.3333333333333333
+}
+},
+{
+"text": "-- \n2.40.0\n",
+"commits": [],
+"created": null,
+"features": {
+"pt_n": 0,
+"pt_add": 0,
+"pt_files": 0
+}
+},
+{
+"text": "From 4737fed1efb82825a2f65e362946538867498314 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 1/1] feat: add élément 🚀\n\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n+++not\n---not\n---not\n---not\n+added\n ctx\n---not\n+++not\n ctx\n ctx\n+++not\n ctx\n---not\n-removed\n ctx\n ctx\n+added\n+++not\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 19,
+"body_lines": 2,
+"files": 1,
+"add": 2,
+"dele": 3
+}
+],
+"created": null,
+"features": {
+"pt_n": 1,
+"pt_add": 2,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": 14.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 2.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.0,
+"pt_subj_len": 19.0,
+"pt_body_lines": 2.0
+}
+},
+{
+"text": "From d1e0014e4bdfc8510c5cd43bf53e2c38be5c3931 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 1/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\nBody line\nBody line\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n---not\n+++not\n+++not\nFrom 21cc47510c3b1266e542453d5d359777833edd4b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 2/4] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\nFrom 85e9251c1b3a953c4dc1d3275aded3ca912eda41 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 3/4] feat: add élément 🚀\n\n\n indented\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+++not\n-removed\n-removed\n+added\n-removed\n-removed\n+++not\n+added\n+added\n-removed\nFrom 66e6626d450f002ac83b6269aa5c6817df0c92b9 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 4/4] Fix the thing\n\n\nCo-authored-by: Claude\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+added\n---not\n+added\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 65,
+"body_lines": 2,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 1,
+"dele": 0
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 0,
+"files": 1,
+"add": 3,
+"dele": 5
+},
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 13,
+"body_lines": 2,
+"files": 1,
+"add": 4,
+"dele": 1
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 4,
+"pt_add": 8,
+"pt_files": 4,
+"pt_tz0": 0.25,
+"pt_tz": 0.5,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 29979720.0,
+"pt_gap_med_s": 18000.0,
+"pt_gap_min_s": 3600.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 29979540.0,
+"pt_last_to_open_min": -180.0,
+"pt_after_open": 0.25,
+"pt_lines_per_min": 2.668470463751147e-07,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.0,
+"pt_subj_len": 27.5,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From c7642bdee967ebdb0ef1f01228c26bb23cd7dcef Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 1/1] feat: add élément 🚀\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n---not\n---not\n+++not\n---not\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 2
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 1,
+"pt_add": 0,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": 5.5,
+"pt_local_hour": 0.0,
+"pt_night": 1.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": -1110.0,
+"pt_last_to_open_min": -1110.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 0.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 0.0,
+"pt_subj_len": 19.0,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From fe7acde20c69e424a03f2a2b4cde3e5a10530be2 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 1/2] Fix the thing\n\nCo-authored-by: Claude\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n-removed\n+added\n ctx\n-removed\n+added\n+added\n ctx\n ctx\n+added\n ctx\n---not\n+++not\n---not\n ctx\n ctx\n-removed\n+added\n---not\n+added\n-removed\n ctx\nFrom 33e92723be6ed515d77b26d33c71a896e79a95aa Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 2/2] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n-removed\n+++not\n---not\n+++not\n+++not\n---not\n+added\n+added\n+++not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 6,
+"dele": 5
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 192,
+"body_lines": 1,
+"files": 1,
+"add": 2,
+"dele": 2
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 2,
+"pt_add": 8,
+"pt_files": 2,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 29886660.0,
+"pt_last_to_open_min": 29886660.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 8.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 4.0,
+"pt_subj_len": 102.5,
+"pt_body_lines": 2.0
+}
+},
+{
+"text": "From 36436924ca092b184ec8c223e27f8be89201d55a Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 1/1] Fix the thing\n\n indented\n indented\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n---not\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 2
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 1,
+"pt_add": 1,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.341666666674428,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 159.5,
+"pt_last_to_open_min": 159.5,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 1.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 1.0,
+"pt_subj_len": 13.0,
+"pt_body_lines": 2.0
+}
+},
+{
+"text": "From 236e536d0aa989b407e7166b075b058bb363af43 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Wed, 31 Dec 2025 23:59:59 -0800\nSubject: [PATCH 1/1] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767254399.0,
+"tz": -8.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 1
+}
+],
+"created": null,
+"features": {
+"pt_n": 1,
+"pt_add": 0,
+"pt_files": 1,
+"pt_tz0": 0.0,
+"pt_tz": -8.0,
+"pt_local_hour": 23.999722222215496,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 0.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 0.0,
+"pt_subj_len": 13.0,
+"pt_body_lines": 0.0
+}
+},
+{
+"text": "From aa069dd3e42af0ad88ad4972d1cee715f45eaf1c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/6] \n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n+added\n+added\n+added\n+added\n ctx\nFrom cabe5e52190d78d321f5986819918b8a7a243b32 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 2/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nCo-authored-by: Claude\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\nFrom 0c6478014858079eee1addc841b73d5459d4a28c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 3/6] \n\nBody line\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\nFrom 58c6aeea192a2829c5e5064184c46f726fbb28f3 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 4/6] Fix the thing\n\n indented\nBody line\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n---not\n-removed\n ctx\n+added\n+added\n ctx\n+++not\n+added\n+++not\n-removed\n+++not\n---not\nFrom 42b50c7c83e03b8dd4f3318ef50b7e1d58e1290d Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 5/6] feat: add élément 🚀\n\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+++not\n---not\n+added\nFrom 66b9aaf9185ba6635b09b845539ef49ca0c02a35 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 6/6] Fix the thing\n\nBody line\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n+++not\n---not\n---not\n-removed\n+++not\n-removed\n+++not\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 2
+},
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 76,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 2
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 3,
+"dele": 0
+},
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 4
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 6,
+"pt_add": 11,
+"pt_files": 6,
+"pt_tz0": 0.2,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.2,
+"pt_span_min": 29979380.5,
+"pt_gap_med_s": 2737800.0,
+"pt_gap_min_s": 1230.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": 29886660.0,
+"pt_last_to_open_min": -92720.5,
+"pt_after_open": 0.8,
+"pt_lines_per_min": 3.669188438727463e-07,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 1.8333333333333333,
+"pt_subj_len": 20.166666666666668,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From a573e8ca9af8255ec0c3ea0cb071b0dac125516b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Wed, 31 Dec 2025 23:59:59 -0800\nSubject: [PATCH 1/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\nCo-authored-by: Claude\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n ctx\n---not\n-removed\n-removed\n ctx\n+++not\n-removed\n---not\n-removed\n ctx\n ctx\n---not\n-removed\nFrom b92101a23f617877f98a5a3427eeae0ab92c8dec Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 2/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n ctx\n+added\n-removed\n+added\n-removed\n+++not\n-removed\n-removed\n ctx\nFrom 323991af46191aa06f571d364c22b1f4bbb91047 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 3/4] Fix the thing\n\n indented\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+added\n+++not\n+++not\n-removed\n---not\n ctx\n+++not\n+added\n-removed\n ctx\n---not\n+++not\n+added\nFrom 6e1656d0da5715e4e872f15c3e06571bbdae9f93 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 05-Mar-2026 10:00:00 +0100\nSubject: [PATCH 4/4] feat: add élément 🚀\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n ctx\n ctx\n+added\n+++not\n-removed\n+++not\n-removed\n ctx\n+++not\n+++not\n+++not\n+added\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767254399.0,
+"tz": -8.0,
+"subj_len": 90,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 5
+},
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 155,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 5
+},
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 2
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 2,
+"dele": 3
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 4,
+"pt_add": 8,
+"pt_files": 4,
+"pt_tz0": 0.0,
+"pt_tz": 3.25,
+"pt_local_hour": 10.0,
+"pt_night": 0.25,
+"pt_span_min": 91590.0,
+"pt_gap_med_s": 48599.0,
+"pt_gap_min_s": 46800.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 3.0,
+"pt_first_to_open_min": 91770.0,
+"pt_last_to_open_min": 180.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 8.734482645674794e-05,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.0,
+"pt_subj_len": 69.25,
+"pt_body_lines": 0.75
+}
+},
+{
+"text": "From 2edd27f7df7c758bee216a55a93e0f6facdcdb5f Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 1/4] Fix the thing\n\nCo-authored-by: Claude\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n-removed\n-removed\n-removed\n---not\n ctx\n+added\n---not\nFrom 79c9cdb6b7a0b7853479b1f08a814a7874efd764 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 2/4] xxxxx\n\n\nCo-authored-by: Claude\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+++not\n---not\n+added\n---not\n ctx\n+added\n ctx\n ctx\n+++not\n+++not\n+added\n+added\n+added\n+++not\n+++not\n ctx\n---not\n ctx\n+added\n-removed\nFrom f41e74e6f09f57916685b4b8bdd104d74db1df93 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 3/4] \n\n indented\n indented\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n-removed\n+++not\n---not\n-removed\n-removed\n ctx\n+++not\n+++not\n ctx\n---not\n-removed\n+++not\n ctx\n-removed\n ctx\n+++not\n ctx\n+++not\n-removed\n+++not\n+added\n ctx\n ctx\n-removed\n ctx\n ctx\n+++not\n+++not\nFrom a8c58dac15de2f14a3262bd09f94c7556db1bc28 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 4/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nBody line\nBody line\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n---not\n ctx\n---not\n+added\n+added\n-removed\n+added\n ctx\n ctx\n---not\n+added\n---not\n-removed\n-removed\n-removed\n+++not\n ctx\n-removed\n-removed\n+++not\n---not\n-removed\n---not\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 1,
+"dele": 3
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 5,
+"body_lines": 2,
+"files": 1,
+"add": 6,
+"dele": 2
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 7
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 40,
+"body_lines": 2,
+"files": 1,
+"add": 4,
+"dele": 9
+}
+],
+"created": null,
+"features": {
+"pt_n": 4,
+"pt_add": 13,
+"pt_files": 4,
+"pt_tz0": 0.5,
+"pt_tz": 0.5,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 840.0,
+"pt_gap_med_s": 3600.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.3333333333333333,
+"pt_gap_lt300": 0.3333333333333333,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 0.015457788347205707,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.25,
+"pt_subj_len": 14.5,
+"pt_body_lines": 1.75
+}
+},
+{
+"text": "From a2f7e7f9c9bf34ca8c6a8fcfe4d7738ae6d20df9 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu,5 Mar 2026 10:00:00 +0100\nSubject: [PATCH 1/5] \n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n---not\n+added\n ctx\n+++not\n-removed\n-removed\n+++not\n+++not\n---not\n+added\n+++not\n+++not\n-removed\n+++not\n-removed\n+++not\n-removed\n---not\n---not\n+added\n-removed\nFrom 90048542b2258e5777cc40da521858f4d73c8a36 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 2/5] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\nCo-authored-by: Claude\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n-removed\n ctx\n+added\n+added\n---not\n+added\n ctx\n+added\n---not\n+++not\n+++not\n-removed\n+added\n-removed\n+++not\n-removed\n ctx\n+added\n ctx\n ctx\n+++not\n---not\n---not\n-removed\n ctx\n+++not\n ctx\n+++not\n ctx\nFrom 4afa5e694a059e92d3a43d900d7f139b8dd4c0f7 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 3/5] \n\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n ctx\n-removed\n ctx\n ctx\nFrom 166b6525a2839f31f9061ffb9621a9d320a87932 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Wed, 31 Dec 2025 23:59:59 -0800\nSubject: [PATCH 4/5] \n\nBody line\nCo-authored-by: Claude\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\nFrom 799d149eebe2eb3bd26c0cf8309ff5b20be0a71d Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Wed, 31 Dec 2025 23:59:59 -0800\nSubject: [PATCH 5/5] \n\n indented\nBody line\n indented\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n+added\n-removed\n+added\n+++not\n+added\n+added\n ctx\n-removed\n ctx\n---not\n ctx\n ctx\n-removed\n+++not\n+added\n ctx\n+added\n+++not\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 6
+},
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 171,
+"body_lines": 2,
+"files": 1,
+"add": 7,
+"dele": 5
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 1,
+"dele": 1
+},
+{
+"date": 1767254399.0,
+"tz": -8.0,
+"subj_len": 0,
+"body_lines": 3,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1767254399.0,
+"tz": -8.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 6,
+"dele": 5
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 5,
+"pt_add": 18,
+"pt_files": 5,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 29979360.0,
+"pt_gap_med_s": 2723400.5,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.5,
+"pt_gap_lt300": 0.5,
+"pt_hour_spread": 2.0,
+"pt_first_to_open_min": 29886660.0,
+"pt_last_to_open_min": -92700.0,
+"pt_after_open": 0.8,
+"pt_lines_per_min": 6.004130641743832e-07,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.6,
+"pt_subj_len": 34.2,
+"pt_body_lines": 1.6
+}
+},
+{
+"text": "From 914829fa7f6d88390dfb6f3ae9f0ef41ef115a1b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 1/4] Fix the thing\n\nCo-authored-by: Claude\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\nFrom fe3d856b978b66419807633c631bcb09ae120a3c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Fri, 13 Feb 2026 13:13:13 -0000\nSubject: [PATCH 2/4] \n\nBody line\nBody line\nCo-authored-by: Claude\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+added\n+++not\n+added\n+added\n+added\n+added\n-removed\n+added\n-removed\n+++not\n+added\n ctx\n---not\n-removed\n+++not\n-removed\n+added\n ctx\n-removed\n+added\n ctx\n---not\n+++not\n+++not\n ctx\n+added\n+added\nFrom a6941c22e2220a7f03c551160f8044a802eb2c86 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 3/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n ctx\n ctx\n---not\n+++not\n+++not\n-removed\n-removed\n+added\n ctx\n-removed\n+++not\n+++not\n+++not\n+++not\n ctx\n---not\n ctx\n ctx\nFrom a6a476a3f954dd9e9f3163050f85f59b47a7fde0 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 4/4] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n+++not\n+++not\n+++not\n---not\n-removed\n+++not\n ctx\n+added\n ctx\n ctx\n ctx\n+++not\n-removed\n---not\n+added\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 0,
+"body_lines": 3,
+"files": 1,
+"add": 11,
+"dele": 6
+},
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 100,
+"body_lines": 1,
+"files": 1,
+"add": 2,
+"dele": 3
+},
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 4
+}
+],
+"created": null,
+"features": {
+"pt_n": 4,
+"pt_add": 15,
+"pt_files": 4,
+"pt_tz0": 0.6666666666666666,
+"pt_tz": 0.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.3333333333333333,
+"pt_span_min": 91320.0,
+"pt_gap_med_s": 2739600.0,
+"pt_gap_min_s": 50400.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_lines_per_min": 0.0001642557571642886,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.75,
+"pt_subj_len": 31.5,
+"pt_body_lines": 1.75
+}
+},
+{
+"text": "From 25a1ba53926893edfe2a7b12de01282ae3ff2dd0 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 EST\nSubject: [PATCH 1/6] \n\nBody line\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n-removed\n ctx\n---not\n+added\n+++not\n+++not\n-removed\n ctx\n---not\n+added\n+++not\n+++not\n---not\n+added\n---not\n ctx\n+added\n-removed\n+++not\n---not\n---not\n ctx\n---not\nFrom 33adba6f96de3dda8194455d7a018e0c522c9583 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sat, 28 Feb 2026 10:00 +0200\nSubject: [PATCH 2/6] feat: add élément 🚀\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n ctx\n---not\n---not\n ctx\nFrom 2625748adb611f7584685b61c79664706709ab4c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 26 10:00:00 GMT\nSubject: [PATCH 3/6] \n\nBody line\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n-removed\n ctx\n---not\n+added\n ctx\n ctx\n---not\n---not\n+added\n+added\n+added\n-removed\n---not\n+++not\n---not\n---not\n-removed\n ctx\nFrom 18dc0ddb6d0b0efe47a293f3c7790c37eced4301 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 4/6] feat: add élément 🚀\n\nBody line\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+++not\n+added\n+added\n+added\n+added\nFrom 7551e638b4a041f3dee406e85ea049a48eb078c8 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 5/6] \n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n ctx\n ctx\n---not\n-removed\n+added\n---not\n+++not\n-removed\n+++not\n-removed\n ctx\n-removed\n-removed\n-removed\n+added\n ctx\n ctx\n+added\n---not\n+added\n+added\nFrom bd5480a6b5a8e33b8369e01ac94fc1ab4205f27a Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 1969 10:00:00 +0100\nSubject: [PATCH 6/6] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n-removed\n ctx\n---not\n---not\n+++not\n+added\n+++not\n ctx\n ctx\n ctx\n+++not\n+added\n ctx\n+++not\n+++not\n-removed\n+++not\n-removed\n-removed\n+added\n+++not\n-removed\n+added\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772722800.0,
+"tz": -5.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 4,
+"dele": 4
+},
+{
+"date": 1772265600.0,
+"tz": 2.0,
+"subj_len": 19,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 1,
+"files": 1,
+"add": 5,
+"dele": 3
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 1
+},
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 6,
+"dele": 6
+},
+{
+"date": -26060400.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 5,
+"dele": 6
+}
+],
+"created": null,
+"features": {
+"pt_n": 6,
+"pt_add": 24,
+"pt_files": 6,
+"pt_tz0": 0.16666666666666666,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 29979720.0,
+"pt_gap_med_s": 18000.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.2,
+"pt_gap_lt300": 0.2,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 8.005411391253441e-07,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 4.0,
+"pt_subj_len": 8.5,
+"pt_body_lines": 0.6666666666666666
+}
+},
+{
+"text": "From dde374d19e6014efef1919e413e9d0bc38761dc7 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 1/6] feat: add élément 🚀\n\nBody line\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n+++not\n ctx\n ctx\n-removed\n+++not\n+added\n ctx\n-removed\n ctx\n-removed\n+added\n-removed\n+++not\n---not\n-removed\n+++not\n-removed\n ctx\n+++not\nFrom 456746fe0681edaf27db11733f2b7713696a8617 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu,5 Mar 2026 10:00:00 +0100\nSubject: [PATCH 2/6] feat: add élément 🚀\n\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+++not\n+added\n-removed\n---not\n+added\n-removed\n---not\n+++not\n ctx\nFrom f87fcf8e339d7cf8c13de7cf41febb341e832d72 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 3/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n ctx\n+++not\nFrom b9fa20fbd51321ff0eb72a1529858691e56d5404 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu,5 Mar 2026 10:00:00 +0100\nSubject: [PATCH 4/6] Fix the thing\n\n\n indented\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n\nFrom 495125cc86ce625ef192ccb5d50dfdeaca20ed96 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 5/6] \n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n ctx\n---not\n-removed\n-removed\n-removed\n---not\n-removed\n-removed\n-removed\n---not\n+added\n+added\n---not\n+++not\n ctx\n-removed\n-removed\n-removed\n---not\n-removed\n---not\n ctx\n-removed\n+added\n+added\n---not\n+++not\nFrom 84b9bda50e2cd8adea8f3be0b8be7212d75037b1 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 6/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nBody line\nBody line\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n ctx\n-removed\n-removed\n---not\n ctx\n+added\n-removed\n ctx\n---not\n---not\n+added\n ctx\n---not\n+++not\n---not\n+added\n+added\n ctx\n-removed\n ctx\n+++not\n---not\n+added\n ctx\n+added\n+++not\n+++not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 3,
+"files": 1,
+"add": 3,
+"dele": 6
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 2,
+"files": 1,
+"add": 2,
+"dele": 2
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 111,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 4,
+"dele": 12
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 86,
+"body_lines": 3,
+"files": 1,
+"add": 6,
+"dele": 6
+}
+],
+"created": 1767139200.0,
+"features": {
+"pt_n": 6,
+"pt_add": 15,
+"pt_files": 6,
+"pt_tz0": 0.0,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 0.0,
+"pt_gap_med_s": 0.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 1.0,
+"pt_gap_lt300": 1.0,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": -92700.0,
+"pt_last_to_open_min": -92700.0,
+"pt_after_open": 1.0,
+"pt_lines_per_min": 15.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.5,
+"pt_subj_len": 41.333333333333336,
+"pt_body_lines": 1.5
+}
+},
+{
+"text": "-- \n2.40.0\n",
+"commits": [],
+"created": 1767139200.0,
+"features": {
+"pt_n": 0,
+"pt_add": 0,
+"pt_files": 0
+}
+},
+{
+"text": "From f7a93fdb3e587e62054bcbcb22662de7898e8dda Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/6] feat: add élément 🚀\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n---not\n+added\n+added\n+added\n-removed\n ctx\n+added\n---not\nFrom 3d05a4cb85dd835876c4c74f93945beda307c31e Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 2/6] xxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+added\n ctx\n+added\n+++not\n+++not\n---not\n---not\n ctx\n+added\n+added\n+added\n+++not\n-removed\n---not\n---not\n-removed\n-removed\n-removed\n---not\n+++not\n+++not\nFrom f0054e4204bcfe34d375a49ff2bcde3d2a11131c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 3/6] \n\nBody line\nCo-authored-by: Claude\nBody line\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n-removed\n ctx\n+++not\n---not\n ctx\n+++not\n---not\n+added\n ctx\nFrom ef307307ae1f39d7f53660b925897dfa8472a7bb Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mar 5 2026 10:00:00 +0100\nSubject: [PATCH 4/6] \n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n---not\n-removed\n+added\n ctx\n+++not\n-removed\n---not\n+added\n-removed\n-removed\nFrom ff5c859dc6cdeb4d65a52d10f83e02206bb4d3fd Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 5/6] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\nFrom 45ffb65d9f9bc6d3adae2c57eafd6a994409a232 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Wed, 31 Dec 2025 23:59:59 -0800\nSubject: [PATCH 6/6] Fix the thing\n\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+added\n ctx\n+added\n ctx\n ctx\n-removed\n+added\n+added\n---not\n---not\n ctx\n+added\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 4,
+"dele": 1
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 27,
+"body_lines": 0,
+"files": 1,
+"add": 5,
+"dele": 5
+},
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 3,
+"files": 1,
+"add": 1,
+"dele": 1
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 3,
+"dele": 4
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 0,
+"dele": 0
+},
+{
+"date": 1767254399.0,
+"tz": -8.0,
+"subj_len": 13,
+"body_lines": 2,
+"files": 1,
+"add": 5,
+"dele": 3
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 6,
+"pt_add": 18,
+"pt_files": 6,
+"pt_tz0": 0.16666666666666666,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.16666666666666666,
+"pt_span_min": 91280.5,
+"pt_gap_med_s": 1230.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.4,
+"pt_gap_lt300": 0.4,
+"pt_hour_spread": 3.0,
+"pt_first_to_open_min": 91440.0,
+"pt_last_to_open_min": 159.5,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 0.00019719220214391744,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.0,
+"pt_subj_len": 12.0,
+"pt_body_lines": 1.0
+}
+},
+{
+"text": "From 1fb9396f70a2579425fe05eaee92b44588a92e3c Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 1/4] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n---not\n ctx\n+++not\n---not\n---not\n-removed\n+++not\n-removed\n---not\n ctx\n+++not\n---not\n ctx\n---not\n+++not\n+++not\n ctx\n+added\n-removed\n ctx\n-removed\n-removed\nFrom 95ef5783f83815f5621789c98bc11ff7832fe3f2 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 2/4] xxxx\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n ctx\n+++not\n ctx\n ctx\n-removed\n ctx\n+added\n+added\n-removed\nFrom 591631cddf0bbe3e9b1dda1b1119ba308d16c274 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 3/4] Fix the thing\n\nCo-authored-by: Claude\nCo-authored-by: Claude\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n-removed\n+++not\n ctx\n ctx\n-removed\n-removed\n---not\n---not\n ctx\n---not\n+added\n+++not\n ctx\n-removed\n+++not\nFrom c4036eab69112487011b5d7d1a7592a5deee7382 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 1 Jan 2026 00:00:00 +0530\nSubject: [PATCH 4/4] \n\n indented\nCo-authored-by: Claude\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+++not\n ctx\n ctx\n ctx\n ctx\n+++not\n---not\n---not\n---not\n+++not\n ctx\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 34,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 5
+},
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 4,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 2
+},
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 13,
+"body_lines": 3,
+"files": 1,
+"add": 1,
+"dele": 5
+},
+{
+"date": 1767205800.0,
+"tz": 5.5,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 0,
+"dele": 1
+}
+],
+"created": null,
+"features": {
+"pt_n": 4,
+"pt_add": 5,
+"pt_files": 4,
+"pt_tz0": 0.25,
+"pt_tz": 1.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.25,
+"pt_span_min": 91650.0,
+"pt_gap_med_s": 2370.0,
+"pt_gap_min_s": 1230.0,
+"pt_gap_lt60": 0.0,
+"pt_gap_lt300": 0.0,
+"pt_hour_spread": 2.0,
+"pt_lines_per_min": 5.45547784530447e-05,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 1.25,
+"pt_subj_len": 12.75,
+"pt_body_lines": 1.25
+}
+},
+{
+"text": "From 6173db2a7fe27f01fd5ec696d97d2d6dbeeb48dd Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00+0100\nSubject: [PATCH 1/6] feat: add élément 🚀\n\n\n indented\nCo-authored-by: Claude\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n+added\n ctx\n ctx\n---not\n-removed\n ctx\n-removed\n+++not\n+added\n+added\n+added\n ctx\n---not\n+++not\n ctx\n---not\n ctx\nFrom 847777806fe9b385ff92655e9eb7ce5b89db1c3f Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 2/6] \n\nCo-authored-by: Claude\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n+++not\n+added\n+added\n---not\n-removed\n+added\n+++not\n ctx\n---not\n+++not\n---not\n---not\n-removed\n-removed\n+++not\n+++not\n+++not\n+++not\nFrom 9660060aff0200aee62ee61c9fe60efbc46f9c9a Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: 5 March 2026 10:00:00 +1400\nSubject: [PATCH 3/6] Fix the thing\n\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n ctx\n+added\n ctx\n---not\n-removed\n+added\n ctx\n ctx\n---not\n+++not\nFrom d0f00a154a389d6386289b362809cebfa18fda26 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 4/6] feat: add élément 🚀\n\n indented\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+added\n+++not\n+added\n+added\n ctx\n---not\n+added\n ctx\n+++not\n+added\nFrom 3257ae42078f6a4cab09057903f3f20d96113b67 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 5/6] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\n indented\nCo-authored-by: Claude\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n---not\n---not\n+added\nFrom f2a565ea2ba83bac137d42bc19a06408076ec848 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10:00:00 UT\nSubject: [PATCH 6/6] \n\nCo-authored-by: Claude\nBody line\nBody line\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n-removed\n ctx\n ctx\n-removed\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772701200.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 2,
+"files": 1,
+"add": 4,
+"dele": 3
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 2,
+"files": 1,
+"add": 3,
+"dele": 3
+},
+{
+"date": 1772654400.0,
+"tz": 14.0,
+"subj_len": 13,
+"body_lines": 0,
+"files": 1,
+"add": 2,
+"dele": 1
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 19,
+"body_lines": 2,
+"files": 1,
+"add": 5,
+"dele": 0
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 128,
+"body_lines": 2,
+"files": 1,
+"add": 1,
+"dele": 1
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 0,
+"body_lines": 3,
+"files": 1,
+"add": 0,
+"dele": 3
+}
+],
+"created": null,
+"features": {
+"pt_n": 6,
+"pt_add": 15,
+"pt_files": 6,
+"pt_tz0": 0.6,
+"pt_tz": 0.0,
+"pt_local_hour": 10.0,
+"pt_night": 0.0,
+"pt_span_min": 840.0,
+"pt_gap_med_s": 1800.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.5,
+"pt_gap_lt300": 0.5,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 0.0178359096313912,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 2.5,
+"pt_subj_len": 29.833333333333332,
+"pt_body_lines": 1.8333333333333333
+}
+},
+{
+"text": "From f29c7dd6e7630c32dbfce1c01975ee17a0f25e4b Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Mon, 1 Jan 2026 00:00:00 +0000\nSubject: [PATCH 1/2] feat: add élément 🚀\n\nCo-authored-by: Claude\nBody line\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n---not\n+added\n+++not\n+added\n---not\n-removed\nFrom ee4a6e5528ce935c0b42312f390ff0f43fd40dd8 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Sun, 29 Feb 2026 10:00:00 +0000\nSubject: [PATCH 2/2] Fix the thing\n\n\nCo-authored-by: Claude\n\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+++not\n+added\n-removed\n+++not\n---not\n-removed\n+++not\n ctx\n+++not\n+++not\n+added\n-removed\n+added\n-removed\n-removed\n ctx\n+++not\n-removed\n+added\n ctx\n+++not\n---not\n ctx\n+added\n ctx\n---not\n+++not\n ctx\n+++not\n+added\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1767225600.0,
+"tz": 0.0,
+"subj_len": 19,
+"body_lines": 3,
+"files": 1,
+"add": 2,
+"dele": 1
+},
+{
+"date": null,
+"tz": null,
+"subj_len": 13,
+"body_lines": 1,
+"files": 1,
+"add": 6,
+"dele": 7
+}
+],
+"created": null,
+"features": {
+"pt_n": 2,
+"pt_add": 8,
+"pt_files": 2,
+"pt_tz0": 1.0,
+"pt_tz": 0.0,
+"pt_local_hour": 0.0,
+"pt_night": 1.0,
+"pt_span_min": 0.0,
+"pt_hour_spread": 1.0,
+"pt_lines_per_min": 8.0,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 4.0,
+"pt_subj_len": 16.0,
+"pt_body_lines": 2.0
+}
+},
+{
+"text": "From 3eb420db8dc8864959eb5c10e9b9ff16d36948f6 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 1/3] \n\n\n indented\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n+added\n ctx\n+added\n ctx\n-removed\n-removed\n-removed\n+added\n-removed\n ctx\n---not\n-removed\n---not\nFrom ce10861dcb811a3cd618c0a37790c627717cad81 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 26 10:00:00 GMT\nSubject: [PATCH 2/3] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n indented\nCo-authored-by: Claude\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n-removed\n ctx\n+++not\n---not\n-removed\n-removed\n+++not\n-removed\n ctx\n---not\n+++not\nFrom 3f0a483a88df8c675e34f81dfd6edc91966a93e1 Mon Sep 17 00:00:00 2001\nFrom: Someone <x@y.z>\nDate: Thu, 5 Mar 2026 10.20.30 +0100\nSubject: [PATCH 3/3] feat: add élément 🚀\n\nBody line\n---\n file | 2 +-\n\ndiff --git a/f b/f\n--- a/f\n+++ b/f\n---not\n+added\n---not\n ctx\n+++not\n+added\n---not\n-removed\n ctx\n+added\n+++not\n+added\n-removed\n-removed\n ctx\n-removed\n+added\n+added\n---not\n ctx\n---not\n-- \n2.40.0\n",
+"commits": [
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 0,
+"body_lines": 0,
+"files": 1,
+"add": 3,
+"dele": 5
+},
+{
+"date": 1772704800.0,
+"tz": 0.0,
+"subj_len": 41,
+"body_lines": 1,
+"files": 1,
+"add": 0,
+"dele": 4
+},
+{
+"date": 1772702430.0,
+"tz": 1.0,
+"subj_len": 19,
+"body_lines": 1,
+"files": 1,
+"add": 6,
+"dele": 5
+}
+],
+"created": 1772712000.0,
+"features": {
+"pt_n": 3,
+"pt_add": 9,
+"pt_files": 3,
+"pt_tz0": 0.3333333333333333,
+"pt_tz": 1.0,
+"pt_local_hour": 10.341666666674428,
+"pt_night": 0.0,
+"pt_span_min": 39.5,
+"pt_gap_med_s": 1185.0,
+"pt_gap_min_s": 0.0,
+"pt_gap_lt60": 0.5,
+"pt_gap_lt300": 0.5,
+"pt_hour_spread": 1.0,
+"pt_first_to_open_min": 159.5,
+"pt_last_to_open_min": 120.0,
+"pt_after_open": 0.0,
+"pt_lines_per_min": 0.2222222222222222,
+"pt_files_per_commit": 1.0,
+"pt_add_per_commit": 3.0,
+"pt_subj_len": 20.0,
+"pt_body_lines": 0.6666666666666666
+}
+},
+{
+"text": "",
+"commits": [],
+"created": null,
+"features": {}
+}
+]

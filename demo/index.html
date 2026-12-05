@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>provscore · AI-involvement estimate for GitHub pull requests</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231d4ed8%27/%3E%3Cpath d=%27M8 22h4v-6H8zm6 0h4V10h-4zm6 0h4v-9h-4z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#2563eb;--accent-d:#1d4ed8;--accent-soft:#eff6ff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--soft:#f8fafc;--neg:#94a3b8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:40px 24px 64px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:4px 11px}
+h1{font-size:30px;font-weight:700;letter-spacing:-.025em;margin:12px 0 8px;line-height:1.2}
+.lead{color:var(--muted);font-size:15.5px;line-height:1.6;margin:0 0 26px;max-width:720px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{background:none;border:0;padding:10px 14px;font:inherit;font-size:14px;font-weight:500;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.on{color:var(--accent);border-bottom-color:var(--accent)}
+.form{display:grid;grid-template-columns:1fr 120px;gap:10px;align-items:end}
+label{display:block;font-size:13px;font-weight:500;color:#334155;margin-bottom:6px}
+input,select{width:100%;height:42px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:14px;color:var(--ink);background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+button.go{height:42px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;font-size:14px;cursor:pointer;transition:background .15s}
+button.go:hover{background:var(--accent-d)} button.go:disabled{opacity:.6;cursor:default}
+.ex{margin-top:12px;font-size:13px;color:var(--muted)} .ex a{color:var(--accent);text-decoration:none;margin-right:12px;cursor:pointer}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px 26px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04);margin-top:22px}
+.top{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.score{font-size:60px;font-weight:700;letter-spacing:-.035em;line-height:1}.score small{font-size:18px;color:var(--muted);font-weight:500;margin-left:4px}
+.pill{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.strong{background:var(--accent);color:#fff}.weak{background:#dbeafe;color:#1e40af}.none{background:#f1f5f9;color:#334155}
+.meta{color:var(--muted);font-size:13px;line-height:1.6;margin-top:8px}.meta a{color:var(--accent);text-decoration:none}
+.scale{position:relative;height:8px;border-radius:999px;margin:22px 0 6px}
+.dot{position:absolute;top:-5px;width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--accent);transform:translateX(-50%)}
+.scl{position:relative;height:16px;font-size:11px;color:var(--muted)}.scl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.scl .l0{left:0;transform:none}.scl .l1{right:0;transform:none;padding-left:6px;background:#fff}
+.h{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;margin:26px 0 8px}
+.axis,.row{display:grid;grid-template-columns:minmax(190px,1.3fr) 2fr 64px;gap:14px;align-items:center}
+.axis{font-size:11px;color:var(--muted);margin-bottom:4px}.axis .lr{display:flex;justify-content:space-between}
+.row{padding:8px 0;border-bottom:1px solid #f1f5f9;font-size:14px}.row .v{color:var(--muted);font-size:12px;margin-top:2px}
+.track{position:relative;height:10px}.track .mid{position:absolute;left:50%;top:-5px;bottom:-5px;width:1px;background:var(--line)}
+.bar{position:absolute;top:0;height:10px;border-radius:3px}.bar.p{left:50%;background:var(--accent)}.bar.n{right:50%;background:var(--neg)}
+.pts{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.legend{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.5}
+.note{margin-top:18px;padding:13px 15px;background:var(--soft);border:1px solid var(--line);border-radius:10px;font-size:13.5px;color:#334155;line-height:1.6}
+.ev{margin-top:14px;font-size:13.5px;color:#334155;line-height:1.55}
+.err{margin-top:22px;border:1px solid #fecaca;background:#fef2f2;color:#991b1b;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.55}
+.empty{margin-top:22px;color:var(--muted);font-size:14px;padding:34px;text-align:center;border:1px dashed var(--line);border-radius:14px}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid #cbd5e1;border-top-color:var(--accent);border-radius:50%;animation:s .8s linear infinite;vertical-align:-2px;margin-right:8px}@keyframes s{to{transform:rotate(360deg)}}
+.about{font-size:14.5px;line-height:1.7;color:#334155}.about h3{font-size:16px;color:var(--ink);margin:22px 0 6px}.about ol,.about ul{padding-left:20px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#f1f5f9;padding:1px 5px;border-radius:5px}
+.foot{margin-top:40px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;line-height:1.6}
+@media (max-width:680px){.form{grid-template-columns:1fr}.row,.axis{grid-template-columns:1fr 56px}.track{grid-column:1/-1;order:3}.axis>div:first-child,.axis>div:last-child{display:none}.axis .lr{grid-column:1/-1}.scl .m{display:none}h1{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">Research demo · aggregate use only</span>
+  <h1>How much AI help went into this pull request?</h1>
+  <p class="lead">Paste a public GitHub PR link. You get an explainable score from 0 to 100, a band, and the points each signal added.
+  The score is meant for counting across many PRs, never for judging one person. Everything runs in your browser.</p>
+  <div class="tabs"><button class="tab on" data-t="score">Score a PR</button><button class="tab" data-t="about">How it works</button></div>
+  <div id="t-score">
+    <form class="form" id="f">
+      <div><label for="url">Pull request link</label><input id="url" placeholder="https://github.com/owner/repo/pull/123" autocomplete="off" autofocus></div>
+      <button class="go" id="go" type="submit" disabled>Loading…</button>
+    </form>
+    <div class="ex">Try: <span id="examples"></span></div>
+    <div id="out"><div class="empty"><span class="spin"></span>Loading the scorer…</div></div>
+  </div>
+  <div id="t-about" class="about" hidden>
+    <h3>How the score works</h3>
+    <ol>
+      <li>Your browser reads public data about the PR from GitHub: the title and description, the commits in its <code>.patch</code> file, the comment timeline, the branch name and the author's account age. Logins are used only in memory, to tell the author's own comments from other people's.</li>
+      <li>Words that would give the answer away are removed first: AI disclosure sections, checkboxes, tool names and "Generated with" footers. So text signals measure writing style only.</li>
+      <li>Each of 80 signals falls into a bin, and each bin has points learned from 125,843 labelled PRs. +20 points doubles the odds of AI help.</li>
+      <li>The points add up, and a calibration curve turns the total into a score from 0 to 100.</li>
+      <li><b>Strong</b> band: the score above which only 1% of human training PRs fell. <b>Weak</b>: the 5% level.</li>
+    </ol>
+    <h3>What it is for</h3>
+    <p>Estimating the share of AI-assisted PRs across many PRs, corrected for the tool's measured error rates. It is <b>not</b> for judging a single PR or a person: at the strong band it misses most AI-assisted PRs and still flags some human ones.</p>
+    <h3>Model</h3>
+    <p>A points scorecard with 80 signals, all readable from one PR link. Every point value and threshold is public in the project repository.</p>
+    <h3>Limits of this page</h3>
+    <p>GitHub allows about 60 requests per hour per network without a token, and one PR needs 5 to 6 (the browser also fetches the PR's <code>.patch</code> file through the API). Results are cached in your browser for an hour. To score more, install the Python or Node.js package and use your own GitHub token.</p>
+  </div>
+  <div class="foot" id="foot"><a href="https://github.com/pradeeppeddineni/provscore-tool" target="_blank" rel="noopener">provscore</a> · Apache-2.0 · Scores are estimates for aggregate use and must not be used to judge, reject, or sanction anyone.</div>
+</div>
+<script type="module">
+import { Scorer, normalizeRest, parsePatch } from "./provscore.js";
+const EXAMPLES=["https://github.com/vllm-project/vllm/pull/69754","https://github.com/github/spec-kit/pull/5113","https://github.com/django/django/pull/21343"];
+const API="https://api.github.com";
+let run=null, remaining=null, resetAt=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));$("t-score").hidden=b.dataset.t!=="score";$("t-about").hidden=b.dataset.t!=="about";});
+$("examples").innerHTML=EXAMPLES.map(u=>`<a data-u="${esc(u)}">${esc(u.replace("https://github.com/",""))}</a>`).join("");
+document.querySelectorAll("#examples a").forEach(a=>a.onclick=()=>{$("url").value=a.dataset.u;$("f").requestSubmit();});
+const SC={live:new Scorer("live")};
+async function boot(){
+  run=(model,o,rp,n,p,commits,tl,comments,acc,patch)=>{
+    const pr=normalizeRest(p,commits,tl,comments,acc||null);
+    Object.assign(pr,{repo:`${o}/${rp}`,number:n,fetch_mode:"rest (in your browser)"});
+    pr.patch_commits=patch?parsePatch(patch):null;
+    return SC[model].scorePr(pr);
+  };
+  $("go").disabled=false; $("go").textContent="Score";
+  $("out").innerHTML='<div class="empty">Paste a public pull request link above and press Score.</div>';
+}
+class RateLimit extends Error{}
+async function gh(path,accept){
+  const r=await fetch(API+path,{headers:{"Accept":accept||"application/vnd.github+json"}});
+  const rem=r.headers.get("x-ratelimit-remaining"), rs=r.headers.get("x-ratelimit-reset");
+  if(rem!==null) remaining=+rem; if(rs) resetAt=+rs;
+  if((r.status===403||r.status===429)&&(rem==="0"||r.status===429)) throw new RateLimit();
+  if(r.status===404) throw new Error("Pull request not found. It may be private, deleted, or the link may be wrong.");
+  if(!r.ok) throw new Error("GitHub returned HTTP "+r.status+".");
+  return accept? r.text() : r.json();
+}
+function parse(u){
+  const m=(u||"").trim().match(/^(?:https?:\/\/)?(?:www\.)?github\.com\/([\w.-]+)\/([\w.-]+)\/pulls?\/(\d+)/i)||(u||"").trim().match(/^([\w.-]+)\/([\w.-]+)#(\d+)$/);
+  if(!m) throw new Error("Please give a GitHub pull request link like https://github.com/owner/repo/pull/123");
+  return [m[1],m[2],+m[3]];
+}
+function card(r){
+  const h=r.heldout_error_rates||{}, w=r.thresholds.weak, st=r.thresholds.strong;
+  const rows=r.signals.filter(x=>x.available&&Math.abs(x.points)>=0.5).slice(0,14);
+  const mx=Math.max(1,...rows.map(x=>Math.abs(x.points)));
+  const fmt=v=>v===null?"missing":(Number.isInteger(v)?v:(+v).toPrecision(3));
+  const bars=rows.map(x=>`<div class="row"><div>${esc(x.name)}<div class="v">${esc(x.view||"")} · value ${fmt(x.value)}</div></div><div class="track"><div class="mid"></div><div class="bar ${x.points>0?"p":"n"}" style="width:${(50*Math.abs(x.points)/mx).toFixed(1)}%"></div></div><div class="pts">${x.points>0?"+":""}${x.points.toFixed(1)}</div></div>`).join("");
+  const ev=r.explicit_evidence, b=[];
+  if(ev.self_declared) b.push(`author's own AI answer in the template: <b>${esc(ev.self_declared)}</b>`);
+  if(ev.traces&&ev.traces.length) b.push("a tool trace (for example a <i>Generated with</i> footer)");
+  if(ev.agent_branch_prefix) b.push(`agent branch prefix <code>${esc(ev.agent_branch_prefix)}/</code>`);
+  const evh=b.length?`<div class="ev"><b>Explicit evidence</b> (shown for context, not part of the score): ${b.join("; ")}.</div>`:"";
+  const notes=(r.scope_notes||[]).map(n=>`<div class="ev">Note: ${esc(n)}</div>`).join("");
+  const rates=h.tpr_strong!==undefined?`On held-out organizations the strong band found <b>${(h.tpr_strong*100).toFixed(0)}%</b> of AI-assisted PRs and wrongly flagged <b>${(h.fpr_strong*100).toFixed(1)}%</b> of human PRs; the weak band found ${(h.tpr_weak*100).toFixed(0)}% and wrongly flagged ${(h.fpr_weak*100).toFixed(1)}%. `:"";
+  const unav=r.n_unavailable?` ${r.n_unavailable} of ${r.n_signals} signals could not be measured here and count as 0 points.`:"";
+  const grad=`background:linear-gradient(90deg,#f1f5f9 0%,#f1f5f9 ${w}%,#dbeafe ${w}%,#dbeafe ${st}%,#bfdbfe ${st}%)`;
+  return `<div class="card"><div class="top"><div class="score">${Math.round(r.score)}<small>/ 100</small></div><div><span class="pill ${r.band}">${esc(r.band_label)}</span>
+  <div class="meta"><a href="${esc(r.url||"#")}" target="_blank" rel="noopener">${esc(r.pr)}</a> · ${esc(String(r.state||"").toLowerCase())} · opened ${esc(String(r.created_at).slice(0,10))}</div></div></div>
+  <div class="scale" style="${grad}"><div class="dot" style="left:${r.score}%"></div></div>
+  <div class="scl"><span class="l0">0</span><span class="m" style="left:${w}%">weak from ${w}</span><span class="m" style="left:${st}%;transform:translateX(-100%);padding-right:4px">strong from ${st}</span><span class="l1">100</span></div>
+  <div class="h">What moved the score</div><div class="axis"><div></div><div class="lr"><span>&larr; toward human</span><span>toward AI help &rarr;</span></div><div></div></div>${bars}
+  <div class="legend">Points: +20 doubles the odds of AI help, &minus;20 halves them. Blue pushes toward AI help, grey toward human.${unav}</div>${evh}${notes}
+  <div class="note"><b>Please read.</b> ${rates}So this score is often wrong for a single PR. It is built to estimate AI use across many PRs, with error correction, and must not be used to judge, reject, or sanction anyone.</div>
+  <div class="legend">Model <code>${esc(r.model_version)}</code>${r._cached?" · from your browser cache":""}${remaining!==null?` · GitHub requests left this hour from your network: ${remaining}`:""}</div></div>`;
+}
+$("f").onsubmit=async e=>{
+  e.preventDefault(); if(!run) return;
+  const model="live"; let o,rp,n;
+  try{[o,rp,n]=parse($("url").value);}catch(err){$("out").innerHTML=`<div class="err">${esc(err.message)}</div>`;return;}
+  const key=`ps:${o}/${rp}#${n}:${model}`.toLowerCase(), c=JSON.parse(localStorage.getItem(key)||"null");
+  if(c&&Date.now()-c.t<3600e3){$("out").innerHTML=card({...c.r,_cached:true});return;}
+  $("go").disabled=true; $("out").innerHTML='<div class="empty"><span class="spin"></span>Reading the PR from GitHub…</div>';
+  try{
+    const base=`/repos/${o}/${rp}`;
+    const p=await gh(`${base}/pulls/${n}`);
+    const [commits,tl,patch]=await Promise.all([gh(`${base}/pulls/${n}/commits?per_page=100`),gh(`${base}/issues/${n}/timeline?per_page=100`),gh(`${base}/pulls/${n}`,"application/vnd.github.patch").catch(()=>"")]);
+    const comments=tl.some(x=>x.event==="reviewed")?await gh(`${base}/pulls/${n}/comments?per_page=100`):[];
+    let acc=null; if(p.user&&p.user.type==="User") acc=(await gh(`/users/${p.user.login}`)).created_at;
+    const r=run(model,o,rp,n,p,commits,tl,comments,acc,patch.length<8e6?patch:"");
+    localStorage.setItem(key,JSON.stringify({t:Date.now(),r}));
+    $("out").innerHTML=card(r);
+  }catch(err){
+    if(err instanceof RateLimit){const t=resetAt?new Date(resetAt*1000).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}):"later";
+      $("out").innerHTML=`<div class="err"><b>GitHub's hourly limit for your network is used up.</b> Without a token GitHub allows about 60 requests per hour, and each PR needs 5 to 6. Please try again after ${esc(t)}, or install the package and run <code>provscore score</code> on your own machine.</div>`;}
+    else $("out").innerHTML=`<div class="err">${esc(err.message||err)}</div>`;
+  }finally{$("go").disabled=false;}
+};
+boot().catch(err=>{$("out").innerHTML=`<div class="err">The scorer could not load: ${esc(err.message||err)}</div>`;});
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+name: "provscore: AI-involvement estimate"
+description: "Posts one comment on a pull request with an explainable AI-involvement score. For aggregate counting only, never for judging people."
+author: "Pradeep Peddineni"
+branding:
+  icon: "bar-chart-2"
+  color: "blue"
+inputs:
+  github-token:
+    description: "Token used to read the PR and post the comment. The default job token is enough."
+    required: false
+    default: ${{ github.token }}
+  model:
+    description: "live (default)"
+    required: false
+    default: "live"
+  comment:
+    description: "Post or update the PR comment (true/false). When false, results go to the job summary only."
+    required: false
+    default: "true"
+outputs:
+  score:
+    description: "Score from 0 to 100"
+    value: ${{ steps.score.outputs.score }}
+  band:
+    description: "strong, weak or none"
+    value: ${{ steps.score.outputs.band }}
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install provscore
+      shell: bash
+      run: python -m pip install --quiet "${{ github.action_path }}"
+    - name: Score the pull request
+      id: score
+      shell: bash
+      env:
+        PROVSCORE_TOKEN: ${{ inputs.github-token }}
+        PROVSCORE_MODEL: ${{ inputs.model }}
+        PROVSCORE_COMMENT: ${{ inputs.comment }}
+      run: python -m provscore.action

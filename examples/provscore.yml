@@ -1,0 +1,14 @@
+# .github/workflows/provscore.yml
+# Posts (and keeps updating) one comment with the AI-involvement estimate on every pull request.
+name: provscore
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: pradeeppeddineni/provscore-tool@v0.1.1

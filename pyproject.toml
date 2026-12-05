@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provscore"
+version = "0.1.1"
+description = "Explainable scorer for AI involvement in GitHub pull requests, for error-corrected aggregate estimates only"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Pradeep Peddineni" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22", "pyyaml>=6.0", "requests>=2.28"]
+keywords = ["github", "pull-requests", "ai-detection", "software-engineering", "provenance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Quality Assurance",
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/pradeeppeddineni/provscore-tool"
+Source = "https://github.com/pradeeppeddineni/provscore-tool"
+Issues = "https://github.com/pradeeppeddineni/provscore-tool/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+provscore = "provscore.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+provscore = ["data/*.yaml"]

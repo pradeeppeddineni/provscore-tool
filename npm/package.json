@@ -1,0 +1,66 @@
+{
+  "name": "provscore",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Explainable AI-involvement score for GitHub pull requests. For error-corrected aggregate estimates only, never for judging people.",
+  "license": "Apache-2.0",
+  "author": "Pradeep Peddineni",
+  "type": "module",
+  "bin": {
+    "provscore": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pradeeppeddineni/provscore-tool.git",
+    "directory": "npm"
+  },
+  "keywords": [
+    "github",
+    "pull-requests",
+    "ai-detection",
+    "provenance",
+    "scorecard",
+    "explainable"
+  ],
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "bundle": "node scripts/bundle.mjs",
+    "types": "tsc -p . --emitDeclarationOnly --declaration --outDir dist",
+    "build": "npm run data && npm run typecheck && npm run bundle && npm run types",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "npm run build && npm test",
+    "fixtures": "cd .. && python npm/scripts/make_fixtures.py"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "js-yaml": "^4.1.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "homepage": "https://github.com/pradeeppeddineni/provscore-tool#readme",
+  "bugs": {
+    "url": "https://github.com/pradeeppeddineni/provscore-tool/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false
+}

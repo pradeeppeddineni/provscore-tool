@@ -1,0 +1,6 @@
+provscore
+Copyright 2026 Pradeep Peddineni
+
+This product includes a trained scorecard (src/provscore/data/*.yaml) learned from public GitHub pull request
+metadata. The packages contain no pull request text, contributor names or contributor identifiers.
+data/labelled_prs.csv.gz lists public pull request identifiers with salted, truncated hashes of author logins.

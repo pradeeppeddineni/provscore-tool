@@ -1,0 +1,8567 @@
+[
+{
+"p": {
+"title": "feat(core)!: add retry",
+"body": null,
+"created_at": "2026-10-14T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 7,
+"merged_at": "2026-10-15T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/0",
+"head": {
+"ref": "fixé-999",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-09-08T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-10-08T12:23:40Z"
+},
+"committer": {
+"date": "2026-10-08T12:24:10Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-07T18:53:45Z"
+},
+"committer": {
+"date": "2026-10-08T18:53:45Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-12T20:35:05Z"
+},
+"committer": {
+"date": "2026-10-13T20:35:05Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-12T06:41:58Z"
+},
+"committer": {
+"date": "2026-10-12T06:41:58Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-09T04:36:37Z"
+},
+"committer": {
+"date": "2026-10-10T04:36:37Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-13T19:37:51Z"
+},
+"committer": {
+"date": "2026-10-13T19:37:51Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-13T13:36:56Z"
+},
+"committer": {
+"date": "2026-10-13T13:37:26Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-15T23:31:11Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-10-17T03:36:10Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-10-17T00:47:05Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-16T18:36:12Z",
+"body": "thanks"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-17T08:17:03Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-18T07:04:56Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-10-18T14:23:25Z"
+},
+{
+"event": "reviewed",
+"user": null,
+"submitted_at": "2026-10-15T18:05:40Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-17T10:00:48Z",
+"body": "lgtm"
+}
+],
+"comments": [
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-15T18:21:56Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-14T09:43:56Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-18T03:44:43Z"
+}
+],
+"acc": "2019-09-22T00:00:00Z",
+"out": {
+"title": "feat(core)!: add retry",
+"body": "",
+"created_at": "2026-10-14T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2019-09-22T00:00:00Z",
+"head_ref": "fixé-999",
+"cross": true,
+"head_repo_created": "2026-09-08T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 7,
+"commit_dates": [
+[
+"2026-10-08T12:23:40Z",
+"2026-10-08T12:24:10Z"
+],
+[
+"2026-10-07T18:53:45Z",
+"2026-10-08T18:53:45Z"
+],
+[
+"2026-10-12T20:35:05Z",
+"2026-10-13T20:35:05Z"
+],
+[
+"2026-10-12T06:41:58Z",
+"2026-10-12T06:41:58Z"
+],
+[
+"2026-10-09T04:36:37Z",
+"2026-10-10T04:36:37Z"
+],
+[
+"2026-10-13T19:37:51Z",
+"2026-10-13T19:37:51Z"
+],
+[
+"2026-10-13T13:36:56Z",
+"2026-10-13T13:37:26Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-10-17T03:36:10Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-10-17T00:47:05Z",
+0,
+1
+],
+[
+"IssueComment",
+"2026-10-16T18:36:12Z",
+1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-10-17T08:17:03Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-10-18T14:23:25Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-10-15T18:05:40Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-10-17T10:00:48Z",
+1,
+0
+],
+[
+"RC",
+"2026-10-15T18:21:56Z",
+1,
+0
+],
+[
+"RC",
+"2026-10-14T09:43:56Z",
+0,
+0
+],
+[
+"RC",
+"2026-10-18T03:44:43Z",
+1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/0"
+}
+},
+{
+"p": {
+"title": " but </details>not </details>### What<details>",
+"body": "```### What?中文🚀word > quotehttps://x.y 🚀we 🚀I  but  > quote robust  !1. ## Summary🚀**Bold**:dont <details>?https://x.y \n中文> quote`code`",
+"created_at": "2026-02-14T00:00:00Z",
+"author_association": "MEMBER",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 4,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/1",
+"head": {
+"ref": "copilot/sub-pr-12",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-02-06T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-02-09T23:07:39Z"
+},
+"committer": {
+"date": "2026-02-09T23:07:39Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-12T13:37:57Z"
+},
+"committer": {
+"date": "2026-02-12T13:38:27Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-12T18:34:06Z"
+},
+"committer": {
+"date": "2026-02-12T18:34:06Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-08T08:34:36Z"
+},
+"committer": {
+"date": "2026-02-09T08:34:36Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-16T17:09:39Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-18T10:35:23Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-16T13:03:17Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-14T16:58:03Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-15T07:00:02Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-18T21:00:19Z",
+"body": "thanks"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-15T06:41:12Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-02-17T15:40:31Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-02-14T14:36:43Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-15T07:03:20Z",
+"body": "<!-- provscore-comment --> score"
+}
+],
+"comments": [
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-18T16:31:51Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-15T19:09:19Z"
+}
+],
+"acc": null,
+"out": {
+"title": " but </details>not </details>### What<details>",
+"body": "```### What?中文🚀word > quotehttps://x.y 🚀we 🚀I  but  > quote robust  !1. ## Summary🚀**Bold**:dont <details>?https://x.y \n中文> quote`code`",
+"created_at": "2026-02-14T00:00:00Z",
+"assoc": "MEMBER",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "copilot/sub-pr-12",
+"cross": true,
+"head_repo_created": "2026-02-06T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 4,
+"commit_dates": [
+[
+"2026-02-09T23:07:39Z",
+"2026-02-09T23:07:39Z"
+],
+[
+"2026-02-12T13:37:57Z",
+"2026-02-12T13:38:27Z"
+],
+[
+"2026-02-12T18:34:06Z",
+"2026-02-12T18:34:06Z"
+],
+[
+"2026-02-08T08:34:36Z",
+"2026-02-09T08:34:36Z"
+]
+],
+"commit_messages": [
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-02-16T17:09:39Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-02-18T10:35:23Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-02-15T07:00:02Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-02-18T21:00:19Z",
+1,
+1
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-15T06:41:12Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-02-17T15:40:31Z",
+0,
+0
+],
+[
+"RC",
+"2026-02-18T16:31:51Z",
+0,
+0
+],
+[
+"RC",
+"2026-02-15T19:09:19Z",
+1,
+1
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/1"
+}
+},
+{
+"p": {
+"title": "été ",
+"body": null,
+"created_at": "2026-07-17T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 2,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/2",
+"head": {
+"ref": "fixé-999",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-07-14T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-15T03:06:18Z"
+},
+"committer": {
+"date": "2026-07-15T05:06:18Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-13T23:19:42Z"
+},
+"committer": {
+"date": "2026-07-13T23:20:12Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-07-18T04:37:49Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-19T22:16:17Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-19T13:22:44Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-17T15:52:52Z",
+"body": "lgtm"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-18T10:43:14Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-18T13:25:32Z"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-07-19T23:30:25Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-07-18T01:32:57Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-17T18:24:30Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-07-20T09:27:49Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-07-20T17:27:51Z"
+}
+],
+"comments": [],
+"acc": "2026-01-07T00:00:00Z",
+"out": {
+"title": "été ",
+"body": "",
+"created_at": "2026-07-17T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "User",
+"author_id": 102,
+"account_created": "2026-01-07T00:00:00Z",
+"head_ref": "fixé-999",
+"cross": true,
+"head_repo_created": "2026-07-14T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-07-15T03:06:18Z",
+"2026-07-15T05:06:18Z"
+],
+[
+"2026-07-13T23:19:42Z",
+"2026-07-13T23:20:12Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-07-19T13:22:44Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-07-17T15:52:52Z",
+0,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-07-18T10:43:14Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-07-19T23:30:25Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-18T01:32:57Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-07-20T09:27:49Z",
+0,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/2"
+}
+},
+{
+"p": {
+"title": "trailing newline $",
+"body": "## Summary\n",
+"created_at": "2026-02-17T00:00:00Z",
+"author_association": "COLLABORATOR",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 5,
+"merged_at": "2026-02-18T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/3",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-01-14T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-02-15T07:41:09Z"
+},
+"committer": {
+"date": "2026-02-16T07:41:09Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-10T15:58:28Z"
+},
+"committer": {
+"date": "2026-02-10T15:58:58Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-16T18:47:17Z"
+},
+"committer": {
+"date": "2026-02-17T18:47:17Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-13T05:10:50Z"
+},
+"committer": {
+"date": "2026-02-13T05:10:50Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-16T02:12:12Z"
+},
+"committer": {
+"date": "2026-02-17T02:12:12Z"
+},
+"message": "fix"
+}
+}
+],
+"tl": [
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-17T19:53:40Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-19T17:59:10Z",
+"body": "thanks"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-21T11:20:46Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-21T19:31:40Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-17T12:22:06Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-17T11:18:41Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-21T19:07:46Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-20T11:25:16Z",
+"body": "lgtm"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-19T07:13:17Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-20T16:40:21Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-17T13:12:05Z",
+"body": "thanks"
+}
+],
+"comments": [],
+"acc": "2025-03-10T00:00:00Z",
+"out": {
+"title": "trailing newline $",
+"body": "## Summary\n",
+"created_at": "2026-02-17T00:00:00Z",
+"assoc": "COLLABORATOR",
+"author_type": "User",
+"author_id": 102,
+"account_created": "2025-03-10T00:00:00Z",
+"head_ref": null,
+"cross": false,
+"head_repo_created": "2026-01-14T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 5,
+"commit_dates": [
+[
+"2026-02-15T07:41:09Z",
+"2026-02-16T07:41:09Z"
+],
+[
+"2026-02-10T15:58:28Z",
+"2026-02-10T15:58:58Z"
+],
+[
+"2026-02-16T18:47:17Z",
+"2026-02-17T18:47:17Z"
+],
+[
+"2026-02-13T05:10:50Z",
+"2026-02-13T05:10:50Z"
+],
+[
+"2026-02-16T02:12:12Z",
+"2026-02-17T02:12:12Z"
+]
+],
+"commit_messages": [
+"update docs",
+"fix",
+"update docs",
+"fix",
+"fix"
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-02-17T19:53:40Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-02-19T17:59:10Z",
+0,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-21T11:20:46Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-17T12:22:06Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-02-20T11:25:16Z",
+0,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-02-19T07:13:17Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-02-20T16:40:21Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-02-17T13:12:05Z",
+0,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/3"
+}
+},
+{
+"p": {
+"title": "</details>:I ",
+"body": "https://x.y ## Summarythx https://x.y été dont https://x.y we ?## Summarysrc/a.py not !**Bold**:١٢- [x] word ensure </details></details>AI tool: Claude🚀#12  but we ",
+"created_at": "2026-02-14T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 7,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/4",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-01-28T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-02-13T17:30:27Z"
+},
+"committer": {
+"date": "2026-02-13T17:30:57Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-07T23:09:55Z"
+},
+"committer": {
+"date": "2026-02-08T23:09:55Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-13T20:42:24Z"
+},
+"committer": {
+"date": "2026-02-13T22:42:24Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-12T06:17:03Z"
+},
+"committer": {
+"date": "2026-02-12T06:17:33Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-09T20:13:58Z"
+},
+"committer": {
+"date": "2026-02-10T20:13:58Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-11T01:39:46Z"
+},
+"committer": {
+"date": "2026-02-11T03:39:46Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-02-10T23:00:28Z"
+},
+"committer": {
+"date": "2026-02-10T23:00:58Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-15T07:11:36Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-17T12:55:16Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-14T19:49:55Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-02-16T03:04:51Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-18T07:34:42Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-18T23:41:30Z",
+"body": "lgtm"
+},
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-16T20:38:44Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-02-16T07:42:45Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-02-16T23:55:32Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-18T08:18:55Z"
+},
+{
+"event": "committed",
+"actor": null,
+"created_at": "2026-02-16T17:53:48Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-14T04:35:07Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-18T02:46:40Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-17T11:05:49Z"
+}
+],
+"acc": null,
+"out": {
+"title": "</details>:I ",
+"body": "https://x.y ## Summarythx https://x.y été dont https://x.y we ?## Summarysrc/a.py not !**Bold**:١٢- [x] word ensure </details></details>AI tool: Claude🚀#12  but we ",
+"created_at": "2026-02-14T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": null,
+"cross": true,
+"head_repo_created": "2026-01-28T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 7,
+"commit_dates": [
+[
+"2026-02-13T17:30:27Z",
+"2026-02-13T17:30:57Z"
+],
+[
+"2026-02-07T23:09:55Z",
+"2026-02-08T23:09:55Z"
+],
+[
+"2026-02-13T20:42:24Z",
+"2026-02-13T22:42:24Z"
+],
+[
+"2026-02-12T06:17:03Z",
+"2026-02-12T06:17:33Z"
+],
+[
+"2026-02-09T20:13:58Z",
+"2026-02-10T20:13:58Z"
+],
+[
+"2026-02-11T01:39:46Z",
+"2026-02-11T03:39:46Z"
+],
+[
+"2026-02-10T23:00:28Z",
+"2026-02-10T23:00:58Z"
+]
+],
+"commit_messages": [
+"fix",
+"update docs",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"",
+"",
+""
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-02-17T12:55:16Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-14T19:49:55Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-02-16T03:04:51Z",
+0,
+0
+],
+[
+"IssueComment",
+"2026-02-18T23:41:30Z",
+1,
+1
+],
+[
+"PullRequestReview",
+"2026-02-16T07:42:45Z",
+0,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-14T04:35:07Z",
+-1,
+0
+],
+[
+"RC",
+"2026-02-18T02:46:40Z",
+0,
+0
+],
+[
+"RC",
+"2026-02-17T11:05:49Z",
+1,
+1
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/4"
+}
+},
+{
+"p": {
+"title": "中文dont word ",
+"body": "١٢1. ſ1. ſ\nCopilotdont </details>## Summary- [x] #12 dont \nword !K→I ### What",
+"created_at": "2026-08-17T00:00:00Z",
+"author_association": "FIRST_TIMER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 1,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/5",
+"head": {
+"ref": "fixé-999",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-07-29T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-08-10T12:03:22Z"
+},
+"committer": {
+"date": "2026-08-10T14:03:22Z"
+},
+"message": "fix"
+}
+}
+],
+"tl": [
+{
+"event": "reviewed",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"submitted_at": "2026-08-21T23:58:48Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-08-18T02:01:22Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-21T13:57:44Z"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-08-21T08:00:31Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-18T08:58:48Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "committed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-08-20T06:35:52Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-08-20T00:52:42Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-19T09:18:35Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-17T12:42:02Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-08-17T18:55:10Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-08-18T04:40:20Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-19T06:52:33Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-08-19T19:31:56Z"
+}
+],
+"acc": "2020-08-08T00:00:00Z",
+"out": {
+"title": "中文dont word ",
+"body": "١٢1. ſ1. ſ\nCopilotdont </details>## Summary- [x] #12 dont \nword !K→I ### What",
+"created_at": "2026-08-17T00:00:00Z",
+"assoc": "FIRST_TIMER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2020-08-08T00:00:00Z",
+"head_ref": "fixé-999",
+"cross": false,
+"head_repo_created": "2026-07-29T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-08-10T12:03:22Z",
+"2026-08-10T14:03:22Z"
+]
+],
+"commit_messages": [
+"fix"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-08-21T23:58:48Z",
+0,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-08-18T02:01:22Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-08-21T08:00:31Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-08-19T09:18:35Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-08-17T18:55:10Z",
+-1,
+0
+],
+[
+"RC",
+"2026-08-18T04:40:20Z",
+0,
+0
+],
+[
+"RC",
+"2026-08-19T06:52:33Z",
+1,
+0
+],
+[
+"RC",
+"2026-08-19T19:31:56Z",
+0,
+1
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/5"
+}
+},
+{
+"p": {
+"title": "Fix crash",
+"body": "## Summary\r\nFixes #123 by checking `None` first.\r\n\r\n## Testing\r\nRan `pytest -k foo` locally.\r\n",
+"created_at": "2026-01-09T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 5,
+"merged_at": "2026-01-10T03:46:39Z",
+"state": "open",
+"html_url": "https://github.com/o/r/pull/6",
+"head": {
+"ref": null,
+"repo": null
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-01-02T20:59:24Z"
+},
+"committer": {
+"date": "2026-01-02T20:59:24Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-03T15:34:42Z"
+},
+"committer": {
+"date": "2026-01-03T17:34:42Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-05T15:49:33Z"
+},
+"committer": {
+"date": "2026-01-06T15:49:33Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-06T08:25:02Z"
+},
+"committer": {
+"date": "2026-01-06T08:25:02Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-08T13:46:31Z"
+},
+"committer": {
+"date": "2026-01-08T13:47:01Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-01-11T20:31:50Z"
+},
+{
+"event": "reviewed",
+"user": null,
+"submitted_at": "2026-01-13T09:22:37Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-01-11T23:44:14Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-13T14:22:05Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-01-12T04:42:03Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-01-13T10:08:43Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-01-12T04:08:08Z"
+},
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-01-10T13:21:26Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-01-12T16:45:19Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-01-09T20:33:23Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-01-12T11:26:51Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-01-10T05:16:04Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-01-12T06:02:47Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-12T01:16:48Z"
+}
+],
+"acc": null,
+"out": {
+"title": "Fix crash",
+"body": "## Summary\r\nFixes #123 by checking `None` first.\r\n\r\n## Testing\r\nRan `pytest -k foo` locally.\r\n",
+"created_at": "2026-01-09T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": null,
+"cross": true,
+"head_repo_created": null,
+"n_body_edits": null,
+"n_commits": 5,
+"commit_dates": [
+[
+"2026-01-02T20:59:24Z",
+"2026-01-02T20:59:24Z"
+],
+[
+"2026-01-03T15:34:42Z",
+"2026-01-03T17:34:42Z"
+],
+[
+"2026-01-05T15:49:33Z",
+"2026-01-06T15:49:33Z"
+],
+[
+"2026-01-06T08:25:02Z",
+"2026-01-06T08:25:02Z"
+],
+[
+"2026-01-08T13:46:31Z",
+"2026-01-08T13:47:01Z"
+]
+],
+"commit_messages": [
+"fix",
+"",
+"fix",
+"",
+"update docs"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-01-13T09:22:37Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-11T23:44:14Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-13T14:22:05Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-01-12T04:42:03Z",
+0,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-13T10:08:43Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-12T04:08:08Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-10T13:21:26Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-01-12T16:45:19Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-01-09T20:33:23Z",
+1,
+1
+],
+[
+"RC",
+"2026-01-12T11:26:51Z",
+1,
+1
+],
+[
+"RC",
+"2026-01-10T05:16:04Z",
+0,
+0
+],
+[
+"RC",
+"2026-01-12T06:02:47Z",
+0,
+0
+],
+[
+"RC",
+"2026-01-12T01:16:48Z",
+0,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/6"
+}
+},
+{
+"p": {
+"title": "co-authored-by: claudeword <!-- c -->",
+"body": "\nwe Copilot<details>!—:.we <details>\rnot \trobust **Bold**:\r`code`## Summary—ſ–.\r\n`code`   AI tool: Claude co-authored-by: claude!#12 **Bold**:co-authored-by: claude<details>**Bold**:?:!<!-- c -->#12 * Copilothttps://x.y ?K–- [x] 🚀été Kſ\n    dont dont <details>\r`code`",
+"created_at": "2026-07-31T00:00:00Z",
+"author_association": "OWNER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 6,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/7",
+"head": {
+"ref": "main",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-07-05T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-27T17:35:09Z"
+},
+"committer": {
+"date": "2026-07-27T17:35:39Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-25T00:23:34Z"
+},
+"committer": {
+"date": "2026-07-25T00:24:04Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-25T17:40:57Z"
+},
+"committer": {
+"date": "2026-07-26T17:40:57Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-29T16:21:51Z"
+},
+"committer": {
+"date": "2026-07-29T16:22:21Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-30T15:25:57Z"
+},
+"committer": {
+"date": "2026-07-30T17:25:57Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-30T17:21:48Z"
+},
+"committer": {
+"date": "2026-07-30T17:21:48Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "reviewed",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"submitted_at": "2026-08-04T04:03:23Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-08-04T09:22:56Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-03T18:15:36Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-31T15:16:30Z"
+}
+],
+"acc": "2017-04-29T00:00:00Z",
+"out": {
+"title": "co-authored-by: claudeword <!-- c -->",
+"body": "\nwe Copilot<details>!—:.we <details>\rnot \trobust **Bold**:\r`code`## Summary—ſ–.\r\n`code`   AI tool: Claude co-authored-by: claude!#12 **Bold**:co-authored-by: claude<details>**Bold**:?:!<!-- c -->#12 * Copilothttps://x.y ?K–- [x] 🚀été Kſ\n    dont dont <details>\r`code`",
+"created_at": "2026-07-31T00:00:00Z",
+"assoc": "OWNER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2017-04-29T00:00:00Z",
+"head_ref": "main",
+"cross": false,
+"head_repo_created": "2026-07-05T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 6,
+"commit_dates": [
+[
+"2026-07-27T17:35:09Z",
+"2026-07-27T17:35:39Z"
+],
+[
+"2026-07-25T00:23:34Z",
+"2026-07-25T00:24:04Z"
+],
+[
+"2026-07-25T17:40:57Z",
+"2026-07-26T17:40:57Z"
+],
+[
+"2026-07-29T16:21:51Z",
+"2026-07-29T16:22:21Z"
+],
+[
+"2026-07-30T15:25:57Z",
+"2026-07-30T17:25:57Z"
+],
+[
+"2026-07-30T17:21:48Z",
+"2026-07-30T17:21:48Z"
+]
+],
+"commit_messages": [
+"",
+"update docs",
+"update docs",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-08-04T04:03:23Z",
+1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-08-04T09:22:56Z",
+-1,
+0
+],
+[
+"RC",
+"2026-08-03T18:15:36Z",
+0,
+0
+],
+[
+"RC",
+"2026-07-31T15:16:30Z",
+0,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/7"
+}
+},
+{
+"p": {
+"title": "",
+"body": "robust  but <!-- c -->\n.<!-- c -->1. \nsrc/a.py https://x.y ensure **Bold**:src/a.py  . ?we - [x] ### What## Summary`code`Copilot**Bold**:١٢ensure \tensure AI tool: Claudeword \t:robust →–\rK:ensure —co-authored-by: claude- [x] \tco-authored-by: claude## Summary🚀:\t—Copilot",
+"created_at": "2026-09-29T00:00:00Z",
+"author_association": null,
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 3,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/8",
+"head": {
+"ref": "feature/abc123def",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-09-18T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-09-22T09:51:25Z"
+},
+"committer": {
+"date": "2026-09-22T09:51:55Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-24T18:45:20Z"
+},
+"committer": {
+"date": "2026-09-24T18:45:50Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-25T04:15:11Z"
+},
+"committer": {
+"date": "2026-09-25T04:15:41Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "reviewed",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"submitted_at": "2026-09-29T19:30:19Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"submitted_at": "2026-10-03T09:48:55Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-10-01T08:29:30Z",
+"body": "lgtm"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-02T07:07:13Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-30T05:13:16Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-29T13:59:21Z"
+},
+{
+"event": "reviewed",
+"user": null,
+"submitted_at": "2026-10-03T03:22:45Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-09-29T16:48:28Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-10-02T20:25:45Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-10-02T01:13:24Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-10-03T20:55:21Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-29T15:27:45Z",
+"body": "lgtm"
+}
+],
+"comments": [],
+"acc": "2017-04-27T00:00:00Z",
+"out": {
+"title": "",
+"body": "robust  but <!-- c -->\n.<!-- c -->1. \nsrc/a.py https://x.y ensure **Bold**:src/a.py  . ?we - [x] ### What## Summary`code`Copilot**Bold**:١٢ensure \tensure AI tool: Claudeword \t:robust →–\rK:ensure —co-authored-by: claude- [x] \tco-authored-by: claude## Summary🚀:\t—Copilot",
+"created_at": "2026-09-29T00:00:00Z",
+"assoc": null,
+"author_type": "User",
+"author_id": 102,
+"account_created": "2017-04-27T00:00:00Z",
+"head_ref": "feature/abc123def",
+"cross": false,
+"head_repo_created": "2026-09-18T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 3,
+"commit_dates": [
+[
+"2026-09-22T09:51:25Z",
+"2026-09-22T09:51:55Z"
+],
+[
+"2026-09-24T18:45:20Z",
+"2026-09-24T18:45:50Z"
+],
+[
+"2026-09-25T04:15:11Z",
+"2026-09-25T04:15:41Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-09-29T19:30:19Z",
+0,
+0
+],
+[
+"PullRequestReview",
+"2026-10-03T09:48:55Z",
+1,
+0
+],
+[
+"IssueComment",
+"2026-10-01T08:29:30Z",
+0,
+1
+],
+[
+"ReadyForReviewEvent",
+"2026-10-02T07:07:13Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-09-29T13:59:21Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-10-03T03:22:45Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-09-29T16:48:28Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-09-29T15:27:45Z",
+0,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/8"
+}
+},
+{
+"p": {
+"title": "co-authored-by: clauderobust <!-- c -->* ſ",
+"body": "robust Word. ensure ",
+"created_at": "2026-10-24T00:00:00Z",
+"author_association": "NONE",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 0,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/9",
+"head": {
+"ref": "main",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-10-22T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [],
+"tl": [
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-24T11:18:07Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-25T23:35:51Z"
+}
+],
+"comments": [],
+"acc": "2017-05-05T00:00:00Z",
+"out": {
+"title": "co-authored-by: clauderobust <!-- c -->* ſ",
+"body": "robust Word. ensure ",
+"created_at": "2026-10-24T00:00:00Z",
+"assoc": "NONE",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2017-05-05T00:00:00Z",
+"head_ref": "main",
+"cross": true,
+"head_repo_created": "2026-10-22T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 0,
+"commit_dates": [],
+"commit_messages": [],
+"events": [],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/9"
+}
+},
+{
+"p": {
+"title": "I ",
+"body": "\nhttps://x.y \nwe !:not ensure !\nco-authored-by: claude<details>?.🚀<details><details>robust → ",
+"created_at": "2026-07-09T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 6,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/10",
+"head": {
+"ref": "patch-1",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-06-14T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-06T15:09:56Z"
+},
+"committer": {
+"date": "2026-07-06T15:10:26Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-02T18:42:22Z"
+},
+"committer": {
+"date": "2026-07-02T18:42:22Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-07T23:17:35Z"
+},
+"committer": {
+"date": "2026-07-08T23:17:35Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-02T21:06:55Z"
+},
+"committer": {
+"date": "2026-07-02T23:06:55Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-05T14:35:07Z"
+},
+"committer": {
+"date": "2026-07-05T14:35:07Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-04T01:51:00Z"
+},
+"committer": {
+"date": "2026-07-04T01:51:30Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "labeled",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-13T15:44:30Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-11T11:05:27Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"submitted_at": "2026-07-09T10:16:29Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-10T19:56:12Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-09T01:32:34Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-07-09T07:13:08Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-07-13T01:00:24Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-10T07:27:51Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-12T05:38:07Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-11T08:44:19Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-12T21:32:11Z"
+}
+],
+"acc": null,
+"out": {
+"title": "I ",
+"body": "\nhttps://x.y \nwe !:not ensure !\nco-authored-by: claude<details>?.🚀<details><details>robust → ",
+"created_at": "2026-07-09T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "patch-1",
+"cross": false,
+"head_repo_created": "2026-06-14T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 6,
+"commit_dates": [
+[
+"2026-07-06T15:09:56Z",
+"2026-07-06T15:10:26Z"
+],
+[
+"2026-07-02T18:42:22Z",
+"2026-07-02T18:42:22Z"
+],
+[
+"2026-07-07T23:17:35Z",
+"2026-07-08T23:17:35Z"
+],
+[
+"2026-07-02T21:06:55Z",
+"2026-07-02T23:06:55Z"
+],
+[
+"2026-07-05T14:35:07Z",
+"2026-07-05T14:35:07Z"
+],
+[
+"2026-07-04T01:51:00Z",
+"2026-07-04T01:51:30Z"
+]
+],
+"commit_messages": [
+"fix",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-07-11T11:05:27Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-07-09T10:16:29Z",
+0,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-07-09T01:32:34Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-09T07:13:08Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-07-13T01:00:24Z",
+1,
+1
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-10T07:27:51Z",
+-1,
+0
+],
+[
+"RC",
+"2026-07-12T05:38:07Z",
+0,
+0
+],
+[
+"RC",
+"2026-07-11T08:44:19Z",
+0,
+0
+],
+[
+"RC",
+"2026-07-12T21:32:11Z",
+0,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/10"
+}
+},
+{
+"p": {
+"title": "decl field variants",
+"body": null,
+"created_at": "2026-01-06T00:00:00Z",
+"author_association": null,
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 1,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/11",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2025-12-04T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-01-02T20:41:23Z"
+},
+"committer": {
+"date": "2026-01-02T22:41:23Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-01-09T01:57:23Z"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-01-09T10:43:04Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-09T20:55:02Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-09T08:00:52Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-08T08:16:36Z"
+}
+],
+"comments": [],
+"acc": "2021-07-18T00:00:00Z",
+"out": {
+"title": "decl field variants",
+"body": "",
+"created_at": "2026-01-06T00:00:00Z",
+"assoc": null,
+"author_type": "User",
+"author_id": 101,
+"account_created": "2021-07-18T00:00:00Z",
+"head_ref": null,
+"cross": true,
+"head_repo_created": "2025-12-04T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-01-02T20:41:23Z",
+"2026-01-02T22:41:23Z"
+]
+],
+"commit_messages": [
+"update docs"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-01-09T01:57:23Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-01-09T10:43:04Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-01-09T08:00:52Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-08T08:16:36Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/11"
+}
+},
+{
+"p": {
+"title": " but I </details>:\t",
+"body": "🚀!dont !word  but word AI tool: Claude\rensure `code`\rété co-authored-by: claudeword ſnot * été **Bold**:\n but 1. Generated with Claude CodeI .#12 robust dont !robust →#12 ensure :?### What\r \t\r!ensure thx ### Whatthx   but ### Whatété ",
+"created_at": "2026-09-05T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 4,
+"merged_at": "2026-09-06T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/12",
+"head": {
+"ref": "Claude_x",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-08-10T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-08-29T04:42:02Z"
+},
+"committer": {
+"date": "2026-08-29T06:42:02Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-04T16:10:34Z"
+},
+"committer": {
+"date": "2026-09-04T16:10:34Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-04T11:32:29Z"
+},
+"committer": {
+"date": "2026-09-04T11:32:59Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-31T06:25:02Z"
+},
+"committer": {
+"date": "2026-08-31T06:25:02Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-08T12:43:22Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-09-05T10:42:17Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-07T14:33:09Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-06T12:32:35Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-05T06:37:00Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-09T21:59:21Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-05T21:01:28Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-08T15:54:32Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-05T07:20:23Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-07T18:21:52Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-05T07:34:52Z",
+"body": "<!-- provscore-comment --> score"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": " but I </details>:\t",
+"body": "🚀!dont !word  but word AI tool: Claude\rensure `code`\rété co-authored-by: claudeword ſnot * été **Bold**:\n but 1. Generated with Claude CodeI .#12 robust dont !robust →#12 ensure :?### What\r \t\r!ensure thx ### Whatthx   but ### Whatété ",
+"created_at": "2026-09-05T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "Claude_x",
+"cross": true,
+"head_repo_created": "2026-08-10T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 4,
+"commit_dates": [
+[
+"2026-08-29T04:42:02Z",
+"2026-08-29T06:42:02Z"
+],
+[
+"2026-09-04T16:10:34Z",
+"2026-09-04T16:10:34Z"
+],
+[
+"2026-09-04T11:32:29Z",
+"2026-09-04T11:32:59Z"
+],
+[
+"2026-08-31T06:25:02Z",
+"2026-08-31T06:25:02Z"
+]
+],
+"commit_messages": [
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"",
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-09-08T12:43:22Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-09-09T21:59:21Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-09-07T18:21:52Z",
+-1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/12"
+}
+},
+{
+"p": {
+"title": "### WhatK中文",
+"body": "Generated with Claude Codewe Copilot**Bold**:dont K### What\r\r\nensure ensure </details>ensure https://x.y `code`été \rdont \t## Summary١٢> quote",
+"created_at": "2026-05-29T00:00:00Z",
+"author_association": "MEMBER",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 2,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/13",
+"head": {
+"ref": "main",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-05-02T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-05-26T02:33:28Z"
+},
+"committer": {
+"date": "2026-05-27T02:33:28Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-22T21:30:21Z"
+},
+"committer": {
+"date": "2026-05-22T23:30:21Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-06-02T03:45:57Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-06-02T05:48:18Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-06-01T20:12:07Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-05-30T03:38:37Z"
+}
+],
+"comments": [],
+"acc": "2026-02-07T00:00:00Z",
+"out": {
+"title": "### WhatK中文",
+"body": "Generated with Claude Codewe Copilot**Bold**:dont K### What\r\r\nensure ensure </details>ensure https://x.y `code`été \rdont \t## Summary١٢> quote",
+"created_at": "2026-05-29T00:00:00Z",
+"assoc": "MEMBER",
+"author_type": "User",
+"author_id": 102,
+"account_created": "2026-02-07T00:00:00Z",
+"head_ref": "main",
+"cross": false,
+"head_repo_created": "2026-05-02T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-05-26T02:33:28Z",
+"2026-05-27T02:33:28Z"
+],
+[
+"2026-05-22T21:30:21Z",
+"2026-05-22T23:30:21Z"
+]
+],
+"commit_messages": [
+"fix",
+"update docs"
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-06-02T03:45:57Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-06-01T20:12:07Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-05-30T03:38:37Z",
+-1,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/13"
+}
+},
+{
+"p": {
+"title": "long sentences",
+"body": "Sentence number 0 has exactly six words. Sentence number 1 has exactly six words. Sentence number 2 has exactly six words. Sentence number 3 has exactly six words. Sentence number 4 has exactly six words. Sentence number 5 has exactly six words. Sentence number 6 has exactly six words. Sentence number 7 has exactly six words. Sentence number 8 has exactly six words. Sentence number 9 has exactly six words. Sentence number 10 has exactly six words. Sentence number 11 has exactly six words. Sentence number 12 has exactly six words. Sentence number 13 has exactly six words. Sentence number 14 has exactly six words. Sentence number 15 has exactly six words. Sentence number 16 has exactly six words. Sentence number 17 has exactly six words. Sentence number 18 has exactly six words. Sentence number 19 has exactly six words. Sentence number 20 has exactly six words. Sentence number 21 has exactly six words. Sentence number 22 has exactly six words. Sentence number 23 has exactly six words. Sentence number 24 has exactly six words. Sentence number 25 has exactly six words. Sentence number 26 has exactly six words. Sentence number 27 has exactly six words. Sentence number 28 has exactly six words. Sentence number 29 has exactly six words.",
+"created_at": "2026-02-07T00:00:00Z",
+"author_association": "COLLABORATOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 1,
+"merged_at": "2026-02-08T03:46:39Z",
+"state": "open",
+"html_url": "https://github.com/o/r/pull/14",
+"head": {
+"ref": "fixé-999",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-01-01T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-02-05T01:08:49Z"
+},
+"committer": {
+"date": "2026-02-05T01:09:19Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "ready_for_review",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-08T06:40:32Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-10T00:00:11Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-07T10:49:39Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-09T17:08:39Z"
+},
+{
+"event": "committed",
+"actor": null,
+"created_at": "2026-02-11T15:57:26Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-09T16:42:41Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-09T08:48:58Z"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": "long sentences",
+"body": "Sentence number 0 has exactly six words. Sentence number 1 has exactly six words. Sentence number 2 has exactly six words. Sentence number 3 has exactly six words. Sentence number 4 has exactly six words. Sentence number 5 has exactly six words. Sentence number 6 has exactly six words. Sentence number 7 has exactly six words. Sentence number 8 has exactly six words. Sentence number 9 has exactly six words. Sentence number 10 has exactly six words. Sentence number 11 has exactly six words. Sentence number 12 has exactly six words. Sentence number 13 has exactly six words. Sentence number 14 has exactly six words. Sentence number 15 has exactly six words. Sentence number 16 has exactly six words. Sentence number 17 has exactly six words. Sentence number 18 has exactly six words. Sentence number 19 has exactly six words. Sentence number 20 has exactly six words. Sentence number 21 has exactly six words. Sentence number 22 has exactly six words. Sentence number 23 has exactly six words. Sentence number 24 has exactly six words. Sentence number 25 has exactly six words. Sentence number 26 has exactly six words. Sentence number 27 has exactly six words. Sentence number 28 has exactly six words. Sentence number 29 has exactly six words.",
+"created_at": "2026-02-07T00:00:00Z",
+"assoc": "COLLABORATOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "fixé-999",
+"cross": true,
+"head_repo_created": "2026-01-01T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-02-05T01:08:49Z",
+"2026-02-05T01:09:19Z"
+]
+],
+"commit_messages": [
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-02-08T06:40:32Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-10T00:00:11Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-02-09T08:48:58Z",
+-1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/14"
+}
+},
+{
+"p": {
+"title": "",
+"body": "robust  but <!-- c -->\n.<!-- c -->1. \nsrc/a.py https://x.y ensure **Bold**:src/a.py  . ?we - [x] ### What## Summary`code`Copilot**Bold**:١٢ensure \tensure AI tool: Claudeword \t:robust →–\rK:ensure —co-authored-by: claude- [x] \tco-authored-by: claude## Summary🚀:\t—Copilot",
+"created_at": "2026-10-06T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 1,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/15",
+"head": {
+"ref": "copilot/sub-pr-12",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-09-29T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-09-30T18:10:28Z"
+},
+"committer": {
+"date": "2026-10-01T18:10:28Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-06T11:04:47Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-10-10T00:25:30Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-10T05:13:55Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-10T09:35:07Z"
+}
+],
+"comments": [],
+"acc": "2023-02-23T00:00:00Z",
+"out": {
+"title": "",
+"body": "robust  but <!-- c -->\n.<!-- c -->1. \nsrc/a.py https://x.y ensure **Bold**:src/a.py  . ?we - [x] ### What## Summary`code`Copilot**Bold**:١٢ensure \tensure AI tool: Claudeword \t:robust →–\rK:ensure —co-authored-by: claude- [x] \tco-authored-by: claude## Summary🚀:\t—Copilot",
+"created_at": "2026-10-06T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2023-02-23T00:00:00Z",
+"head_ref": "copilot/sub-pr-12",
+"cross": false,
+"head_repo_created": "2026-09-29T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-09-30T18:10:28Z",
+"2026-10-01T18:10:28Z"
+]
+],
+"commit_messages": [
+""
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-10-10T00:25:30Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-10-10T05:13:55Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-10-10T09:35:07Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/15"
+}
+},
+{
+"p": {
+"title": "supplementary",
+"body": "😀 grin 🧠 brain 🫠 melting. 𐍈 gothic letter word. 𝐀 math bold A here.",
+"created_at": "2026-08-13T00:00:00Z",
+"author_association": "NONE",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 8,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/16",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-07-11T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-08-09T07:13:52Z"
+},
+"committer": {
+"date": "2026-08-10T07:13:52Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-10T07:34:01Z"
+},
+"committer": {
+"date": "2026-08-11T07:34:01Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-11T23:26:59Z"
+},
+"committer": {
+"date": "2026-08-12T01:26:59Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-12T16:58:32Z"
+},
+"committer": {
+"date": "2026-08-12T18:58:32Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-08T07:06:34Z"
+},
+"committer": {
+"date": "2026-08-08T07:07:04Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-08T06:19:58Z"
+},
+"committer": {
+"date": "2026-08-08T06:20:28Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-10T20:33:50Z"
+},
+"committer": {
+"date": "2026-08-10T20:33:50Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-09T14:01:14Z"
+},
+"committer": {
+"date": "2026-08-09T14:01:14Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "commented",
+"user": null,
+"created_at": "2026-08-13T23:06:36Z",
+"body": "thanks"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-16T22:50:18Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-08-13T09:19:44Z"
+},
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-08-14T20:29:16Z"
+},
+{
+"event": "committed",
+"actor": null,
+"created_at": "2026-08-13T12:14:24Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-14T15:51:08Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-14T21:42:05Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-16T20:21:05Z",
+"body": "thanks"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": "supplementary",
+"body": "😀 grin 🧠 brain 🫠 melting. 𐍈 gothic letter word. 𝐀 math bold A here.",
+"created_at": "2026-08-13T00:00:00Z",
+"assoc": "NONE",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": null,
+"cross": true,
+"head_repo_created": "2026-07-11T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 8,
+"commit_dates": [
+[
+"2026-08-09T07:13:52Z",
+"2026-08-10T07:13:52Z"
+],
+[
+"2026-08-10T07:34:01Z",
+"2026-08-11T07:34:01Z"
+],
+[
+"2026-08-11T23:26:59Z",
+"2026-08-12T01:26:59Z"
+],
+[
+"2026-08-12T16:58:32Z",
+"2026-08-12T18:58:32Z"
+],
+[
+"2026-08-08T07:06:34Z",
+"2026-08-08T07:07:04Z"
+],
+[
+"2026-08-08T06:19:58Z",
+"2026-08-08T06:20:28Z"
+],
+[
+"2026-08-10T20:33:50Z",
+"2026-08-10T20:33:50Z"
+],
+[
+"2026-08-09T14:01:14Z",
+"2026-08-09T14:01:14Z"
+]
+],
+"commit_messages": [
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"IssueComment",
+"2026-08-13T23:06:36Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-08-16T22:50:18Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-08-14T20:29:16Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-08-14T15:51:08Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-08-16T20:21:05Z",
+0,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/16"
+}
+},
+{
+"p": {
+"title": "",
+"body": "src/a.py –we \r\n**Bold**: word \tword Generated with Claude Code🚀.Generated with Claude Code### What**Bold**:https://x.y * !<!-- c -->\t**Bold**:\r> quote> quote?AI tool: Claudeensure –\r\n> quote—robust  ## Summaryensure    > quote**Bold**:?we —* Word. </details>\r\nGenerated with Claude Code\t<details>K</details>I :AI tool: Claude</details>https://x.y  </details>中文!",
+"created_at": "2026-06-22T00:00:00Z",
+"author_association": "MEMBER",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 5,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/17",
+"head": {
+"ref": "patch-1",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-06-05T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-06-20T08:10:44Z"
+},
+"committer": {
+"date": "2026-06-21T08:10:44Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-06-15T11:29:19Z"
+},
+"committer": {
+"date": "2026-06-15T11:29:19Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-06-17T00:24:09Z"
+},
+"committer": {
+"date": "2026-06-17T02:24:09Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-06-17T09:54:23Z"
+},
+"committer": {
+"date": "2026-06-17T09:54:23Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-06-15T10:19:23Z"
+},
+"committer": {
+"date": "2026-06-15T10:19:23Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-06-24T13:24:05Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"submitted_at": "2026-06-26T11:56:59Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-06-26T03:37:28Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-06-23T05:45:45Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-06-25T05:03:05Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-06-22T08:37:21Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-06-26T10:25:34Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-06-25T22:22:08Z",
+"body": "lgtm"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-06-22T09:04:46Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-06-22T02:30:02Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-06-26T20:34:02Z"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": "",
+"body": "src/a.py –we \r\n**Bold**: word \tword Generated with Claude Code🚀.Generated with Claude Code### What**Bold**:https://x.y * !<!-- c -->\t**Bold**:\r> quote> quote?AI tool: Claudeensure –\r\n> quote—robust  ## Summaryensure    > quote**Bold**:?we —* Word. </details>\r\nGenerated with Claude Code\t<details>K</details>I :AI tool: Claude</details>https://x.y  </details>中文!",
+"created_at": "2026-06-22T00:00:00Z",
+"assoc": "MEMBER",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "patch-1",
+"cross": true,
+"head_repo_created": "2026-06-05T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 5,
+"commit_dates": [
+[
+"2026-06-20T08:10:44Z",
+"2026-06-21T08:10:44Z"
+],
+[
+"2026-06-15T11:29:19Z",
+"2026-06-15T11:29:19Z"
+],
+[
+"2026-06-17T00:24:09Z",
+"2026-06-17T02:24:09Z"
+],
+[
+"2026-06-17T09:54:23Z",
+"2026-06-17T09:54:23Z"
+],
+[
+"2026-06-15T10:19:23Z",
+"2026-06-15T10:19:23Z"
+]
+],
+"commit_messages": [
+"",
+"fix",
+"fix",
+"",
+"update docs"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-06-26T11:56:59Z",
+0,
+0
+],
+[
+"PullRequestReview",
+"2026-06-26T03:37:28Z",
+0,
+0
+],
+[
+"PullRequestReview",
+"2026-06-23T05:45:45Z",
+1,
+1
+],
+[
+"ReadyForReviewEvent",
+"2026-06-25T05:03:05Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-06-22T08:37:21Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-06-26T10:25:34Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-06-25T22:22:08Z",
+1,
+1
+],
+[
+"ConvertToDraftEvent",
+"2026-06-26T20:34:02Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/17"
+}
+},
+{
+"p": {
+"title": "   </details>Generated with Claude Code",
+"body": "co-authored-by: clauderobust Generated with Claude CodeKco-authored-by: claudethx <!-- c -->not robust \t````code` \tWord. Generated with Claude Codeété →not 1. \n#12 <details>ſ",
+"created_at": "2026-10-08T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 8,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/18",
+"head": {
+"ref": "main",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-09-29T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-10-02T04:20:18Z"
+},
+"committer": {
+"date": "2026-10-02T06:20:18Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-03T02:43:47Z"
+},
+"committer": {
+"date": "2026-10-03T04:43:47Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-02T03:25:44Z"
+},
+"committer": {
+"date": "2026-10-02T03:26:14Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-07T09:31:19Z"
+},
+"committer": {
+"date": "2026-10-07T09:31:49Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-03T07:52:03Z"
+},
+"committer": {
+"date": "2026-10-03T09:52:03Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-05T02:47:24Z"
+},
+"committer": {
+"date": "2026-10-05T02:47:24Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-03T11:46:31Z"
+},
+"committer": {
+"date": "2026-10-04T11:46:31Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-02T21:14:50Z"
+},
+"committer": {
+"date": "2026-10-02T21:15:20Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "committed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-10-08T21:04:44Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-10-08T19:05:42Z"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": "   </details>Generated with Claude Code",
+"body": "co-authored-by: clauderobust Generated with Claude CodeKco-authored-by: claudethx <!-- c -->not robust \t````code` \tWord. Generated with Claude Codeété →not 1. \n#12 <details>ſ",
+"created_at": "2026-10-08T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "main",
+"cross": false,
+"head_repo_created": "2026-09-29T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 8,
+"commit_dates": [
+[
+"2026-10-02T04:20:18Z",
+"2026-10-02T06:20:18Z"
+],
+[
+"2026-10-03T02:43:47Z",
+"2026-10-03T04:43:47Z"
+],
+[
+"2026-10-02T03:25:44Z",
+"2026-10-02T03:26:14Z"
+],
+[
+"2026-10-07T09:31:19Z",
+"2026-10-07T09:31:49Z"
+],
+[
+"2026-10-03T07:52:03Z",
+"2026-10-03T09:52:03Z"
+],
+[
+"2026-10-05T02:47:24Z",
+"2026-10-05T02:47:24Z"
+],
+[
+"2026-10-03T11:46:31Z",
+"2026-10-04T11:46:31Z"
+],
+[
+"2026-10-02T21:14:50Z",
+"2026-10-02T21:15:20Z"
+]
+],
+"commit_messages": [
+"",
+"fix",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+""
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-10-08T19:05:42Z",
+-1,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/18"
+}
+},
+{
+"p": {
+"title": "> quoteWord. 1. ?",
+"body": "co-authored-by: claude<!-- c --><!-- c -->> quote→ ١٢   ",
+"created_at": "2026-09-03T00:00:00Z",
+"author_association": "COLLABORATOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 7,
+"merged_at": "2026-09-04T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/19",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-08-13T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-09-01T23:51:57Z"
+},
+"committer": {
+"date": "2026-09-02T01:51:57Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-31T17:18:37Z"
+},
+"committer": {
+"date": "2026-09-01T17:18:37Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-01T21:30:37Z"
+},
+"committer": {
+"date": "2026-09-02T21:30:37Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-02T13:09:30Z"
+},
+"committer": {
+"date": "2026-09-03T13:09:30Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-09-01T02:06:36Z"
+},
+"committer": {
+"date": "2026-09-01T04:06:36Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-30T05:29:19Z"
+},
+"committer": {
+"date": "2026-08-31T05:29:19Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-27T05:56:23Z"
+},
+"committer": {
+"date": "2026-08-27T07:56:23Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "labeled",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-05T04:23:11Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-03T15:24:04Z",
+"body": "thanks"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-07T12:44:12Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-06T23:14:11Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-05T06:55:23Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-04T10:35:06Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-09-03T16:30:14Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-07T20:25:42Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-09-06T17:43:16Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-09-06T19:25:33Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-09-05T01:08:09Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-06T08:54:45Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-04T13:20:51Z"
+}
+],
+"acc": "2021-08-29T00:00:00Z",
+"out": {
+"title": "> quoteWord. 1. ?",
+"body": "co-authored-by: claude<!-- c --><!-- c -->> quote→ ١٢   ",
+"created_at": "2026-09-03T00:00:00Z",
+"assoc": "COLLABORATOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2021-08-29T00:00:00Z",
+"head_ref": null,
+"cross": true,
+"head_repo_created": "2026-08-13T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 7,
+"commit_dates": [
+[
+"2026-09-01T23:51:57Z",
+"2026-09-02T01:51:57Z"
+],
+[
+"2026-08-31T17:18:37Z",
+"2026-09-01T17:18:37Z"
+],
+[
+"2026-09-01T21:30:37Z",
+"2026-09-02T21:30:37Z"
+],
+[
+"2026-09-02T13:09:30Z",
+"2026-09-03T13:09:30Z"
+],
+[
+"2026-09-01T02:06:36Z",
+"2026-09-01T04:06:36Z"
+],
+[
+"2026-08-30T05:29:19Z",
+"2026-08-31T05:29:19Z"
+],
+[
+"2026-08-27T05:56:23Z",
+"2026-08-27T07:56:23Z"
+]
+],
+"commit_messages": [
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"",
+"update docs",
+"fix",
+""
+],
+"events": [
+[
+"IssueComment",
+"2026-09-03T15:24:04Z",
+0,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-09-07T12:44:12Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-09-05T06:55:23Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-09-03T16:30:14Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-09-07T20:25:42Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-09-06T19:25:33Z",
+0,
+1
+],
+[
+"RC",
+"2026-09-05T01:08:09Z",
+0,
+1
+],
+[
+"RC",
+"2026-09-06T08:54:45Z",
+0,
+0
+],
+[
+"RC",
+"2026-09-04T13:20:51Z",
+1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/19"
+}
+},
+{
+"p": {
+"title": "",
+"body": "中文thx * K中文١٢#12  we  `code`:ensure 中文co-authored-by: claudeco-authored-by: claude**Bold**:—\rdont src/a.py 🚀AI tool: ClaudeWord. word AI tool: Claude but \rWord. :—Word. word thx ?",
+"created_at": "2026-03-09T00:00:00Z",
+"author_association": "NONE",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 2,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/20",
+"head": {
+"ref": "feature/abc123def",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-02-13T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-03-06T19:36:32Z"
+},
+"committer": {
+"date": "2026-03-06T19:37:02Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-03-08T13:22:32Z"
+},
+"committer": {
+"date": "2026-03-09T13:22:32Z"
+},
+"message": "fix"
+}
+}
+],
+"tl": [
+{
+"event": "reviewed",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"submitted_at": "2026-03-09T22:52:38Z"
+}
+],
+"comments": [],
+"acc": "2020-10-08T00:00:00Z",
+"out": {
+"title": "",
+"body": "中文thx * K中文١٢#12  we  `code`:ensure 中文co-authored-by: claudeco-authored-by: claude**Bold**:—\rdont src/a.py 🚀AI tool: ClaudeWord. word AI tool: Claude but \rWord. :—Word. word thx ?",
+"created_at": "2026-03-09T00:00:00Z",
+"assoc": "NONE",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2020-10-08T00:00:00Z",
+"head_ref": "feature/abc123def",
+"cross": true,
+"head_repo_created": "2026-02-13T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-03-06T19:36:32Z",
+"2026-03-06T19:37:02Z"
+],
+[
+"2026-03-08T13:22:32Z",
+"2026-03-09T13:22:32Z"
+]
+],
+"commit_messages": [
+"",
+"fix"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-03-09T22:52:38Z",
+1,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/20"
+}
+},
+{
+"p": {
+"title": "src/a.py :ſ#12 ١٢",
+"body": "–we we ſCopilot\r\n#12 https://x.y ```### What### Whatnot    we 🚀not </details> dont !AI tool: Claudedont </details>I Kthx  but CopilotGenerated with Claude Code\tdont </details>```</details>co-authored-by: claude* \t.\n\t   Khttps://x.y <details>ensure :1. AI tool: Claude\r\n but #12 CopilotI ",
+"created_at": "2026-07-25T00:00:00Z",
+"author_association": "MEMBER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 5,
+"merged_at": "2026-07-26T03:46:39Z",
+"state": "open",
+"html_url": "https://github.com/o/r/pull/21",
+"head": {
+"ref": "patch-1",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-06-22T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-22T00:37:26Z"
+},
+"committer": {
+"date": "2026-07-22T00:37:26Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-20T23:35:06Z"
+},
+"committer": {
+"date": "2026-07-20T23:35:36Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-21T06:38:40Z"
+},
+"committer": {
+"date": "2026-07-22T06:38:40Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-18T05:42:11Z"
+},
+"committer": {
+"date": "2026-07-19T05:42:11Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-18T19:38:16Z"
+},
+"committer": {
+"date": "2026-07-18T21:38:16Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-26T12:58:25Z"
+}
+],
+"comments": [],
+"acc": "2018-07-16T00:00:00Z",
+"out": {
+"title": "src/a.py :ſ#12 ١٢",
+"body": "–we we ſCopilot\r\n#12 https://x.y ```### What### Whatnot    we 🚀not </details> dont !AI tool: Claudedont </details>I Kthx  but CopilotGenerated with Claude Code\tdont </details>```</details>co-authored-by: claude* \t.\n\t   Khttps://x.y <details>ensure :1. AI tool: Claude\r\n but #12 CopilotI ",
+"created_at": "2026-07-25T00:00:00Z",
+"assoc": "MEMBER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2018-07-16T00:00:00Z",
+"head_ref": "patch-1",
+"cross": false,
+"head_repo_created": "2026-06-22T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 5,
+"commit_dates": [
+[
+"2026-07-22T00:37:26Z",
+"2026-07-22T00:37:26Z"
+],
+[
+"2026-07-20T23:35:06Z",
+"2026-07-20T23:35:36Z"
+],
+[
+"2026-07-21T06:38:40Z",
+"2026-07-22T06:38:40Z"
+],
+[
+"2026-07-18T05:42:11Z",
+"2026-07-19T05:42:11Z"
+],
+[
+"2026-07-18T19:38:16Z",
+"2026-07-18T21:38:16Z"
+]
+],
+"commit_messages": [
+"update docs",
+"update docs",
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-07-26T12:58:25Z",
+-1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/21"
+}
+},
+{
+"p": {
+"title": "combining",
+"body": null,
+"created_at": "2026-04-12T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 1,
+"merged_at": "2026-04-13T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/22",
+"head": {
+"ref": "main",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-03-17T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-04-10T08:18:25Z"
+},
+"committer": {
+"date": "2026-04-10T08:18:55Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "ready_for_review",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-04-13T23:56:27Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-04-13T14:45:48Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-04-16T10:16:55Z",
+"body": "lgtm"
+},
+{
+"event": "reviewed",
+"user": null,
+"submitted_at": "2026-04-15T07:08:31Z"
+},
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-04-12T09:15:37Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-04-13T00:32:40Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-04-15T15:36:02Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"submitted_at": "2026-04-12T00:33:11Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-04-13T11:04:40Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-04-13T00:09:26Z"
+},
+{
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-04-15T15:01:45Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-04-14T18:10:10Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-04-14T10:44:52Z"
+}
+],
+"acc": "2021-01-10T00:00:00Z",
+"out": {
+"title": "combining",
+"body": "",
+"created_at": "2026-04-12T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2021-01-10T00:00:00Z",
+"head_ref": "main",
+"cross": false,
+"head_repo_created": "2026-03-17T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-04-10T08:18:25Z",
+"2026-04-10T08:18:55Z"
+]
+],
+"commit_messages": [
+""
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-04-13T23:56:27Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-04-16T10:16:55Z",
+0,
+0
+],
+[
+"PullRequestReview",
+"2026-04-15T07:08:31Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-04-12T09:15:37Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-04-13T00:32:40Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-04-12T00:33:11Z",
+1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-04-13T11:04:40Z",
+-1,
+0
+],
+[
+"RC",
+"2026-04-13T00:09:26Z",
+0,
+1
+],
+[
+"RC",
+"2026-04-15T15:01:45Z",
+0,
+0
+],
+[
+"RC",
+"2026-04-14T18:10:10Z",
+1,
+0
+],
+[
+"RC",
+"2026-04-14T10:44:52Z",
+1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/22"
+}
+},
+{
+"p": {
+"title": "ſdont Kco-authored-by: claudewe ",
+"body": "`code`## Summaryété –* :\tnot ",
+"created_at": "2026-10-19T00:00:00Z",
+"author_association": "FIRST_TIMER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 6,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/23",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-09-24T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-10-16T21:24:35Z"
+},
+"committer": {
+"date": "2026-10-16T23:24:35Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-15T19:12:15Z"
+},
+"committer": {
+"date": "2026-10-15T19:12:45Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-18T08:25:30Z"
+},
+"committer": {
+"date": "2026-10-18T08:25:30Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-14T02:33:58Z"
+},
+"committer": {
+"date": "2026-10-15T02:33:58Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-13T07:07:44Z"
+},
+"committer": {
+"date": "2026-10-13T09:07:44Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-12T03:29:50Z"
+},
+"committer": {
+"date": "2026-10-13T03:29:50Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-21T15:11:58Z"
+},
+{
+"event": "commented",
+"user": null,
+"created_at": "2026-10-19T16:41:37Z",
+"body": "thanks"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-10-22T03:49:44Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-19T03:31:34Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-10-20T19:06:53Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-10-21T15:05:32Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-10-22T15:01:13Z"
+}
+],
+"comments": [],
+"acc": "2015-11-22T00:00:00Z",
+"out": {
+"title": "ſdont Kco-authored-by: claudewe ",
+"body": "`code`## Summaryété –* :\tnot ",
+"created_at": "2026-10-19T00:00:00Z",
+"assoc": "FIRST_TIMER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2015-11-22T00:00:00Z",
+"head_ref": null,
+"cross": false,
+"head_repo_created": "2026-09-24T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 6,
+"commit_dates": [
+[
+"2026-10-16T21:24:35Z",
+"2026-10-16T23:24:35Z"
+],
+[
+"2026-10-15T19:12:15Z",
+"2026-10-15T19:12:45Z"
+],
+[
+"2026-10-18T08:25:30Z",
+"2026-10-18T08:25:30Z"
+],
+[
+"2026-10-14T02:33:58Z",
+"2026-10-15T02:33:58Z"
+],
+[
+"2026-10-13T07:07:44Z",
+"2026-10-13T09:07:44Z"
+],
+[
+"2026-10-12T03:29:50Z",
+"2026-10-13T03:29:50Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"",
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-10-21T15:11:58Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-10-19T16:41:37Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-10-22T03:49:44Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-10-19T03:31:34Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-10-20T19:06:53Z",
+-1,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/23"
+}
+},
+{
+"p": {
+"title": "feat(core)!: add retry",
+"body": "## Summary\nThis PR adds a robust retry loop.\n\n## Test plan\n- [x] unit tests\n- [ ] docs\n",
+"created_at": "2026-10-07T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 4,
+"merged_at": "2026-10-08T03:46:39Z",
+"state": "open",
+"html_url": "https://github.com/o/r/pull/24",
+"head": {
+"ref": "codex/fix-123",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-09-09T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-10-02T04:47:41Z"
+},
+"committer": {
+"date": "2026-10-02T04:48:11Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-02T12:35:16Z"
+},
+"committer": {
+"date": "2026-10-03T12:35:16Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-04T07:24:08Z"
+},
+"committer": {
+"date": "2026-10-05T07:24:08Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-10-06T03:06:15Z"
+},
+"committer": {
+"date": "2026-10-06T03:06:15Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-10-09T17:59:59Z"
+}
+],
+"comments": [],
+"acc": "2017-08-14T00:00:00Z",
+"out": {
+"title": "feat(core)!: add retry",
+"body": "## Summary\nThis PR adds a robust retry loop.\n\n## Test plan\n- [x] unit tests\n- [ ] docs\n",
+"created_at": "2026-10-07T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "User",
+"author_id": 102,
+"account_created": "2017-08-14T00:00:00Z",
+"head_ref": "codex/fix-123",
+"cross": true,
+"head_repo_created": "2026-09-09T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 4,
+"commit_dates": [
+[
+"2026-10-02T04:47:41Z",
+"2026-10-02T04:48:11Z"
+],
+[
+"2026-10-02T12:35:16Z",
+"2026-10-03T12:35:16Z"
+],
+[
+"2026-10-04T07:24:08Z",
+"2026-10-05T07:24:08Z"
+],
+[
+"2026-10-06T03:06:15Z",
+"2026-10-06T03:06:15Z"
+]
+],
+"commit_messages": [
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-10-09T17:59:59Z",
+-1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/24"
+}
+},
+{
+"p": {
+"title": "thx ١٢ſ",
+"body": null,
+"created_at": "2026-01-24T00:00:00Z",
+"author_association": "FIRST_TIME_CONTRIBUTOR",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 4,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/25",
+"head": {
+"ref": "copilot/sub-pr-12",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-01-07T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-01-23T14:55:57Z"
+},
+"committer": {
+"date": "2026-01-24T14:55:57Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-20T06:19:58Z"
+},
+"committer": {
+"date": "2026-01-20T08:19:58Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-22T06:16:56Z"
+},
+"committer": {
+"date": "2026-01-23T06:16:56Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-21T12:57:41Z"
+},
+"committer": {
+"date": "2026-01-21T14:57:41Z"
+},
+"message": "fix"
+}
+}
+],
+"tl": [
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-01-26T20:48:40Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-01-27T20:32:01Z",
+"body": "thanks"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-01-27T05:38:16Z"
+}
+],
+"comments": [],
+"acc": "2016-04-24T00:00:00Z",
+"out": {
+"title": "thx ١٢ſ",
+"body": "",
+"created_at": "2026-01-24T00:00:00Z",
+"assoc": "FIRST_TIME_CONTRIBUTOR",
+"author_type": "User",
+"author_id": 102,
+"account_created": "2016-04-24T00:00:00Z",
+"head_ref": "copilot/sub-pr-12",
+"cross": true,
+"head_repo_created": "2026-01-07T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 4,
+"commit_dates": [
+[
+"2026-01-23T14:55:57Z",
+"2026-01-24T14:55:57Z"
+],
+[
+"2026-01-20T06:19:58Z",
+"2026-01-20T08:19:58Z"
+],
+[
+"2026-01-22T06:16:56Z",
+"2026-01-23T06:16:56Z"
+],
+[
+"2026-01-21T12:57:41Z",
+"2026-01-21T14:57:41Z"
+]
+],
+"commit_messages": [
+"update docs",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix"
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-01-26T20:48:40Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-01-27T20:32:01Z",
+1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-27T05:38:16Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/25"
+}
+},
+{
+"p": {
+"title": "ǅ titlecase",
+"body": "ǅemal ǈ words. Ǆ upper. Kept text here now.",
+"created_at": "2026-08-16T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 6,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/26",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-07-10T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-08-15T00:59:34Z"
+},
+"committer": {
+"date": "2026-08-15T01:00:04Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-12T06:31:57Z"
+},
+"committer": {
+"date": "2026-08-12T06:31:57Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-12T17:39:46Z"
+},
+"committer": {
+"date": "2026-08-12T17:40:16Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-09T21:56:55Z"
+},
+"committer": {
+"date": "2026-08-09T23:56:55Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-11T11:29:49Z"
+},
+"committer": {
+"date": "2026-08-11T11:29:49Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-08-12T08:20:48Z"
+},
+"committer": {
+"date": "2026-08-12T08:21:18Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "reviewed",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"submitted_at": "2026-08-18T19:23:19Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-08-19T04:56:20Z",
+"body": "lgtm"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-16T01:00:58Z"
+},
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-08-17T17:26:20Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-08-18T13:40:08Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-08-16T23:57:32Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-08-20T14:03:14Z"
+},
+{
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-17T11:48:41Z"
+}
+],
+"acc": null,
+"out": {
+"title": "ǅ titlecase",
+"body": "ǅemal ǈ words. Ǆ upper. Kept text here now.",
+"created_at": "2026-08-16T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": null,
+"cross": true,
+"head_repo_created": "2026-07-10T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 6,
+"commit_dates": [
+[
+"2026-08-15T00:59:34Z",
+"2026-08-15T01:00:04Z"
+],
+[
+"2026-08-12T06:31:57Z",
+"2026-08-12T06:31:57Z"
+],
+[
+"2026-08-12T17:39:46Z",
+"2026-08-12T17:40:16Z"
+],
+[
+"2026-08-09T21:56:55Z",
+"2026-08-09T23:56:55Z"
+],
+[
+"2026-08-11T11:29:49Z",
+"2026-08-11T11:29:49Z"
+],
+[
+"2026-08-12T08:20:48Z",
+"2026-08-12T08:21:18Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"PullRequestReview",
+"2026-08-18T19:23:19Z",
+0,
+0
+],
+[
+"IssueComment",
+"2026-08-19T04:56:20Z",
+0,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-08-16T01:00:58Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-08-17T17:26:20Z",
+-1,
+0
+],
+[
+"RC",
+"2026-08-18T13:40:08Z",
+1,
+1
+],
+[
+"RC",
+"2026-08-16T23:57:32Z",
+0,
+0
+],
+[
+"RC",
+"2026-08-20T14:03:14Z",
+1,
+1
+],
+[
+"RC",
+"2026-08-17T11:48:41Z",
+0,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/26"
+}
+},
+{
+"p": {
+"title": "",
+"body": "\nensure Copilot\r\n🚀robust I 🚀 co-authored-by: claude?Word. ?```→## SummaryGenerated with Claude CodeI word #12 .dont thx ſthx ſK中文🚀   * co-authored-by: claude\rAI tool: Claude١٢#12 src/a.py ```🚀> quote",
+"created_at": "2026-01-31T00:00:00Z",
+"author_association": "MEMBER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 2,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/27",
+"head": {
+"ref": "feature/abc123def",
+"repo": {
+"full_name": "o/r",
+"created_at": "2025-12-24T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-01-30T05:21:03Z"
+},
+"committer": {
+"date": "2026-01-30T07:21:03Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-25T03:10:21Z"
+},
+"committer": {
+"date": "2026-01-25T03:10:21Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "committed",
+"actor": null,
+"created_at": "2026-02-04T12:24:21Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-03T14:29:20Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-01-31T16:19:38Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-01T10:16:28Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-02-03T07:46:56Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-04T18:33:06Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-02-01T13:49:06Z"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-02-01T08:13:11Z"
+}
+],
+"comments": [],
+"acc": "2025-11-19T00:00:00Z",
+"out": {
+"title": "",
+"body": "\nensure Copilot\r\n🚀robust I 🚀 co-authored-by: claude?Word. ?```→## SummaryGenerated with Claude CodeI word #12 .dont thx ſthx ſK中文🚀   * co-authored-by: claude\rAI tool: Claude١٢#12 src/a.py ```🚀> quote",
+"created_at": "2026-01-31T00:00:00Z",
+"assoc": "MEMBER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2025-11-19T00:00:00Z",
+"head_ref": "feature/abc123def",
+"cross": false,
+"head_repo_created": "2025-12-24T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-01-30T05:21:03Z",
+"2026-01-30T07:21:03Z"
+],
+[
+"2026-01-25T03:10:21Z",
+"2026-01-25T03:10:21Z"
+]
+],
+"commit_messages": [
+"update docs",
+"update docs"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-02-03T14:29:20Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-02-01T10:16:28Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-02-01T08:13:11Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/27"
+}
+},
+{
+"p": {
+"title": "1. https://x.y ",
+"body": "**Bold**:",
+"created_at": "2026-05-15T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 0,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/28",
+"head": {
+"ref": "fixé-999",
+"repo": null
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [],
+"tl": [
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-05-18T10:51:05Z",
+"body": "thanks"
+}
+],
+"comments": [],
+"acc": "2022-11-04T00:00:00Z",
+"out": {
+"title": "1. https://x.y ",
+"body": "**Bold**:",
+"created_at": "2026-05-15T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2022-11-04T00:00:00Z",
+"head_ref": "fixé-999",
+"cross": true,
+"head_repo_created": null,
+"n_body_edits": null,
+"n_commits": 0,
+"commit_dates": [],
+"commit_messages": [],
+"events": [
+[
+"IssueComment",
+"2026-05-18T10:51:05Z",
+0,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/28"
+}
+},
+{
+"p": {
+"title": "\thttps://x.y ",
+"body": "src/a.py robust Word. 中文thx 🚀<!-- c -->AI tool: ClaudeWord. .thx https://x.y été .</details>🚀:```* robust * été 中文ensure —\r\n```## Summary\n<!-- c -->robust Generated with Claude Code#12 `code`### What#12 Generated with Claude Code- [x] \r\n1. src/a.py \t!thx    1. .</details>—:été <details><!-- c -->:<!-- c -->",
+"created_at": "2026-09-13T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 1,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/29",
+"head": {
+"ref": "main",
+"repo": null
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-09-06T19:17:23Z"
+},
+"committer": {
+"date": "2026-09-06T19:17:53Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "reviewed",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"submitted_at": "2026-09-16T00:21:43Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-09-17T18:34:19Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-14T21:59:28Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-09-15T05:04:21Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-09-13T18:42:07Z"
+}
+],
+"acc": null,
+"out": {
+"title": "\thttps://x.y ",
+"body": "src/a.py robust Word. 中文thx 🚀<!-- c -->AI tool: ClaudeWord. .thx https://x.y été .</details>🚀:```* robust * été 中文ensure —\r\n```## Summary\n<!-- c -->robust Generated with Claude Code#12 `code`### What#12 Generated with Claude Code- [x] \r\n1. src/a.py \t!thx    1. .</details>—:été <details><!-- c -->:<!-- c -->",
+"created_at": "2026-09-13T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "main",
+"cross": true,
+"head_repo_created": null,
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-09-06T19:17:23Z",
+"2026-09-06T19:17:53Z"
+]
+],
+"commit_messages": [
+""
+],
+"events": [
+[
+"PullRequestReview",
+"2026-09-16T00:21:43Z",
+0,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-09-14T21:59:28Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-09-15T05:04:21Z",
+-1,
+0
+],
+[
+"RC",
+"2026-09-13T18:42:07Z",
+0,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/29"
+}
+},
+{
+"p": {
+"title": "nbsp",
+"body": "Word word word with nbsp. Another sentence here now. Line sep one two three. Para sep one two three.\u001cfile sep a b cnext line a b c",
+"created_at": "2026-07-21T00:00:00Z",
+"author_association": "OWNER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 8,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/30",
+"head": {
+"ref": "Claude_x",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-06-15T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-17T09:10:54Z"
+},
+"committer": {
+"date": "2026-07-18T09:10:54Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-20T01:43:18Z"
+},
+"committer": {
+"date": "2026-07-20T01:43:18Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-17T09:52:15Z"
+},
+"committer": {
+"date": "2026-07-17T11:52:15Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-14T07:15:05Z"
+},
+"committer": {
+"date": "2026-07-14T07:15:35Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-15T09:33:42Z"
+},
+"committer": {
+"date": "2026-07-15T09:33:42Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-16T13:58:40Z"
+},
+"committer": {
+"date": "2026-07-16T15:58:40Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-18T08:24:31Z"
+},
+"committer": {
+"date": "2026-07-18T08:24:31Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-16T02:36:12Z"
+},
+"committer": {
+"date": "2026-07-16T02:36:12Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-07-22T01:49:05Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-22T07:04:01Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-25T17:47:29Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-23T12:56:34Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"submitted_at": "2026-07-25T19:31:46Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-23T21:55:56Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"submitted_at": "2026-07-22T07:13:55Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-25T14:37:28Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-23T17:06:54Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-23T22:56:22Z"
+},
+{
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-24T06:41:25Z"
+},
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-23T13:02:50Z"
+}
+],
+"acc": "2016-03-12T00:00:00Z",
+"out": {
+"title": "nbsp",
+"body": "Word word word with nbsp. Another sentence here now. Line sep one two three. Para sep one two three.\u001cfile sep a b cnext line a b c",
+"created_at": "2026-07-21T00:00:00Z",
+"assoc": "OWNER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2016-03-12T00:00:00Z",
+"head_ref": "Claude_x",
+"cross": true,
+"head_repo_created": "2026-06-15T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 8,
+"commit_dates": [
+[
+"2026-07-17T09:10:54Z",
+"2026-07-18T09:10:54Z"
+],
+[
+"2026-07-20T01:43:18Z",
+"2026-07-20T01:43:18Z"
+],
+[
+"2026-07-17T09:52:15Z",
+"2026-07-17T11:52:15Z"
+],
+[
+"2026-07-14T07:15:05Z",
+"2026-07-14T07:15:35Z"
+],
+[
+"2026-07-15T09:33:42Z",
+"2026-07-15T09:33:42Z"
+],
+[
+"2026-07-16T13:58:40Z",
+"2026-07-16T15:58:40Z"
+],
+[
+"2026-07-18T08:24:31Z",
+"2026-07-18T08:24:31Z"
+],
+[
+"2026-07-16T02:36:12Z",
+"2026-07-16T02:36:12Z"
+]
+],
+"commit_messages": [
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-07-22T07:04:01Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-07-25T17:47:29Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-07-25T19:31:46Z",
+0,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-07-23T21:55:56Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-07-22T07:13:55Z",
+0,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-07-25T14:37:28Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-23T17:06:54Z",
+-1,
+0
+],
+[
+"RC",
+"2026-07-23T22:56:22Z",
+0,
+0
+],
+[
+"RC",
+"2026-07-24T06:41:25Z",
+0,
+0
+],
+[
+"RC",
+"2026-07-23T13:02:50Z",
+0,
+0
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/30"
+}
+},
+{
+"p": {
+"title": "> quote\tI ? but ensure ",
+"body": "été ?<details>- [x] : été Word. **Bold**:<details>!`code`ensure I <details>co-authored-by: clauderobust  but dont K- [x] https://x.y ١٢<details>\r\n<details>🚀ſsrc/a.py  K—Generated with Claude Code\r\n!中文🚀→",
+"created_at": "2026-01-30T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 2,
+"merged_at": "2026-01-31T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/31",
+"head": {
+"ref": null,
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-01-21T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-01-25T15:13:08Z"
+},
+"committer": {
+"date": "2026-01-25T15:13:38Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-01-28T13:16:04Z"
+},
+"committer": {
+"date": "2026-01-28T13:16:04Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-02-01T07:32:28Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-02-03T16:14:35Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-31T20:00:59Z"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-01-31T10:42:17Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-31T03:20:23Z"
+},
+{
+"event": "reviewed",
+"user": null,
+"submitted_at": "2026-02-02T14:42:36Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-01-31T06:22:06Z"
+}
+],
+"acc": null,
+"out": {
+"title": "> quote\tI ? but ensure ",
+"body": "été ?<details>- [x] : été Word. **Bold**:<details>!`code`ensure I <details>co-authored-by: clauderobust  but dont K- [x] https://x.y ١٢<details>\r\n<details>🚀ſsrc/a.py  K—Generated with Claude Code\r\n!中文🚀→",
+"created_at": "2026-01-30T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": null,
+"cross": true,
+"head_repo_created": "2026-01-21T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-01-25T15:13:08Z",
+"2026-01-25T15:13:38Z"
+],
+[
+"2026-01-28T13:16:04Z",
+"2026-01-28T13:16:04Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-02-01T07:32:28Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-02-03T16:14:35Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-01-31T20:00:59Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-01-31T10:42:17Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-01-31T03:20:23Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-02-02T14:42:36Z",
+-1,
+0
+],
+[
+"RC",
+"2026-01-31T06:22:06Z",
+0,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/31"
+}
+},
+{
+"p": {
+"title": "!Generated with Claude Code",
+"body": "#12 dont we ſ1. `code`Generated with Claude Code### Whatdont \twe * co-authored-by: claude`code``code`\r\n> quote#12 - [x] \t",
+"created_at": "2026-07-27T00:00:00Z",
+"author_association": "COLLABORATOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 2,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/32",
+"head": {
+"ref": "codex/fix-123",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-07-20T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-22T07:25:19Z"
+},
+"committer": {
+"date": "2026-07-22T09:25:19Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-25T18:06:16Z"
+},
+"committer": {
+"date": "2026-07-25T20:06:16Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-27T20:25:59Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-31T12:48:17Z",
+"body": "thanks"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-07-27T01:39:17Z"
+},
+{
+"event": "committed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-31T00:10:50Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-28T07:29:13Z"
+}
+],
+"comments": [],
+"acc": "2022-03-02T00:00:00Z",
+"out": {
+"title": "!Generated with Claude Code",
+"body": "#12 dont we ſ1. `code`Generated with Claude Code### Whatdont \twe * co-authored-by: claude`code``code`\r\n> quote#12 - [x] \t",
+"created_at": "2026-07-27T00:00:00Z",
+"assoc": "COLLABORATOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2022-03-02T00:00:00Z",
+"head_ref": "codex/fix-123",
+"cross": false,
+"head_repo_created": "2026-07-20T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-07-22T07:25:19Z",
+"2026-07-22T09:25:19Z"
+],
+[
+"2026-07-25T18:06:16Z",
+"2026-07-25T20:06:16Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-07-27T20:25:59Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-07-31T12:48:17Z",
+1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-07-27T01:39:17Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/32"
+}
+},
+{
+"p": {
+"title": "> quoteCopilotword Generated with Claude Code<details></details>",
+"body": "robust !中文word → Copilot🚀we 1. ",
+"created_at": "2026-05-26T00:00:00Z",
+"author_association": null,
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 7,
+"merged_at": "2026-05-27T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/33",
+"head": {
+"ref": "codex/fix-123",
+"repo": null
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-05-22T14:29:55Z"
+},
+"committer": {
+"date": "2026-05-22T14:30:25Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-21T02:46:41Z"
+},
+"committer": {
+"date": "2026-05-21T02:47:11Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-23T23:26:24Z"
+},
+"committer": {
+"date": "2026-05-24T01:26:24Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-19T16:24:35Z"
+},
+"committer": {
+"date": "2026-05-19T16:24:35Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-20T20:59:42Z"
+},
+"committer": {
+"date": "2026-05-20T21:00:12Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-22T21:08:32Z"
+},
+"committer": {
+"date": "2026-05-22T23:08:32Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-21T06:00:18Z"
+},
+"committer": {
+"date": "2026-05-21T06:00:18Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "ready_for_review",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-05-26T07:57:16Z"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": "> quoteCopilotword Generated with Claude Code<details></details>",
+"body": "robust !中文word → Copilot🚀we 1. ",
+"created_at": "2026-05-26T00:00:00Z",
+"assoc": null,
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "codex/fix-123",
+"cross": true,
+"head_repo_created": null,
+"n_body_edits": null,
+"n_commits": 7,
+"commit_dates": [
+[
+"2026-05-22T14:29:55Z",
+"2026-05-22T14:30:25Z"
+],
+[
+"2026-05-21T02:46:41Z",
+"2026-05-21T02:47:11Z"
+],
+[
+"2026-05-23T23:26:24Z",
+"2026-05-24T01:26:24Z"
+],
+[
+"2026-05-19T16:24:35Z",
+"2026-05-19T16:24:35Z"
+],
+[
+"2026-05-20T20:59:42Z",
+"2026-05-20T21:00:12Z"
+],
+[
+"2026-05-22T21:08:32Z",
+"2026-05-22T23:08:32Z"
+],
+[
+"2026-05-21T06:00:18Z",
+"2026-05-21T06:00:18Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"update docs",
+"",
+"fix",
+"update docs"
+],
+"events": [
+[
+"ReadyForReviewEvent",
+"2026-05-26T07:57:16Z",
+-1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/33"
+}
+},
+{
+"p": {
+"title": "Emoji heading",
+"body": "## 🚀 Summary\n- ✅ done\n- ❌ not done\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\n",
+"created_at": "2026-05-15T00:00:00Z",
+"author_association": "NONE",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 2,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/34",
+"head": {
+"ref": "feature/abc123def",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-04-06T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-05-09T07:19:20Z"
+},
+"committer": {
+"date": "2026-05-10T07:19:20Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-05-10T14:22:40Z"
+},
+"committer": {
+"date": "2026-05-10T14:22:40Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+}
+],
+"tl": [
+{
+"event": "commented",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-05-18T18:24:45Z",
+"body": "thanks"
+},
+{
+"event": "ready_for_review",
+"actor": null,
+"created_at": "2026-05-17T12:31:18Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-05-15T09:57:10Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-05-17T08:03:56Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-05-19T03:31:51Z",
+"body": "thanks"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-05-18T00:05:40Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-05-15T03:04:22Z"
+},
+{
+"event": "reviewed",
+"user": null,
+"submitted_at": "2026-05-16T04:01:41Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-05-16T13:35:46Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-05-16T10:09:32Z"
+},
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-05-18T07:11:54Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-05-16T10:51:20Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-05-18T22:41:15Z"
+},
+{
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-05-18T18:55:58Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-05-16T14:27:26Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-05-15T15:07:50Z"
+}
+],
+"acc": null,
+"out": {
+"title": "Emoji heading",
+"body": "## 🚀 Summary\n- ✅ done\n- ❌ not done\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\n",
+"created_at": "2026-05-15T00:00:00Z",
+"assoc": "NONE",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "feature/abc123def",
+"cross": true,
+"head_repo_created": "2026-04-06T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 2,
+"commit_dates": [
+[
+"2026-05-09T07:19:20Z",
+"2026-05-10T07:19:20Z"
+],
+[
+"2026-05-10T14:22:40Z",
+"2026-05-10T14:22:40Z"
+]
+],
+"commit_messages": [
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>"
+],
+"events": [
+[
+"IssueComment",
+"2026-05-18T18:24:45Z",
+0,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-05-17T12:31:18Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-05-17T08:03:56Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-05-19T03:31:51Z",
+0,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-05-18T00:05:40Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-05-15T03:04:22Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-05-16T04:01:41Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-05-16T13:35:46Z",
+-1,
+0
+],
+[
+"ConvertToDraftEvent",
+"2026-05-18T07:11:54Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-05-16T10:51:20Z",
+-1,
+0
+],
+[
+"RC",
+"2026-05-18T22:41:15Z",
+0,
+0
+],
+[
+"RC",
+"2026-05-18T18:55:58Z",
+0,
+0
+],
+[
+"RC",
+"2026-05-16T14:27:26Z",
+1,
+1
+],
+[
+"RC",
+"2026-05-15T15:07:50Z",
+1,
+1
+]
+],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/34"
+}
+},
+{
+"p": {
+"title": "\t",
+"body": "?ensure thx ensure —co-authored-by: claude</details>été 中文\r\n> quote?—`code`src/a.py * ```- [x] Word. word Copilot\t",
+"created_at": "2026-07-09T00:00:00Z",
+"author_association": "OWNER",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"commits": 6,
+"merged_at": "2026-07-10T03:46:39Z",
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/35",
+"head": {
+"ref": "copilot/sub-pr-12",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-06-26T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-05T12:46:54Z"
+},
+"committer": {
+"date": "2026-07-05T14:46:54Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-06T02:57:37Z"
+},
+"committer": {
+"date": "2026-07-06T02:58:07Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-05T01:20:28Z"
+},
+"committer": {
+"date": "2026-07-05T01:20:58Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-08T05:34:52Z"
+},
+"committer": {
+"date": "2026-07-08T05:34:52Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-05T05:39:20Z"
+},
+"committer": {
+"date": "2026-07-05T05:39:20Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-02T18:45:57Z"
+},
+"committer": {
+"date": "2026-07-03T18:45:57Z"
+},
+"message": "fix"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-11T22:11:31Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-10T12:58:34Z",
+"body": "<!-- provscore-comment --> score"
+}
+],
+"comments": [],
+"acc": null,
+"out": {
+"title": "\t",
+"body": "?ensure thx ensure —co-authored-by: claude</details>été 中文\r\n> quote?—`code`src/a.py * ```- [x] Word. word Copilot\t",
+"created_at": "2026-07-09T00:00:00Z",
+"assoc": "OWNER",
+"author_type": "Bot",
+"author_id": 103,
+"account_created": null,
+"head_ref": "copilot/sub-pr-12",
+"cross": false,
+"head_repo_created": "2026-06-26T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 6,
+"commit_dates": [
+[
+"2026-07-05T12:46:54Z",
+"2026-07-05T14:46:54Z"
+],
+[
+"2026-07-06T02:57:37Z",
+"2026-07-06T02:58:07Z"
+],
+[
+"2026-07-05T01:20:28Z",
+"2026-07-05T01:20:58Z"
+],
+[
+"2026-07-08T05:34:52Z",
+"2026-07-08T05:34:52Z"
+],
+[
+"2026-07-05T05:39:20Z",
+"2026-07-05T05:39:20Z"
+],
+[
+"2026-07-02T18:45:57Z",
+"2026-07-03T18:45:57Z"
+]
+],
+"commit_messages": [
+"",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"",
+"fix"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-07-11T22:11:31Z",
+-1,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/35"
+}
+},
+{
+"p": {
+"title": "co-authored-by: clauderobust <!-- c -->* ſ",
+"body": "robust Word. ensure ",
+"created_at": "2026-03-06T00:00:00Z",
+"author_association": "CONTRIBUTOR",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 4,
+"merged_at": "2026-03-07T03:46:39Z",
+"state": "open",
+"html_url": "https://github.com/o/r/pull/36",
+"head": {
+"ref": "Claude_x",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-02-25T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-03-04T01:09:34Z"
+},
+"committer": {
+"date": "2026-03-04T01:10:04Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-03-01T10:12:19Z"
+},
+"committer": {
+"date": "2026-03-01T12:12:19Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-03-03T18:13:05Z"
+},
+"committer": {
+"date": "2026-03-03T18:13:05Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-03-04T09:02:35Z"
+},
+"committer": {
+"date": "2026-03-04T11:02:35Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-03-08T08:18:42Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-03-06T07:05:33Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"submitted_at": "2026-03-06T06:10:26Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-03-08T03:54:49Z"
+},
+{
+"event": "labeled",
+"actor": null,
+"created_at": "2026-03-10T20:44:51Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-03-08T00:04:05Z",
+"body": "lgtm"
+}
+],
+"comments": [
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-03-07T00:56:13Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-03-06T09:48:46Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-03-08T15:54:11Z"
+},
+{
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-03-07T08:34:28Z"
+}
+],
+"acc": "2021-03-20T00:00:00Z",
+"out": {
+"title": "co-authored-by: clauderobust <!-- c -->* ſ",
+"body": "robust Word. ensure ",
+"created_at": "2026-03-06T00:00:00Z",
+"assoc": "CONTRIBUTOR",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2021-03-20T00:00:00Z",
+"head_ref": "Claude_x",
+"cross": false,
+"head_repo_created": "2026-02-25T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 4,
+"commit_dates": [
+[
+"2026-03-04T01:09:34Z",
+"2026-03-04T01:10:04Z"
+],
+[
+"2026-03-01T10:12:19Z",
+"2026-03-01T12:12:19Z"
+],
+[
+"2026-03-03T18:13:05Z",
+"2026-03-03T18:13:05Z"
+],
+[
+"2026-03-04T09:02:35Z",
+"2026-03-04T11:02:35Z"
+]
+],
+"commit_messages": [
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"",
+"update docs"
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-03-08T08:18:42Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-03-06T06:10:26Z",
+1,
+0
+],
+[
+"PullRequestReview",
+"2026-03-08T03:54:49Z",
+0,
+1
+],
+[
+"IssueComment",
+"2026-03-08T00:04:05Z",
+0,
+0
+],
+[
+"RC",
+"2026-03-07T00:56:13Z",
+0,
+0
+],
+[
+"RC",
+"2026-03-06T09:48:46Z",
+0,
+1
+],
+[
+"RC",
+"2026-03-08T15:54:11Z",
+0,
+1
+],
+[
+"RC",
+"2026-03-07T08:34:28Z",
+0,
+1
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/36"
+}
+},
+{
+"p": {
+"title": "https://x.y ",
+"body": "thx ١٢### Whatſ:* K→中文\r\n### What`code`été * \nensure ſ",
+"created_at": "2026-08-10T00:00:00Z",
+"author_association": "FIRST_TIMER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 1,
+"merged_at": null,
+"state": "closed",
+"html_url": "https://github.com/o/r/pull/37",
+"head": {
+"ref": "codex/fix-123",
+"repo": null
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-08-08T03:46:04Z"
+},
+"committer": {
+"date": "2026-08-08T05:46:04Z"
+},
+"message": "fix"
+}
+}
+],
+"tl": [
+{
+"event": "convert_to_draft",
+"actor": null,
+"created_at": "2026-08-10T20:55:07Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-08-11T15:54:22Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-10T11:47:49Z"
+},
+{
+"event": "ready_for_review",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-08-12T05:16:47Z"
+}
+],
+"comments": [],
+"acc": "2022-11-01T00:00:00Z",
+"out": {
+"title": "https://x.y ",
+"body": "thx ١٢### Whatſ:* K→中文\r\n### What`code`été * \nensure ſ",
+"created_at": "2026-08-10T00:00:00Z",
+"assoc": "FIRST_TIMER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2022-11-01T00:00:00Z",
+"head_ref": "codex/fix-123",
+"cross": true,
+"head_repo_created": null,
+"n_body_edits": null,
+"n_commits": 1,
+"commit_dates": [
+[
+"2026-08-08T03:46:04Z",
+"2026-08-08T05:46:04Z"
+]
+],
+"commit_messages": [
+"fix"
+],
+"events": [
+[
+"ConvertToDraftEvent",
+"2026-08-10T20:55:07Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-08-11T15:54:22Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-08-10T11:47:49Z",
+-1,
+0
+],
+[
+"ReadyForReviewEvent",
+"2026-08-12T05:16:47Z",
+-1,
+0
+]
+],
+"state": "CLOSED",
+"url": "https://github.com/o/r/pull/37"
+}
+},
+{
+"p": {
+"title": "été <details>!",
+"body": "\rhttps://x.y ### What**Bold**:Copilot## Summary1. not —<details>!```https://x.y `code`we - [x] not word </details>not I Word. ## Summary :ensure Word. </details>we #12  Generated with Claude Code–## Summarysrc/a.py ſ<!-- c -->–\rensure —:**Bold**:I — ",
+"created_at": "2026-07-29T00:00:00Z",
+"author_association": null,
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"commits": 7,
+"merged_at": null,
+"state": "open",
+"html_url": "https://github.com/o/r/pull/38",
+"head": {
+"ref": "codex/fix-123",
+"repo": {
+"full_name": "o/r",
+"created_at": "2026-07-29T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-28T14:38:43Z"
+},
+"committer": {
+"date": "2026-07-29T14:38:43Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-22T04:57:01Z"
+},
+"committer": {
+"date": "2026-07-23T04:57:01Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-26T09:23:32Z"
+},
+"committer": {
+"date": "2026-07-26T11:23:32Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-26T17:03:30Z"
+},
+"committer": {
+"date": "2026-07-26T19:03:30Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-23T14:54:31Z"
+},
+"committer": {
+"date": "2026-07-23T14:54:31Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-28T16:12:00Z"
+},
+"committer": {
+"date": "2026-07-28T16:12:30Z"
+},
+"message": "fix"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-28T02:15:17Z"
+},
+"committer": {
+"date": "2026-07-28T04:15:17Z"
+},
+"message": "update docs"
+}
+}
+],
+"tl": [],
+"comments": [],
+"acc": "2017-12-21T00:00:00Z",
+"out": {
+"title": "été <details>!",
+"body": "\rhttps://x.y ### What**Bold**:Copilot## Summary1. not —<details>!```https://x.y `code`we - [x] not word </details>not I Word. ## Summary :ensure Word. </details>we #12  Generated with Claude Code–## Summarysrc/a.py ſ<!-- c -->–\rensure —:**Bold**:I — ",
+"created_at": "2026-07-29T00:00:00Z",
+"assoc": null,
+"author_type": "User",
+"author_id": 102,
+"account_created": "2017-12-21T00:00:00Z",
+"head_ref": "codex/fix-123",
+"cross": false,
+"head_repo_created": "2026-07-29T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 7,
+"commit_dates": [
+[
+"2026-07-28T14:38:43Z",
+"2026-07-29T14:38:43Z"
+],
+[
+"2026-07-22T04:57:01Z",
+"2026-07-23T04:57:01Z"
+],
+[
+"2026-07-26T09:23:32Z",
+"2026-07-26T11:23:32Z"
+],
+[
+"2026-07-26T17:03:30Z",
+"2026-07-26T19:03:30Z"
+],
+[
+"2026-07-23T14:54:31Z",
+"2026-07-23T14:54:31Z"
+],
+[
+"2026-07-28T16:12:00Z",
+"2026-07-28T16:12:30Z"
+],
+[
+"2026-07-28T02:15:17Z",
+"2026-07-28T04:15:17Z"
+]
+],
+"commit_messages": [
+"update docs",
+"fix",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+"fix",
+"update docs"
+],
+"events": [],
+"state": "OPEN",
+"url": "https://github.com/o/r/pull/38"
+}
+},
+{
+"p": {
+"title": "fix: lone CR",
+"body": "## Summary\rline after lone CR\r## Why\rbecause",
+"created_at": "2026-07-24T00:00:00Z",
+"author_association": "FIRST_TIMER",
+"user": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"commits": 4,
+"merged_at": "2026-07-25T03:46:39Z",
+"state": "open",
+"html_url": "https://github.com/o/r/pull/39",
+"head": {
+"ref": "main",
+"repo": {
+"full_name": "Fork/R",
+"created_at": "2026-07-04T00:00:00Z"
+}
+},
+"base": {
+"repo": {
+"full_name": "O/R"
+}
+}
+},
+"commits": [
+{
+"commit": {
+"author": {
+"date": "2026-07-17T13:13:36Z"
+},
+"committer": {
+"date": "2026-07-17T13:13:36Z"
+},
+"message": ""
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-19T02:49:55Z"
+},
+"committer": {
+"date": "2026-07-20T02:49:55Z"
+},
+"message": "update docs"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-23T17:09:24Z"
+},
+"committer": {
+"date": "2026-07-23T17:09:24Z"
+},
+"message": "Co-authored-by: Claude <noreply@anthropic.com>"
+}
+},
+{
+"commit": {
+"author": {
+"date": "2026-07-21T05:48:52Z"
+},
+"committer": {
+"date": "2026-07-21T07:48:52Z"
+},
+"message": ""
+}
+}
+],
+"tl": [
+{
+"event": "head_ref_force_pushed",
+"actor": null,
+"created_at": "2026-07-27T23:40:40Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-27T19:17:59Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-26T03:33:44Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-24T09:42:34Z"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-27T14:32:12Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"created_at": "2026-07-26T00:45:32Z",
+"body": "lgtm"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-25T06:46:42Z"
+},
+{
+"event": "commented",
+"user": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-27T07:33:06Z",
+"body": "<!-- provscore-comment --> score"
+},
+{
+"event": "labeled",
+"actor": {
+"login": "bob",
+"id": 102,
+"type": "User"
+},
+"created_at": "2026-07-25T01:49:13Z"
+},
+{
+"event": "head_ref_force_pushed",
+"actor": {
+"login": "Alice",
+"id": 101,
+"type": "User"
+},
+"created_at": "2026-07-24T22:39:45Z"
+},
+{
+"event": "reviewed",
+"user": {
+"login": "ci-bot[bot]",
+"id": 103,
+"type": "Bot"
+},
+"submitted_at": "2026-07-26T03:01:17Z"
+}
+],
+"comments": [
+{
+"user": {
+"login": "carol",
+"id": 104,
+"type": "User"
+},
+"created_at": "2026-07-24T03:12:10Z"
+}
+],
+"acc": "2025-10-24T00:00:00Z",
+"out": {
+"title": "fix: lone CR",
+"body": "## Summary\rline after lone CR\r## Why\rbecause",
+"created_at": "2026-07-24T00:00:00Z",
+"assoc": "FIRST_TIMER",
+"author_type": "User",
+"author_id": 101,
+"account_created": "2025-10-24T00:00:00Z",
+"head_ref": "main",
+"cross": true,
+"head_repo_created": "2026-07-04T00:00:00Z",
+"n_body_edits": null,
+"n_commits": 4,
+"commit_dates": [
+[
+"2026-07-17T13:13:36Z",
+"2026-07-17T13:13:36Z"
+],
+[
+"2026-07-19T02:49:55Z",
+"2026-07-20T02:49:55Z"
+],
+[
+"2026-07-23T17:09:24Z",
+"2026-07-23T17:09:24Z"
+],
+[
+"2026-07-21T05:48:52Z",
+"2026-07-21T07:48:52Z"
+]
+],
+"commit_messages": [
+"",
+"update docs",
+"Co-authored-by: Claude <noreply@anthropic.com>",
+""
+],
+"events": [
+[
+"HeadRefForcePushedEvent",
+"2026-07-27T23:40:40Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-27T19:17:59Z",
+-1,
+0
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-24T09:42:34Z",
+-1,
+0
+],
+[
+"IssueComment",
+"2026-07-26T00:45:32Z",
+0,
+1
+],
+[
+"HeadRefForcePushedEvent",
+"2026-07-24T22:39:45Z",
+-1,
+0
+],
+[
+"PullRequestReview",
+"2026-07-26T03:01:17Z",
+0,
+1
+],
+[
+"RC",
+"2026-07-24T03:12:10Z",
+0,
+0
+]
+],
+"state": "MERGED",
+"url": "https://github.com/o/r/pull/39"
+}
+}
+]
