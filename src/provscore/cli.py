@@ -6,28 +6,8 @@ import os
 import sys
 
 from . import __version__
-from .scorer import NOTE, Scorer, score_url
+from .scorer import EVIDENCE_NOTE, NOTE, Scorer, score_url
 
-
-
-def fmt_g(x, p=3):
-    """Like format(x, '.3g'), but ties round half up on the exact value, as JavaScript's toPrecision does."""
-    from decimal import Decimal, ROUND_HALF_UP
-    d = Decimal(x)
-    if d == 0:
-        return "0"
-    e = d.adjusted()
-    r = d.scaleb(-e).quantize(Decimal(1).scaleb(1 - p), rounding=ROUND_HALF_UP).scaleb(e)
-    e = r.adjusted()
-    if e < -4 or e >= p:
-        m = format(r.scaleb(-e), "f")
-        if "." in m:
-            m = m.rstrip("0").rstrip(".")
-        return f"{m}e{'-' if e < 0 else '+'}{abs(e):02d}"
-    s = format(r.quantize(Decimal(1).scaleb(min(0, e - p + 1))), "f")
-    if "." in s:
-        s = s.rstrip("0").rstrip(".")
-    return s
 
 def _bar(points, width=18):
     n = min(width, int(round(abs(points) / 3)))
@@ -44,8 +24,7 @@ def print_report(r, top=10, out=sys.stdout):
           f"flags {h['fpr_strong']*100:.1f}% of human PRs.\n")
     w(f"\n  Top signals (points; +20 doubles the odds of AI help):\n")
     for s in [x for x in r["signals"] if x["available"]][:top]:
-        val = "missing" if s["value"] is None else (fmt_g(s["value"]) if isinstance(s["value"], float) else str(s["value"]))
-        w(f"   {s['points']:+7.1f}  {_bar(s['points']):<18} {s['name']}  [{val}]\n")
+        w(f"   {s['points']:+7.1f}  {_bar(s['points']):<18} {s['name']}  [{s['value_text']}]\n")
     if r["n_unavailable"]:
         w(f"\n  {r['n_unavailable']} of {r['n_signals']} signals could not be measured here and count as 0 points.\n")
     ev = r["explicit_evidence"]
@@ -58,6 +37,7 @@ def print_report(r, top=10, out=sys.stdout):
         bits.append(f"agent branch prefix: {ev['agent_branch_prefix']}/")
     if bits:
         w("\n  Explicit evidence (not part of the score): " + " | ".join(bits) + "\n")
+        w(f"  {EVIDENCE_NOTE}\n")
     for n in r.get("scope_notes") or []:
         w(f"  Note: {n}\n")
     w(f"\n  {NOTE}\n  model {r['model_version']}, fetched via {r['fetch_mode']}, {r.get('api_calls')} API call(s)\n\n")

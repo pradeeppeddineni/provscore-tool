@@ -38,6 +38,8 @@ button.go:hover{background:var(--accent-d)} button.go:disabled{opacity:.6;cursor
 .axis,.row{display:grid;grid-template-columns:minmax(190px,1.3fr) 2fr 64px;gap:14px;align-items:center}
 .axis{font-size:11px;color:var(--muted);margin-bottom:4px}.axis .lr{display:flex;justify-content:space-between}
 .row{padding:8px 0;border-bottom:1px solid #f1f5f9;font-size:14px}.row .v{color:var(--muted);font-size:12px;margin-top:2px}
+.gh{font-size:13px;font-weight:600;color:#334155;margin:16px 0 0;padding-top:4px}
+.rt{font-size:13.5px;color:#334155;line-height:1.5;margin-top:10px;max-width:520px}
 .track{position:relative;height:10px}.track .mid{position:absolute;left:50%;top:-5px;bottom:-5px;width:1px;background:var(--line)}
 .bar{position:absolute;top:0;height:10px;border-radius:3px}.bar.p{left:50%;background:var(--accent)}.bar.n{right:50%;background:var(--neg)}
 .pts{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
@@ -82,7 +84,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;ba
     <h3>Model</h3>
     <p>A points scorecard with 80 signals, all readable from one PR link. Every point value and threshold is public in the project repository.</p>
     <h3>Limits of this page</h3>
-    <p>GitHub allows about 60 requests per hour per network without a token, and one PR needs 5 to 6 (the browser also fetches the PR's <code>.patch</code> file through the API). Results are cached in your browser for an hour. To score more, install the Python or Node.js package and use your own GitHub token.</p>
+    <p>GitHub allows about 60 requests per hour per network without a token, and one PR needs up to 6 (usually 5 or 6; the browser also fetches the PR's <code>.patch</code> file through the API). The three example links above load saved results and use no requests. Other results are cached in your browser for an hour. To score more, install the Python or Node.js package and use your own GitHub token.</p>
   </div>
   <div class="foot" id="foot"><a href="https://github.com/pradeeppeddineni/provscore-tool" target="_blank" rel="noopener">provscore</a> · Apache-2.0 · Scores are estimates for aggregate use and must not be used to judge, reject, or sanction anyone.</div>
 </div>
@@ -97,6 +99,8 @@ document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelect
 $("examples").innerHTML=EXAMPLES.map(u=>`<a data-u="${esc(u)}">${esc(u.replace("https://github.com/",""))}</a>`).join("");
 document.querySelectorAll("#examples a").forEach(a=>a.onclick=()=>{$("url").value=a.dataset.u;$("f").requestSubmit();});
 const SC={live:new Scorer("live")};
+let SAVED={};
+async function loadSaved(){try{const r=await fetch("./examples.json",{cache:"no-cache"});if(r.ok){const d=await r.json();if(d&&d.model_version===SC.live.version)SAVED=d.results||{};}}catch(e){}}
 async function boot(){
   run=(model,o,rp,n,p,commits,tl,comments,acc,patch)=>{
     const pr=normalizeRest(p,commits,tl,comments,acc||null);
@@ -104,6 +108,7 @@ async function boot(){
     pr.patch_commits=patch?parsePatch(patch):null;
     return SC[model].scorePr(pr);
   };
+  await loadSaved();
   $("go").disabled=false; $("go").textContent="Score";
   $("out").innerHTML='<div class="empty">Paste a public pull request link above and press Score.</div>';
 }
@@ -126,31 +131,34 @@ function card(r){
   const h=r.heldout_error_rates||{}, w=r.thresholds.weak, st=r.thresholds.strong;
   const rows=r.signals.filter(x=>x.available&&Math.abs(x.points)>=0.5).slice(0,14);
   const mx=Math.max(1,...rows.map(x=>Math.abs(x.points)));
-  const fmt=v=>v===null?"missing":(Number.isInteger(v)?v:(+v).toPrecision(3));
-  const bars=rows.map(x=>`<div class="row"><div>${esc(x.name)}<div class="v">${esc(x.view||"")} · value ${fmt(x.value)}</div></div><div class="track"><div class="mid"></div><div class="bar ${x.points>0?"p":"n"}" style="width:${(50*Math.abs(x.points)/mx).toFixed(1)}%"></div></div><div class="pts">${x.points>0?"+":""}${x.points.toFixed(1)}</div></div>`).join("");
+  const one=x=>`<div class="row"><div>${esc(x.name)}<div class="v">${esc(x.value_text||"")}</div></div><div class="track"><div class="mid"></div><div class="bar ${x.points>0?"p":"n"}" style="width:${(50*Math.abs(x.points)/mx).toFixed(1)}%"></div></div><div class="pts">${x.points>0?"+":""}${x.points.toFixed(1)}</div></div>`;
+  const bars=["text","process"].map(v=>rows.filter(x=>x.view===v)).filter(a=>a.length).map(a=>`<div class="gh">${esc(a[0].group||"")}</div>`+a.map(one).join("")).join("");
   const ev=r.explicit_evidence, b=[];
   if(ev.self_declared) b.push(`author's own AI answer in the template: <b>${esc(ev.self_declared)}</b>`);
   if(ev.traces&&ev.traces.length) b.push("a tool trace (for example a <i>Generated with</i> footer)");
   if(ev.agent_branch_prefix) b.push(`agent branch prefix <code>${esc(ev.agent_branch_prefix)}/</code>`);
-  const evh=b.length?`<div class="ev"><b>Explicit evidence</b> (shown for context, not part of the score): ${b.join("; ")}.</div>`:"";
+  const evh=b.length?`<div class="ev"><b>Explicit evidence</b> (shown for context, not part of the score): ${b.join("; ")}. The score does not look for these, so a PR with a tool trace can still score low.</div>`:"";
   const notes=(r.scope_notes||[]).map(n=>`<div class="ev">Note: ${esc(n)}</div>`).join("");
+  const rline=h.tpr_strong!==undefined?`<div class="rt">Strong band: finds ${(h.tpr_strong*100).toFixed(0)}% of AI-assisted PRs, flags ${(h.fpr_strong*100).toFixed(1)}% of human PRs (held-out).</div>`:"";
   const rates=h.tpr_strong!==undefined?`On held-out organizations the strong band found <b>${(h.tpr_strong*100).toFixed(0)}%</b> of AI-assisted PRs and wrongly flagged <b>${(h.fpr_strong*100).toFixed(1)}%</b> of human PRs; the weak band found ${(h.tpr_weak*100).toFixed(0)}% and wrongly flagged ${(h.fpr_weak*100).toFixed(1)}%. `:"";
   const unav=r.n_unavailable?` ${r.n_unavailable} of ${r.n_signals} signals could not be measured here and count as 0 points.`:"";
   const grad=`background:linear-gradient(90deg,#f1f5f9 0%,#f1f5f9 ${w}%,#dbeafe ${w}%,#dbeafe ${st}%,#bfdbfe ${st}%)`;
   return `<div class="card"><div class="top"><div class="score">${Math.round(r.score)}<small>/ 100</small></div><div><span class="pill ${r.band}">${esc(r.band_label)}</span>
-  <div class="meta"><a href="${esc(r.url||"#")}" target="_blank" rel="noopener">${esc(r.pr)}</a> · ${esc(String(r.state||"").toLowerCase())} · opened ${esc(String(r.created_at).slice(0,10))}</div></div></div>
+  ${rline}<div class="meta"><a href="${esc(r.url||"#")}" target="_blank" rel="noopener">${esc(r.pr)}</a> · ${esc(String(r.state||"").toLowerCase())} · opened ${esc(String(r.created_at).slice(0,10))}</div></div></div>
   <div class="scale" style="${grad}"><div class="dot" style="left:${r.score}%"></div></div>
   <div class="scl"><span class="l0">0</span><span class="m" style="left:${w}%">weak from ${w}</span><span class="m" style="left:${st}%;transform:translateX(-100%);padding-right:4px">strong from ${st}</span><span class="l1">100</span></div>
   <div class="h">What moved the score</div><div class="axis"><div></div><div class="lr"><span>&larr; toward human</span><span>toward AI help &rarr;</span></div><div></div></div>${bars}
   <div class="legend">Points: +20 doubles the odds of AI help, &minus;20 halves them. Blue pushes toward AI help, grey toward human.${unav}</div>${evh}${notes}
   <div class="note"><b>Please read.</b> ${rates}So this score is often wrong for a single PR. It is built to estimate AI use across many PRs, with error correction, and must not be used to judge, reject, or sanction anyone.</div>
-  <div class="legend">Model <code>${esc(r.model_version)}</code>${r._cached?" · from your browser cache":""}${remaining!==null?` · GitHub requests left this hour from your network: ${remaining}`:""}</div></div>`;
+  <div class="legend">Model <code>${esc(r.model_version)}</code>${r._saved?" · saved example result, no GitHub request used":""}${r._cached?" · from your browser cache":""}${remaining!==null&&!r._saved?` · GitHub requests left this hour from your network: ${remaining}`:""}</div></div>`;
 }
 $("f").onsubmit=async e=>{
   e.preventDefault(); if(!run) return;
   const model="live"; let o,rp,n;
   try{[o,rp,n]=parse($("url").value);}catch(err){$("out").innerHTML=`<div class="err">${esc(err.message)}</div>`;return;}
-  const key=`ps:${o}/${rp}#${n}:${model}`.toLowerCase(), c=JSON.parse(localStorage.getItem(key)||"null");
+  const key=`ps2:${o}/${rp}#${n}:${model}`.toLowerCase(), c=JSON.parse(localStorage.getItem(key)||"null");
+  const sv=SAVED[`${o}/${rp}#${n}`.toLowerCase()];
+  if(sv){$("out").innerHTML=card({...sv,_saved:true});return;}
   if(c&&Date.now()-c.t<3600e3){$("out").innerHTML=card({...c.r,_cached:true});return;}
   $("go").disabled=true; $("out").innerHTML='<div class="empty"><span class="spin"></span>Reading the PR from GitHub…</div>';
   try{
@@ -164,7 +172,7 @@ $("f").onsubmit=async e=>{
     $("out").innerHTML=card(r);
   }catch(err){
     if(err instanceof RateLimit){const t=resetAt?new Date(resetAt*1000).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}):"later";
-      $("out").innerHTML=`<div class="err"><b>GitHub's hourly limit for your network is used up.</b> Without a token GitHub allows about 60 requests per hour, and each PR needs 5 to 6. Please try again after ${esc(t)}, or install the package and run <code>provscore score</code> on your own machine.</div>`;}
+      $("out").innerHTML=`<div class="err"><b>GitHub's hourly limit for your network is used up.</b> Without a token GitHub allows about 60 requests per hour, and each PR needs up to 6 (usually 5 or 6). Please try again after ${esc(t)}, or install the package and run <code>provscore score</code> on your own machine.</div>`;}
     else $("out").innerHTML=`<div class="err">${esc(err.message||err)}</div>`;
   }finally{$("go").disabled=false;}
 };

@@ -41,15 +41,15 @@ Example output (shortened):
   Score: 80.4 / 100   Band: Weak signal  (strong >= 91.9, weak >= 65.7)
 
   Top signals (points; +20 doubles the odds of AI help):
-     +41.1  ++++++++++++++     Commit body lines (patch)  [22]
-     +29.7  ++++++++++         Body length  [7.82]
-     -15.4  -----              "Root cause" heading  [1]
-     -13.8  -----              Human non-author comments/reviews  [2]
+     +41.1  ++++++++++++++     Commit message body lines (average)  [22 lines per commit]
+     +29.7  ++++++++++         Description length  [2,489 characters]
+     -15.4  -----              Has a "Root cause", "Problem" or "Changes" style heading  [yes]
+     -13.8  -----              Comments and reviews by other people (not bots)  [2]
 ```
 
 - `--json` prints everything, including all signals.
-- Without a token it uses GitHub's public API (about 60 requests per hour per address). One PR needs 4 to 5 API
-  requests; the `.patch` file comes from GitHub's public patch server and does not count against that limit.
+- Without a token it uses GitHub's public API (about 60 requests per hour per address). One PR needs up to 5 API
+  requests (usually 4 or 5), not counting the `.patch` file, which comes from GitHub's public patch server and does not count against that limit.
 - If the environment variable `GITHUB_TOKEN` is set, it uses that instead: 2 API requests per PR (one GraphQL query
   and the `.patch` file).
   The token is never printed or stored. Use `--no-token` to ignore it.
@@ -83,7 +83,7 @@ jobs:
   score:
     runs-on: ubuntu-latest
     steps:
-      - uses: pradeeppeddineni/provscore-tool@v0.1.1
+      - uses: pradeeppeddineni/provscore-tool@v0.1.2
 ```
 
 It posts **one** comment on the PR and updates that same comment on every new push. The comment shows the

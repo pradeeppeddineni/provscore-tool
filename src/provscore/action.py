@@ -7,7 +7,7 @@ import sys
 import requests
 
 from .github import API, UA, Client, GitHubError
-from .scorer import NOTE, Scorer
+from .scorer import EVIDENCE_NOTE, NOTE, Scorer
 
 from .github import OWN_MARKER as MARKER
 
@@ -22,9 +22,9 @@ def render(r):
         lines[-1] += (f" On held-out projects the strong band found {h['tpr_strong']*100:.0f}% of AI-assisted PRs and "
                       f"wrongly flagged {h['fpr_strong']*100:.1f}% of human PRs.")
     lines[-1] += "</sub>"
-    lines += ["", "| Signal | Points |", "|---|---:|"]
+    lines += ["", "| Signal | Value | Points |", "|---|---|---:|"]
     for s in top:
-        lines.append(f"| {s['name']} | {s['points']:+.1f} |")
+        lines.append(f"| {s['name']} | {s['value_text']} | {s['points']:+.1f} |")
     ev = r["explicit_evidence"]
     bits = []
     if ev.get("self_declared"):
@@ -34,7 +34,7 @@ def render(r):
     if ev.get("agent_branch_prefix"):
         bits.append(f"agent branch prefix `{ev['agent_branch_prefix']}/`")
     if bits:
-        lines += ["", "Explicit evidence (not part of the score): " + "; ".join(bits) + "."]
+        lines += ["", "Explicit evidence (not part of the score): " + "; ".join(bits) + ". " + EVIDENCE_NOTE]
     for n in r.get("scope_notes") or []:
         lines += ["", f"_Note: {n}_"]
     lines += ["", f"> **Please read:** {NOTE} Use it to estimate AI use across many PRs, with error correction.",

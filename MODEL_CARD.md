@@ -122,7 +122,7 @@ the label. Only rows with both GraphQL and `.patch` data are used.
 #### Speeds, Sizes
 
 The model is a few hundred bin edges and point values in YAML. Scoring one PR is instant; fetching it takes 2 API
-requests with a token (one GraphQL query and the `.patch` file), or 4 to 5 REST requests without one plus the `.patch`
+requests with a token (one GraphQL query and the `.patch` file), or up to 5 REST requests (usually 4 or 5) without one, not counting the `.patch`
 file from GitHub's public patch server.
 
 ## Evaluation

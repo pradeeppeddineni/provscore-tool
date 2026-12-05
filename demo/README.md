@@ -10,4 +10,9 @@ cd npm && npm ci && npm run data && node scripts/bundle-browser.mjs ../demo/prov
 python -m http.server 8000   # then open http://127.0.0.1:8000
 ```
 
-To deploy, upload `index.html`, `provscore.js`, and `SPACE_README.md` (renamed to `README.md`) to a static Space.
+The three example links on the page load saved results from `examples.json`, so they need no GitHub request. The file
+holds only the result the page shows (score, band, signal values and points, thresholds, held-out error rates, model
+version). If the model changes, the page ignores it, and you can rebuild it with `python demo/make_examples.py` after
+`pip install .` from the repository root.
+
+To deploy, upload `index.html`, `provscore.js`, `examples.json`, and `SPACE_README.md` (renamed to `README.md`) to a static Space.

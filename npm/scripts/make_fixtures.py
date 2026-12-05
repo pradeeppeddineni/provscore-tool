@@ -11,6 +11,7 @@ from provscore.features import text_features, parse_patch, patch_features, activ
 from provscore.scorer import Scorer
 from provscore.rules import DATA, rules
 from provscore.aggregate import rogan_gladen
+from provscore.display import format_value
 
 OUT = os.path.join(HERE, "..", "test", "fixtures")
 os.makedirs(OUT, exist_ok=True)
@@ -258,3 +259,9 @@ nums = dict(
     rogan=[[q, t, f, rogan_gladen(q, t, f)] for q, t, f in [(0.1, 0.25, 0.004), (0.001, 0.25, 0.004), (0.9, 0.25, 0.004), (0.1, 0.1, 0.2)]],
 )
 dump("numbers.json", nums)
+
+# ---------------- plain-text values with units (src/provscore/display.py) ----------------
+units = sorted({v["unit"] for v in rules()["signal_names"].values()})
+vals = [0, 0.5, 1, 1.5, 2, 7, 12.75, 59.5, 89.5, 90, 1180, 5399, 5400, 70172, 172799, 172800, 1e6 + 0.5, -5, -0.4, 0.345, 0.7142857,
+        8.7, math.log1p(1), math.log1p(6003), math.log1p(47751), 14.5, 23.99, -4.0, 5.5, 29.9, 30.4, 59.99, 729, 730, 812, 4380, None, float("nan")]
+dump("display_cases.json", [[u, v, format_value(u, v)] for u in units for v in vals])

@@ -11,4 +11,4 @@ jobs:
   score:
     runs-on: ubuntu-latest
     steps:
-      - uses: pradeeppeddineni/provscore-tool@v0.1.1
+      - uses: pradeeppeddineni/provscore-tool@v0.1.2

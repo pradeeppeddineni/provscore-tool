@@ -1,0 +1,4752 @@
+[
+[
+"age_days",
+0,
+"0 days"
+],
+[
+"age_days",
+0.5,
+"1 day"
+],
+[
+"age_days",
+1,
+"1 day"
+],
+[
+"age_days",
+1.5,
+"2 days"
+],
+[
+"age_days",
+2,
+"2 days"
+],
+[
+"age_days",
+7,
+"7 days"
+],
+[
+"age_days",
+12.75,
+"13 days"
+],
+[
+"age_days",
+59.5,
+"60 days"
+],
+[
+"age_days",
+89.5,
+"3 months"
+],
+[
+"age_days",
+90,
+"3 months"
+],
+[
+"age_days",
+1180,
+"3.2 years"
+],
+[
+"age_days",
+5399,
+"14.8 years"
+],
+[
+"age_days",
+5400,
+"14.8 years"
+],
+[
+"age_days",
+70172,
+"192.1 years"
+],
+[
+"age_days",
+172799,
+"473.1 years"
+],
+[
+"age_days",
+172800,
+"473.1 years"
+],
+[
+"age_days",
+1000000.5,
+"2,737.9 years"
+],
+[
+"age_days",
+-5,
+"-5 days"
+],
+[
+"age_days",
+-0.4,
+"0 days"
+],
+[
+"age_days",
+0.345,
+"0 days"
+],
+[
+"age_days",
+0.7142857,
+"1 day"
+],
+[
+"age_days",
+8.7,
+"9 days"
+],
+[
+"age_days",
+0.6931471805599453,
+"1 day"
+],
+[
+"age_days",
+8.700181192753352,
+"9 days"
+],
+[
+"age_days",
+10.773776229848487,
+"11 days"
+],
+[
+"age_days",
+14.5,
+"15 days"
+],
+[
+"age_days",
+23.99,
+"24 days"
+],
+[
+"age_days",
+-4.0,
+"-4 days"
+],
+[
+"age_days",
+5.5,
+"6 days"
+],
+[
+"age_days",
+29.9,
+"30 days"
+],
+[
+"age_days",
+30.4,
+"30 days"
+],
+[
+"age_days",
+59.99,
+"60 days"
+],
+[
+"age_days",
+729,
+"24 months"
+],
+[
+"age_days",
+730,
+"2 years"
+],
+[
+"age_days",
+812,
+"2.2 years"
+],
+[
+"age_days",
+4380,
+"12 years"
+],
+[
+"age_days",
+null,
+"not available"
+],
+[
+"age_days",
+null,
+"not available"
+],
+[
+"chars_ln",
+0,
+"0 characters"
+],
+[
+"chars_ln",
+0.5,
+"1 character"
+],
+[
+"chars_ln",
+1,
+"2 characters"
+],
+[
+"chars_ln",
+1.5,
+"3 characters"
+],
+[
+"chars_ln",
+2,
+"6 characters"
+],
+[
+"chars_ln",
+7,
+"1,096 characters"
+],
+[
+"chars_ln",
+12.75,
+"344,551 characters"
+],
+[
+"chars_ln",
+59.5,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+89.5,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+90,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+1180,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+5399,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+5400,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+70172,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+172799,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+172800,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+1000000.5,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+-5,
+"0 characters"
+],
+[
+"chars_ln",
+-0.4,
+"0 characters"
+],
+[
+"chars_ln",
+0.345,
+"0 characters"
+],
+[
+"chars_ln",
+0.7142857,
+"1 character"
+],
+[
+"chars_ln",
+8.7,
+"6,002 characters"
+],
+[
+"chars_ln",
+0.6931471805599453,
+"1 character"
+],
+[
+"chars_ln",
+8.700181192753352,
+"6,003 characters"
+],
+[
+"chars_ln",
+10.773776229848487,
+"47,751 characters"
+],
+[
+"chars_ln",
+14.5,
+"1,982,758 characters"
+],
+[
+"chars_ln",
+23.99,
+"26,225,550,960 characters"
+],
+[
+"chars_ln",
+-4.0,
+"0 characters"
+],
+[
+"chars_ln",
+5.5,
+"244 characters"
+],
+[
+"chars_ln",
+29.9,
+"9,669,522,068,252 characters"
+],
+[
+"chars_ln",
+30.4,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+59.99,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+729,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+730,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+812,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+4380,
+"10,686,474,581,523 characters"
+],
+[
+"chars_ln",
+null,
+"not available"
+],
+[
+"chars_ln",
+null,
+"not available"
+],
+[
+"dur_min",
+0,
+"0 seconds"
+],
+[
+"dur_min",
+0.5,
+"30 seconds"
+],
+[
+"dur_min",
+1,
+"60 seconds"
+],
+[
+"dur_min",
+1.5,
+"2 minutes"
+],
+[
+"dur_min",
+2,
+"2 minutes"
+],
+[
+"dur_min",
+7,
+"7 minutes"
+],
+[
+"dur_min",
+12.75,
+"13 minutes"
+],
+[
+"dur_min",
+59.5,
+"60 minutes"
+],
+[
+"dur_min",
+89.5,
+"90 minutes"
+],
+[
+"dur_min",
+90,
+"1.5 hours"
+],
+[
+"dur_min",
+1180,
+"19.7 hours"
+],
+[
+"dur_min",
+5399,
+"3.7 days"
+],
+[
+"dur_min",
+5400,
+"3.8 days"
+],
+[
+"dur_min",
+70172,
+"48.7 days"
+],
+[
+"dur_min",
+172799,
+"120 days"
+],
+[
+"dur_min",
+172800,
+"120 days"
+],
+[
+"dur_min",
+1000000.5,
+"694.4 days"
+],
+[
+"dur_min",
+-5,
+"-5 minutes"
+],
+[
+"dur_min",
+-0.4,
+"-24 seconds"
+],
+[
+"dur_min",
+0.345,
+"21 seconds"
+],
+[
+"dur_min",
+0.7142857,
+"43 seconds"
+],
+[
+"dur_min",
+8.7,
+"9 minutes"
+],
+[
+"dur_min",
+0.6931471805599453,
+"42 seconds"
+],
+[
+"dur_min",
+8.700181192753352,
+"9 minutes"
+],
+[
+"dur_min",
+10.773776229848487,
+"11 minutes"
+],
+[
+"dur_min",
+14.5,
+"15 minutes"
+],
+[
+"dur_min",
+23.99,
+"24 minutes"
+],
+[
+"dur_min",
+-4.0,
+"-4 minutes"
+],
+[
+"dur_min",
+5.5,
+"6 minutes"
+],
+[
+"dur_min",
+29.9,
+"30 minutes"
+],
+[
+"dur_min",
+30.4,
+"30 minutes"
+],
+[
+"dur_min",
+59.99,
+"60 minutes"
+],
+[
+"dur_min",
+729,
+"12.2 hours"
+],
+[
+"dur_min",
+730,
+"12.2 hours"
+],
+[
+"dur_min",
+812,
+"13.5 hours"
+],
+[
+"dur_min",
+4380,
+"3 days"
+],
+[
+"dur_min",
+null,
+"not available"
+],
+[
+"dur_min",
+null,
+"not available"
+],
+[
+"dur_s",
+0,
+"0 seconds"
+],
+[
+"dur_s",
+0.5,
+"1 second"
+],
+[
+"dur_s",
+1,
+"1 second"
+],
+[
+"dur_s",
+1.5,
+"2 seconds"
+],
+[
+"dur_s",
+2,
+"2 seconds"
+],
+[
+"dur_s",
+7,
+"7 seconds"
+],
+[
+"dur_s",
+12.75,
+"13 seconds"
+],
+[
+"dur_s",
+59.5,
+"60 seconds"
+],
+[
+"dur_s",
+89.5,
+"90 seconds"
+],
+[
+"dur_s",
+90,
+"2 minutes"
+],
+[
+"dur_s",
+1180,
+"20 minutes"
+],
+[
+"dur_s",
+5399,
+"90 minutes"
+],
+[
+"dur_s",
+5400,
+"1.5 hours"
+],
+[
+"dur_s",
+70172,
+"19.5 hours"
+],
+[
+"dur_s",
+172799,
+"48 hours"
+],
+[
+"dur_s",
+172800,
+"2 days"
+],
+[
+"dur_s",
+1000000.5,
+"11.6 days"
+],
+[
+"dur_s",
+-5,
+"-5 seconds"
+],
+[
+"dur_s",
+-0.4,
+"-0 seconds"
+],
+[
+"dur_s",
+0.345,
+"0 seconds"
+],
+[
+"dur_s",
+0.7142857,
+"1 second"
+],
+[
+"dur_s",
+8.7,
+"9 seconds"
+],
+[
+"dur_s",
+0.6931471805599453,
+"1 second"
+],
+[
+"dur_s",
+8.700181192753352,
+"9 seconds"
+],
+[
+"dur_s",
+10.773776229848487,
+"11 seconds"
+],
+[
+"dur_s",
+14.5,
+"15 seconds"
+],
+[
+"dur_s",
+23.99,
+"24 seconds"
+],
+[
+"dur_s",
+-4.0,
+"-4 seconds"
+],
+[
+"dur_s",
+5.5,
+"6 seconds"
+],
+[
+"dur_s",
+29.9,
+"30 seconds"
+],
+[
+"dur_s",
+30.4,
+"30 seconds"
+],
+[
+"dur_s",
+59.99,
+"60 seconds"
+],
+[
+"dur_s",
+729,
+"12 minutes"
+],
+[
+"dur_s",
+730,
+"12 minutes"
+],
+[
+"dur_s",
+812,
+"14 minutes"
+],
+[
+"dur_s",
+4380,
+"73 minutes"
+],
+[
+"dur_s",
+null,
+"not available"
+],
+[
+"dur_s",
+null,
+"not available"
+],
+[
+"hour",
+0,
+"00:00"
+],
+[
+"hour",
+0.5,
+"00:30"
+],
+[
+"hour",
+1,
+"01:00"
+],
+[
+"hour",
+1.5,
+"01:30"
+],
+[
+"hour",
+2,
+"02:00"
+],
+[
+"hour",
+7,
+"07:00"
+],
+[
+"hour",
+12.75,
+"12:45"
+],
+[
+"hour",
+59.5,
+"11:30"
+],
+[
+"hour",
+89.5,
+"17:30"
+],
+[
+"hour",
+90,
+"18:00"
+],
+[
+"hour",
+1180,
+"04:00"
+],
+[
+"hour",
+5399,
+"23:00"
+],
+[
+"hour",
+5400,
+"00:00"
+],
+[
+"hour",
+70172,
+"20:00"
+],
+[
+"hour",
+172799,
+"23:00"
+],
+[
+"hour",
+172800,
+"00:00"
+],
+[
+"hour",
+1000000.5,
+"16:30"
+],
+[
+"hour",
+-5,
+"19:00"
+],
+[
+"hour",
+-0.4,
+"23:36"
+],
+[
+"hour",
+0.345,
+"00:21"
+],
+[
+"hour",
+0.7142857,
+"00:43"
+],
+[
+"hour",
+8.7,
+"08:42"
+],
+[
+"hour",
+0.6931471805599453,
+"00:42"
+],
+[
+"hour",
+8.700181192753352,
+"08:42"
+],
+[
+"hour",
+10.773776229848487,
+"10:46"
+],
+[
+"hour",
+14.5,
+"14:30"
+],
+[
+"hour",
+23.99,
+"23:59"
+],
+[
+"hour",
+-4.0,
+"20:00"
+],
+[
+"hour",
+5.5,
+"05:30"
+],
+[
+"hour",
+29.9,
+"05:54"
+],
+[
+"hour",
+30.4,
+"06:24"
+],
+[
+"hour",
+59.99,
+"11:59"
+],
+[
+"hour",
+729,
+"09:00"
+],
+[
+"hour",
+730,
+"10:00"
+],
+[
+"hour",
+812,
+"20:00"
+],
+[
+"hour",
+4380,
+"12:00"
+],
+[
+"hour",
+null,
+"not available"
+],
+[
+"hour",
+null,
+"not available"
+],
+[
+"lines_ln",
+0,
+"0 lines"
+],
+[
+"lines_ln",
+0.5,
+"1 line"
+],
+[
+"lines_ln",
+1,
+"2 lines"
+],
+[
+"lines_ln",
+1.5,
+"3 lines"
+],
+[
+"lines_ln",
+2,
+"6 lines"
+],
+[
+"lines_ln",
+7,
+"1,096 lines"
+],
+[
+"lines_ln",
+12.75,
+"344,551 lines"
+],
+[
+"lines_ln",
+59.5,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+89.5,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+90,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+1180,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+5399,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+5400,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+70172,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+172799,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+172800,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+1000000.5,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+-5,
+"0 lines"
+],
+[
+"lines_ln",
+-0.4,
+"0 lines"
+],
+[
+"lines_ln",
+0.345,
+"0 lines"
+],
+[
+"lines_ln",
+0.7142857,
+"1 line"
+],
+[
+"lines_ln",
+8.7,
+"6,002 lines"
+],
+[
+"lines_ln",
+0.6931471805599453,
+"1 line"
+],
+[
+"lines_ln",
+8.700181192753352,
+"6,003 lines"
+],
+[
+"lines_ln",
+10.773776229848487,
+"47,751 lines"
+],
+[
+"lines_ln",
+14.5,
+"1,982,758 lines"
+],
+[
+"lines_ln",
+23.99,
+"26,225,550,960 lines"
+],
+[
+"lines_ln",
+-4.0,
+"0 lines"
+],
+[
+"lines_ln",
+5.5,
+"244 lines"
+],
+[
+"lines_ln",
+29.9,
+"9,669,522,068,252 lines"
+],
+[
+"lines_ln",
+30.4,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+59.99,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+729,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+730,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+812,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+4380,
+"10,686,474,581,523 lines"
+],
+[
+"lines_ln",
+null,
+"not available"
+],
+[
+"lines_ln",
+null,
+"not available"
+],
+[
+"num",
+0,
+"0"
+],
+[
+"num",
+0.5,
+"0.5"
+],
+[
+"num",
+1,
+"1"
+],
+[
+"num",
+1.5,
+"1.5"
+],
+[
+"num",
+2,
+"2"
+],
+[
+"num",
+7,
+"7"
+],
+[
+"num",
+12.75,
+"12.8"
+],
+[
+"num",
+59.5,
+"59.5"
+],
+[
+"num",
+89.5,
+"89.5"
+],
+[
+"num",
+90,
+"90"
+],
+[
+"num",
+1180,
+"1,180"
+],
+[
+"num",
+5399,
+"5,399"
+],
+[
+"num",
+5400,
+"5,400"
+],
+[
+"num",
+70172,
+"70,172"
+],
+[
+"num",
+172799,
+"172,799"
+],
+[
+"num",
+172800,
+"172,800"
+],
+[
+"num",
+1000000.5,
+"1,000,000.5"
+],
+[
+"num",
+-5,
+"-5"
+],
+[
+"num",
+-0.4,
+"-0.4"
+],
+[
+"num",
+0.345,
+"0.3"
+],
+[
+"num",
+0.7142857,
+"0.7"
+],
+[
+"num",
+8.7,
+"8.7"
+],
+[
+"num",
+0.6931471805599453,
+"0.7"
+],
+[
+"num",
+8.700181192753352,
+"8.7"
+],
+[
+"num",
+10.773776229848487,
+"10.8"
+],
+[
+"num",
+14.5,
+"14.5"
+],
+[
+"num",
+23.99,
+"24"
+],
+[
+"num",
+-4.0,
+"-4"
+],
+[
+"num",
+5.5,
+"5.5"
+],
+[
+"num",
+29.9,
+"29.9"
+],
+[
+"num",
+30.4,
+"30.4"
+],
+[
+"num",
+59.99,
+"60"
+],
+[
+"num",
+729,
+"729"
+],
+[
+"num",
+730,
+"730"
+],
+[
+"num",
+812,
+"812"
+],
+[
+"num",
+4380,
+"4,380"
+],
+[
+"num",
+null,
+"not available"
+],
+[
+"num",
+null,
+"not available"
+],
+[
+"num2",
+0,
+"0"
+],
+[
+"num2",
+0.5,
+"0.5"
+],
+[
+"num2",
+1,
+"1"
+],
+[
+"num2",
+1.5,
+"1.5"
+],
+[
+"num2",
+2,
+"2"
+],
+[
+"num2",
+7,
+"7"
+],
+[
+"num2",
+12.75,
+"12.75"
+],
+[
+"num2",
+59.5,
+"59.5"
+],
+[
+"num2",
+89.5,
+"89.5"
+],
+[
+"num2",
+90,
+"90"
+],
+[
+"num2",
+1180,
+"1,180"
+],
+[
+"num2",
+5399,
+"5,399"
+],
+[
+"num2",
+5400,
+"5,400"
+],
+[
+"num2",
+70172,
+"70,172"
+],
+[
+"num2",
+172799,
+"172,799"
+],
+[
+"num2",
+172800,
+"172,800"
+],
+[
+"num2",
+1000000.5,
+"1,000,000.5"
+],
+[
+"num2",
+-5,
+"-5"
+],
+[
+"num2",
+-0.4,
+"-0.4"
+],
+[
+"num2",
+0.345,
+"0.35"
+],
+[
+"num2",
+0.7142857,
+"0.71"
+],
+[
+"num2",
+8.7,
+"8.7"
+],
+[
+"num2",
+0.6931471805599453,
+"0.69"
+],
+[
+"num2",
+8.700181192753352,
+"8.7"
+],
+[
+"num2",
+10.773776229848487,
+"10.77"
+],
+[
+"num2",
+14.5,
+"14.5"
+],
+[
+"num2",
+23.99,
+"23.99"
+],
+[
+"num2",
+-4.0,
+"-4"
+],
+[
+"num2",
+5.5,
+"5.5"
+],
+[
+"num2",
+29.9,
+"29.9"
+],
+[
+"num2",
+30.4,
+"30.4"
+],
+[
+"num2",
+59.99,
+"59.99"
+],
+[
+"num2",
+729,
+"729"
+],
+[
+"num2",
+730,
+"730"
+],
+[
+"num2",
+812,
+"812"
+],
+[
+"num2",
+4380,
+"4,380"
+],
+[
+"num2",
+null,
+"not available"
+],
+[
+"num2",
+null,
+"not available"
+],
+[
+"num:characters",
+0,
+"0 characters"
+],
+[
+"num:characters",
+0.5,
+"0.5 characters"
+],
+[
+"num:characters",
+1,
+"1 characters"
+],
+[
+"num:characters",
+1.5,
+"1.5 characters"
+],
+[
+"num:characters",
+2,
+"2 characters"
+],
+[
+"num:characters",
+7,
+"7 characters"
+],
+[
+"num:characters",
+12.75,
+"12.8 characters"
+],
+[
+"num:characters",
+59.5,
+"59.5 characters"
+],
+[
+"num:characters",
+89.5,
+"89.5 characters"
+],
+[
+"num:characters",
+90,
+"90 characters"
+],
+[
+"num:characters",
+1180,
+"1,180 characters"
+],
+[
+"num:characters",
+5399,
+"5,399 characters"
+],
+[
+"num:characters",
+5400,
+"5,400 characters"
+],
+[
+"num:characters",
+70172,
+"70,172 characters"
+],
+[
+"num:characters",
+172799,
+"172,799 characters"
+],
+[
+"num:characters",
+172800,
+"172,800 characters"
+],
+[
+"num:characters",
+1000000.5,
+"1,000,000.5 characters"
+],
+[
+"num:characters",
+-5,
+"-5 characters"
+],
+[
+"num:characters",
+-0.4,
+"-0.4 characters"
+],
+[
+"num:characters",
+0.345,
+"0.3 characters"
+],
+[
+"num:characters",
+0.7142857,
+"0.7 characters"
+],
+[
+"num:characters",
+8.7,
+"8.7 characters"
+],
+[
+"num:characters",
+0.6931471805599453,
+"0.7 characters"
+],
+[
+"num:characters",
+8.700181192753352,
+"8.7 characters"
+],
+[
+"num:characters",
+10.773776229848487,
+"10.8 characters"
+],
+[
+"num:characters",
+14.5,
+"14.5 characters"
+],
+[
+"num:characters",
+23.99,
+"24 characters"
+],
+[
+"num:characters",
+-4.0,
+"-4 characters"
+],
+[
+"num:characters",
+5.5,
+"5.5 characters"
+],
+[
+"num:characters",
+29.9,
+"29.9 characters"
+],
+[
+"num:characters",
+30.4,
+"30.4 characters"
+],
+[
+"num:characters",
+59.99,
+"60 characters"
+],
+[
+"num:characters",
+729,
+"729 characters"
+],
+[
+"num:characters",
+730,
+"730 characters"
+],
+[
+"num:characters",
+812,
+"812 characters"
+],
+[
+"num:characters",
+4380,
+"4,380 characters"
+],
+[
+"num:characters",
+null,
+"not available"
+],
+[
+"num:characters",
+null,
+"not available"
+],
+[
+"num:files",
+0,
+"0 files"
+],
+[
+"num:files",
+0.5,
+"0.5 files"
+],
+[
+"num:files",
+1,
+"1 files"
+],
+[
+"num:files",
+1.5,
+"1.5 files"
+],
+[
+"num:files",
+2,
+"2 files"
+],
+[
+"num:files",
+7,
+"7 files"
+],
+[
+"num:files",
+12.75,
+"12.8 files"
+],
+[
+"num:files",
+59.5,
+"59.5 files"
+],
+[
+"num:files",
+89.5,
+"89.5 files"
+],
+[
+"num:files",
+90,
+"90 files"
+],
+[
+"num:files",
+1180,
+"1,180 files"
+],
+[
+"num:files",
+5399,
+"5,399 files"
+],
+[
+"num:files",
+5400,
+"5,400 files"
+],
+[
+"num:files",
+70172,
+"70,172 files"
+],
+[
+"num:files",
+172799,
+"172,799 files"
+],
+[
+"num:files",
+172800,
+"172,800 files"
+],
+[
+"num:files",
+1000000.5,
+"1,000,000.5 files"
+],
+[
+"num:files",
+-5,
+"-5 files"
+],
+[
+"num:files",
+-0.4,
+"-0.4 files"
+],
+[
+"num:files",
+0.345,
+"0.3 files"
+],
+[
+"num:files",
+0.7142857,
+"0.7 files"
+],
+[
+"num:files",
+8.7,
+"8.7 files"
+],
+[
+"num:files",
+0.6931471805599453,
+"0.7 files"
+],
+[
+"num:files",
+8.700181192753352,
+"8.7 files"
+],
+[
+"num:files",
+10.773776229848487,
+"10.8 files"
+],
+[
+"num:files",
+14.5,
+"14.5 files"
+],
+[
+"num:files",
+23.99,
+"24 files"
+],
+[
+"num:files",
+-4.0,
+"-4 files"
+],
+[
+"num:files",
+5.5,
+"5.5 files"
+],
+[
+"num:files",
+29.9,
+"29.9 files"
+],
+[
+"num:files",
+30.4,
+"30.4 files"
+],
+[
+"num:files",
+59.99,
+"60 files"
+],
+[
+"num:files",
+729,
+"729 files"
+],
+[
+"num:files",
+730,
+"730 files"
+],
+[
+"num:files",
+812,
+"812 files"
+],
+[
+"num:files",
+4380,
+"4,380 files"
+],
+[
+"num:files",
+null,
+"not available"
+],
+[
+"num:files",
+null,
+"not available"
+],
+[
+"num:files per commit",
+0,
+"0 files per commit"
+],
+[
+"num:files per commit",
+0.5,
+"0.5 files per commit"
+],
+[
+"num:files per commit",
+1,
+"1 files per commit"
+],
+[
+"num:files per commit",
+1.5,
+"1.5 files per commit"
+],
+[
+"num:files per commit",
+2,
+"2 files per commit"
+],
+[
+"num:files per commit",
+7,
+"7 files per commit"
+],
+[
+"num:files per commit",
+12.75,
+"12.8 files per commit"
+],
+[
+"num:files per commit",
+59.5,
+"59.5 files per commit"
+],
+[
+"num:files per commit",
+89.5,
+"89.5 files per commit"
+],
+[
+"num:files per commit",
+90,
+"90 files per commit"
+],
+[
+"num:files per commit",
+1180,
+"1,180 files per commit"
+],
+[
+"num:files per commit",
+5399,
+"5,399 files per commit"
+],
+[
+"num:files per commit",
+5400,
+"5,400 files per commit"
+],
+[
+"num:files per commit",
+70172,
+"70,172 files per commit"
+],
+[
+"num:files per commit",
+172799,
+"172,799 files per commit"
+],
+[
+"num:files per commit",
+172800,
+"172,800 files per commit"
+],
+[
+"num:files per commit",
+1000000.5,
+"1,000,000.5 files per commit"
+],
+[
+"num:files per commit",
+-5,
+"-5 files per commit"
+],
+[
+"num:files per commit",
+-0.4,
+"-0.4 files per commit"
+],
+[
+"num:files per commit",
+0.345,
+"0.3 files per commit"
+],
+[
+"num:files per commit",
+0.7142857,
+"0.7 files per commit"
+],
+[
+"num:files per commit",
+8.7,
+"8.7 files per commit"
+],
+[
+"num:files per commit",
+0.6931471805599453,
+"0.7 files per commit"
+],
+[
+"num:files per commit",
+8.700181192753352,
+"8.7 files per commit"
+],
+[
+"num:files per commit",
+10.773776229848487,
+"10.8 files per commit"
+],
+[
+"num:files per commit",
+14.5,
+"14.5 files per commit"
+],
+[
+"num:files per commit",
+23.99,
+"24 files per commit"
+],
+[
+"num:files per commit",
+-4.0,
+"-4 files per commit"
+],
+[
+"num:files per commit",
+5.5,
+"5.5 files per commit"
+],
+[
+"num:files per commit",
+29.9,
+"29.9 files per commit"
+],
+[
+"num:files per commit",
+30.4,
+"30.4 files per commit"
+],
+[
+"num:files per commit",
+59.99,
+"60 files per commit"
+],
+[
+"num:files per commit",
+729,
+"729 files per commit"
+],
+[
+"num:files per commit",
+730,
+"730 files per commit"
+],
+[
+"num:files per commit",
+812,
+"812 files per commit"
+],
+[
+"num:files per commit",
+4380,
+"4,380 files per commit"
+],
+[
+"num:files per commit",
+null,
+"not available"
+],
+[
+"num:files per commit",
+null,
+"not available"
+],
+[
+"num:hours",
+0,
+"0 hours"
+],
+[
+"num:hours",
+0.5,
+"0.5 hours"
+],
+[
+"num:hours",
+1,
+"1 hours"
+],
+[
+"num:hours",
+1.5,
+"1.5 hours"
+],
+[
+"num:hours",
+2,
+"2 hours"
+],
+[
+"num:hours",
+7,
+"7 hours"
+],
+[
+"num:hours",
+12.75,
+"12.8 hours"
+],
+[
+"num:hours",
+59.5,
+"59.5 hours"
+],
+[
+"num:hours",
+89.5,
+"89.5 hours"
+],
+[
+"num:hours",
+90,
+"90 hours"
+],
+[
+"num:hours",
+1180,
+"1,180 hours"
+],
+[
+"num:hours",
+5399,
+"5,399 hours"
+],
+[
+"num:hours",
+5400,
+"5,400 hours"
+],
+[
+"num:hours",
+70172,
+"70,172 hours"
+],
+[
+"num:hours",
+172799,
+"172,799 hours"
+],
+[
+"num:hours",
+172800,
+"172,800 hours"
+],
+[
+"num:hours",
+1000000.5,
+"1,000,000.5 hours"
+],
+[
+"num:hours",
+-5,
+"-5 hours"
+],
+[
+"num:hours",
+-0.4,
+"-0.4 hours"
+],
+[
+"num:hours",
+0.345,
+"0.3 hours"
+],
+[
+"num:hours",
+0.7142857,
+"0.7 hours"
+],
+[
+"num:hours",
+8.7,
+"8.7 hours"
+],
+[
+"num:hours",
+0.6931471805599453,
+"0.7 hours"
+],
+[
+"num:hours",
+8.700181192753352,
+"8.7 hours"
+],
+[
+"num:hours",
+10.773776229848487,
+"10.8 hours"
+],
+[
+"num:hours",
+14.5,
+"14.5 hours"
+],
+[
+"num:hours",
+23.99,
+"24 hours"
+],
+[
+"num:hours",
+-4.0,
+"-4 hours"
+],
+[
+"num:hours",
+5.5,
+"5.5 hours"
+],
+[
+"num:hours",
+29.9,
+"29.9 hours"
+],
+[
+"num:hours",
+30.4,
+"30.4 hours"
+],
+[
+"num:hours",
+59.99,
+"60 hours"
+],
+[
+"num:hours",
+729,
+"729 hours"
+],
+[
+"num:hours",
+730,
+"730 hours"
+],
+[
+"num:hours",
+812,
+"812 hours"
+],
+[
+"num:hours",
+4380,
+"4,380 hours"
+],
+[
+"num:hours",
+null,
+"not available"
+],
+[
+"num:hours",
+null,
+"not available"
+],
+[
+"num:lines",
+0,
+"0 lines"
+],
+[
+"num:lines",
+0.5,
+"0.5 lines"
+],
+[
+"num:lines",
+1,
+"1 lines"
+],
+[
+"num:lines",
+1.5,
+"1.5 lines"
+],
+[
+"num:lines",
+2,
+"2 lines"
+],
+[
+"num:lines",
+7,
+"7 lines"
+],
+[
+"num:lines",
+12.75,
+"12.8 lines"
+],
+[
+"num:lines",
+59.5,
+"59.5 lines"
+],
+[
+"num:lines",
+89.5,
+"89.5 lines"
+],
+[
+"num:lines",
+90,
+"90 lines"
+],
+[
+"num:lines",
+1180,
+"1,180 lines"
+],
+[
+"num:lines",
+5399,
+"5,399 lines"
+],
+[
+"num:lines",
+5400,
+"5,400 lines"
+],
+[
+"num:lines",
+70172,
+"70,172 lines"
+],
+[
+"num:lines",
+172799,
+"172,799 lines"
+],
+[
+"num:lines",
+172800,
+"172,800 lines"
+],
+[
+"num:lines",
+1000000.5,
+"1,000,000.5 lines"
+],
+[
+"num:lines",
+-5,
+"-5 lines"
+],
+[
+"num:lines",
+-0.4,
+"-0.4 lines"
+],
+[
+"num:lines",
+0.345,
+"0.3 lines"
+],
+[
+"num:lines",
+0.7142857,
+"0.7 lines"
+],
+[
+"num:lines",
+8.7,
+"8.7 lines"
+],
+[
+"num:lines",
+0.6931471805599453,
+"0.7 lines"
+],
+[
+"num:lines",
+8.700181192753352,
+"8.7 lines"
+],
+[
+"num:lines",
+10.773776229848487,
+"10.8 lines"
+],
+[
+"num:lines",
+14.5,
+"14.5 lines"
+],
+[
+"num:lines",
+23.99,
+"24 lines"
+],
+[
+"num:lines",
+-4.0,
+"-4 lines"
+],
+[
+"num:lines",
+5.5,
+"5.5 lines"
+],
+[
+"num:lines",
+29.9,
+"29.9 lines"
+],
+[
+"num:lines",
+30.4,
+"30.4 lines"
+],
+[
+"num:lines",
+59.99,
+"60 lines"
+],
+[
+"num:lines",
+729,
+"729 lines"
+],
+[
+"num:lines",
+730,
+"730 lines"
+],
+[
+"num:lines",
+812,
+"812 lines"
+],
+[
+"num:lines",
+4380,
+"4,380 lines"
+],
+[
+"num:lines",
+null,
+"not available"
+],
+[
+"num:lines",
+null,
+"not available"
+],
+[
+"num:lines per commit",
+0,
+"0 lines per commit"
+],
+[
+"num:lines per commit",
+0.5,
+"0.5 lines per commit"
+],
+[
+"num:lines per commit",
+1,
+"1 lines per commit"
+],
+[
+"num:lines per commit",
+1.5,
+"1.5 lines per commit"
+],
+[
+"num:lines per commit",
+2,
+"2 lines per commit"
+],
+[
+"num:lines per commit",
+7,
+"7 lines per commit"
+],
+[
+"num:lines per commit",
+12.75,
+"12.8 lines per commit"
+],
+[
+"num:lines per commit",
+59.5,
+"59.5 lines per commit"
+],
+[
+"num:lines per commit",
+89.5,
+"89.5 lines per commit"
+],
+[
+"num:lines per commit",
+90,
+"90 lines per commit"
+],
+[
+"num:lines per commit",
+1180,
+"1,180 lines per commit"
+],
+[
+"num:lines per commit",
+5399,
+"5,399 lines per commit"
+],
+[
+"num:lines per commit",
+5400,
+"5,400 lines per commit"
+],
+[
+"num:lines per commit",
+70172,
+"70,172 lines per commit"
+],
+[
+"num:lines per commit",
+172799,
+"172,799 lines per commit"
+],
+[
+"num:lines per commit",
+172800,
+"172,800 lines per commit"
+],
+[
+"num:lines per commit",
+1000000.5,
+"1,000,000.5 lines per commit"
+],
+[
+"num:lines per commit",
+-5,
+"-5 lines per commit"
+],
+[
+"num:lines per commit",
+-0.4,
+"-0.4 lines per commit"
+],
+[
+"num:lines per commit",
+0.345,
+"0.3 lines per commit"
+],
+[
+"num:lines per commit",
+0.7142857,
+"0.7 lines per commit"
+],
+[
+"num:lines per commit",
+8.7,
+"8.7 lines per commit"
+],
+[
+"num:lines per commit",
+0.6931471805599453,
+"0.7 lines per commit"
+],
+[
+"num:lines per commit",
+8.700181192753352,
+"8.7 lines per commit"
+],
+[
+"num:lines per commit",
+10.773776229848487,
+"10.8 lines per commit"
+],
+[
+"num:lines per commit",
+14.5,
+"14.5 lines per commit"
+],
+[
+"num:lines per commit",
+23.99,
+"24 lines per commit"
+],
+[
+"num:lines per commit",
+-4.0,
+"-4 lines per commit"
+],
+[
+"num:lines per commit",
+5.5,
+"5.5 lines per commit"
+],
+[
+"num:lines per commit",
+29.9,
+"29.9 lines per commit"
+],
+[
+"num:lines per commit",
+30.4,
+"30.4 lines per commit"
+],
+[
+"num:lines per commit",
+59.99,
+"60 lines per commit"
+],
+[
+"num:lines per commit",
+729,
+"729 lines per commit"
+],
+[
+"num:lines per commit",
+730,
+"730 lines per commit"
+],
+[
+"num:lines per commit",
+812,
+"812 lines per commit"
+],
+[
+"num:lines per commit",
+4380,
+"4,380 lines per commit"
+],
+[
+"num:lines per commit",
+null,
+"not available"
+],
+[
+"num:lines per commit",
+null,
+"not available"
+],
+[
+"num:lines per minute",
+0,
+"0 lines per minute"
+],
+[
+"num:lines per minute",
+0.5,
+"0.5 lines per minute"
+],
+[
+"num:lines per minute",
+1,
+"1 lines per minute"
+],
+[
+"num:lines per minute",
+1.5,
+"1.5 lines per minute"
+],
+[
+"num:lines per minute",
+2,
+"2 lines per minute"
+],
+[
+"num:lines per minute",
+7,
+"7 lines per minute"
+],
+[
+"num:lines per minute",
+12.75,
+"12.8 lines per minute"
+],
+[
+"num:lines per minute",
+59.5,
+"59.5 lines per minute"
+],
+[
+"num:lines per minute",
+89.5,
+"89.5 lines per minute"
+],
+[
+"num:lines per minute",
+90,
+"90 lines per minute"
+],
+[
+"num:lines per minute",
+1180,
+"1,180 lines per minute"
+],
+[
+"num:lines per minute",
+5399,
+"5,399 lines per minute"
+],
+[
+"num:lines per minute",
+5400,
+"5,400 lines per minute"
+],
+[
+"num:lines per minute",
+70172,
+"70,172 lines per minute"
+],
+[
+"num:lines per minute",
+172799,
+"172,799 lines per minute"
+],
+[
+"num:lines per minute",
+172800,
+"172,800 lines per minute"
+],
+[
+"num:lines per minute",
+1000000.5,
+"1,000,000.5 lines per minute"
+],
+[
+"num:lines per minute",
+-5,
+"-5 lines per minute"
+],
+[
+"num:lines per minute",
+-0.4,
+"-0.4 lines per minute"
+],
+[
+"num:lines per minute",
+0.345,
+"0.3 lines per minute"
+],
+[
+"num:lines per minute",
+0.7142857,
+"0.7 lines per minute"
+],
+[
+"num:lines per minute",
+8.7,
+"8.7 lines per minute"
+],
+[
+"num:lines per minute",
+0.6931471805599453,
+"0.7 lines per minute"
+],
+[
+"num:lines per minute",
+8.700181192753352,
+"8.7 lines per minute"
+],
+[
+"num:lines per minute",
+10.773776229848487,
+"10.8 lines per minute"
+],
+[
+"num:lines per minute",
+14.5,
+"14.5 lines per minute"
+],
+[
+"num:lines per minute",
+23.99,
+"24 lines per minute"
+],
+[
+"num:lines per minute",
+-4.0,
+"-4 lines per minute"
+],
+[
+"num:lines per minute",
+5.5,
+"5.5 lines per minute"
+],
+[
+"num:lines per minute",
+29.9,
+"29.9 lines per minute"
+],
+[
+"num:lines per minute",
+30.4,
+"30.4 lines per minute"
+],
+[
+"num:lines per minute",
+59.99,
+"60 lines per minute"
+],
+[
+"num:lines per minute",
+729,
+"729 lines per minute"
+],
+[
+"num:lines per minute",
+730,
+"730 lines per minute"
+],
+[
+"num:lines per minute",
+812,
+"812 lines per minute"
+],
+[
+"num:lines per minute",
+4380,
+"4,380 lines per minute"
+],
+[
+"num:lines per minute",
+null,
+"not available"
+],
+[
+"num:lines per minute",
+null,
+"not available"
+],
+[
+"num:per 1,000 characters",
+0,
+"0 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+0.5,
+"0.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+1,
+"1 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+1.5,
+"1.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+2,
+"2 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+7,
+"7 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+12.75,
+"12.8 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+59.5,
+"59.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+89.5,
+"89.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+90,
+"90 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+1180,
+"1,180 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+5399,
+"5,399 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+5400,
+"5,400 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+70172,
+"70,172 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+172799,
+"172,799 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+172800,
+"172,800 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+1000000.5,
+"1,000,000.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+-5,
+"-5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+-0.4,
+"-0.4 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+0.345,
+"0.3 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+0.7142857,
+"0.7 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+8.7,
+"8.7 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+0.6931471805599453,
+"0.7 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+8.700181192753352,
+"8.7 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+10.773776229848487,
+"10.8 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+14.5,
+"14.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+23.99,
+"24 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+-4.0,
+"-4 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+5.5,
+"5.5 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+29.9,
+"29.9 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+30.4,
+"30.4 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+59.99,
+"60 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+729,
+"729 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+730,
+"730 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+812,
+"812 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+4380,
+"4,380 per 1,000 characters"
+],
+[
+"num:per 1,000 characters",
+null,
+"not available"
+],
+[
+"num:per 1,000 characters",
+null,
+"not available"
+],
+[
+"num:per 1,000 words",
+0,
+"0 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+0.5,
+"0.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+1,
+"1 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+1.5,
+"1.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+2,
+"2 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+7,
+"7 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+12.75,
+"12.8 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+59.5,
+"59.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+89.5,
+"89.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+90,
+"90 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+1180,
+"1,180 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+5399,
+"5,399 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+5400,
+"5,400 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+70172,
+"70,172 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+172799,
+"172,799 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+172800,
+"172,800 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+1000000.5,
+"1,000,000.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+-5,
+"-5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+-0.4,
+"-0.4 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+0.345,
+"0.3 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+0.7142857,
+"0.7 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+8.7,
+"8.7 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+0.6931471805599453,
+"0.7 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+8.700181192753352,
+"8.7 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+10.773776229848487,
+"10.8 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+14.5,
+"14.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+23.99,
+"24 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+-4.0,
+"-4 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+5.5,
+"5.5 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+29.9,
+"29.9 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+30.4,
+"30.4 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+59.99,
+"60 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+729,
+"729 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+730,
+"730 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+812,
+"812 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+4380,
+"4,380 per 1,000 words"
+],
+[
+"num:per 1,000 words",
+null,
+"not available"
+],
+[
+"num:per 1,000 words",
+null,
+"not available"
+],
+[
+"num:words",
+0,
+"0 words"
+],
+[
+"num:words",
+0.5,
+"0.5 words"
+],
+[
+"num:words",
+1,
+"1 words"
+],
+[
+"num:words",
+1.5,
+"1.5 words"
+],
+[
+"num:words",
+2,
+"2 words"
+],
+[
+"num:words",
+7,
+"7 words"
+],
+[
+"num:words",
+12.75,
+"12.8 words"
+],
+[
+"num:words",
+59.5,
+"59.5 words"
+],
+[
+"num:words",
+89.5,
+"89.5 words"
+],
+[
+"num:words",
+90,
+"90 words"
+],
+[
+"num:words",
+1180,
+"1,180 words"
+],
+[
+"num:words",
+5399,
+"5,399 words"
+],
+[
+"num:words",
+5400,
+"5,400 words"
+],
+[
+"num:words",
+70172,
+"70,172 words"
+],
+[
+"num:words",
+172799,
+"172,799 words"
+],
+[
+"num:words",
+172800,
+"172,800 words"
+],
+[
+"num:words",
+1000000.5,
+"1,000,000.5 words"
+],
+[
+"num:words",
+-5,
+"-5 words"
+],
+[
+"num:words",
+-0.4,
+"-0.4 words"
+],
+[
+"num:words",
+0.345,
+"0.3 words"
+],
+[
+"num:words",
+0.7142857,
+"0.7 words"
+],
+[
+"num:words",
+8.7,
+"8.7 words"
+],
+[
+"num:words",
+0.6931471805599453,
+"0.7 words"
+],
+[
+"num:words",
+8.700181192753352,
+"8.7 words"
+],
+[
+"num:words",
+10.773776229848487,
+"10.8 words"
+],
+[
+"num:words",
+14.5,
+"14.5 words"
+],
+[
+"num:words",
+23.99,
+"24 words"
+],
+[
+"num:words",
+-4.0,
+"-4 words"
+],
+[
+"num:words",
+5.5,
+"5.5 words"
+],
+[
+"num:words",
+29.9,
+"29.9 words"
+],
+[
+"num:words",
+30.4,
+"30.4 words"
+],
+[
+"num:words",
+59.99,
+"60 words"
+],
+[
+"num:words",
+729,
+"729 words"
+],
+[
+"num:words",
+730,
+"730 words"
+],
+[
+"num:words",
+812,
+"812 words"
+],
+[
+"num:words",
+4380,
+"4,380 words"
+],
+[
+"num:words",
+null,
+"not available"
+],
+[
+"num:words",
+null,
+"not available"
+],
+[
+"pct:of commits",
+0,
+"0% of commits"
+],
+[
+"pct:of commits",
+0.5,
+"50% of commits"
+],
+[
+"pct:of commits",
+1,
+"100% of commits"
+],
+[
+"pct:of commits",
+1.5,
+"150% of commits"
+],
+[
+"pct:of commits",
+2,
+"200% of commits"
+],
+[
+"pct:of commits",
+7,
+"700% of commits"
+],
+[
+"pct:of commits",
+12.75,
+"1,275% of commits"
+],
+[
+"pct:of commits",
+59.5,
+"5,950% of commits"
+],
+[
+"pct:of commits",
+89.5,
+"8,950% of commits"
+],
+[
+"pct:of commits",
+90,
+"9,000% of commits"
+],
+[
+"pct:of commits",
+1180,
+"118,000% of commits"
+],
+[
+"pct:of commits",
+5399,
+"539,900% of commits"
+],
+[
+"pct:of commits",
+5400,
+"540,000% of commits"
+],
+[
+"pct:of commits",
+70172,
+"7,017,200% of commits"
+],
+[
+"pct:of commits",
+172799,
+"17,279,900% of commits"
+],
+[
+"pct:of commits",
+172800,
+"17,280,000% of commits"
+],
+[
+"pct:of commits",
+1000000.5,
+"100,000,050% of commits"
+],
+[
+"pct:of commits",
+-5,
+"-500% of commits"
+],
+[
+"pct:of commits",
+-0.4,
+"-40% of commits"
+],
+[
+"pct:of commits",
+0.345,
+"35% of commits"
+],
+[
+"pct:of commits",
+0.7142857,
+"71% of commits"
+],
+[
+"pct:of commits",
+8.7,
+"870% of commits"
+],
+[
+"pct:of commits",
+0.6931471805599453,
+"69% of commits"
+],
+[
+"pct:of commits",
+8.700181192753352,
+"870% of commits"
+],
+[
+"pct:of commits",
+10.773776229848487,
+"1,077% of commits"
+],
+[
+"pct:of commits",
+14.5,
+"1,450% of commits"
+],
+[
+"pct:of commits",
+23.99,
+"2,399% of commits"
+],
+[
+"pct:of commits",
+-4.0,
+"-400% of commits"
+],
+[
+"pct:of commits",
+5.5,
+"550% of commits"
+],
+[
+"pct:of commits",
+29.9,
+"2,990% of commits"
+],
+[
+"pct:of commits",
+30.4,
+"3,040% of commits"
+],
+[
+"pct:of commits",
+59.99,
+"5,999% of commits"
+],
+[
+"pct:of commits",
+729,
+"72,900% of commits"
+],
+[
+"pct:of commits",
+730,
+"73,000% of commits"
+],
+[
+"pct:of commits",
+812,
+"81,200% of commits"
+],
+[
+"pct:of commits",
+4380,
+"438,000% of commits"
+],
+[
+"pct:of commits",
+null,
+"not available"
+],
+[
+"pct:of commits",
+null,
+"not available"
+],
+[
+"pct:of gaps",
+0,
+"0% of gaps"
+],
+[
+"pct:of gaps",
+0.5,
+"50% of gaps"
+],
+[
+"pct:of gaps",
+1,
+"100% of gaps"
+],
+[
+"pct:of gaps",
+1.5,
+"150% of gaps"
+],
+[
+"pct:of gaps",
+2,
+"200% of gaps"
+],
+[
+"pct:of gaps",
+7,
+"700% of gaps"
+],
+[
+"pct:of gaps",
+12.75,
+"1,275% of gaps"
+],
+[
+"pct:of gaps",
+59.5,
+"5,950% of gaps"
+],
+[
+"pct:of gaps",
+89.5,
+"8,950% of gaps"
+],
+[
+"pct:of gaps",
+90,
+"9,000% of gaps"
+],
+[
+"pct:of gaps",
+1180,
+"118,000% of gaps"
+],
+[
+"pct:of gaps",
+5399,
+"539,900% of gaps"
+],
+[
+"pct:of gaps",
+5400,
+"540,000% of gaps"
+],
+[
+"pct:of gaps",
+70172,
+"7,017,200% of gaps"
+],
+[
+"pct:of gaps",
+172799,
+"17,279,900% of gaps"
+],
+[
+"pct:of gaps",
+172800,
+"17,280,000% of gaps"
+],
+[
+"pct:of gaps",
+1000000.5,
+"100,000,050% of gaps"
+],
+[
+"pct:of gaps",
+-5,
+"-500% of gaps"
+],
+[
+"pct:of gaps",
+-0.4,
+"-40% of gaps"
+],
+[
+"pct:of gaps",
+0.345,
+"35% of gaps"
+],
+[
+"pct:of gaps",
+0.7142857,
+"71% of gaps"
+],
+[
+"pct:of gaps",
+8.7,
+"870% of gaps"
+],
+[
+"pct:of gaps",
+0.6931471805599453,
+"69% of gaps"
+],
+[
+"pct:of gaps",
+8.700181192753352,
+"870% of gaps"
+],
+[
+"pct:of gaps",
+10.773776229848487,
+"1,077% of gaps"
+],
+[
+"pct:of gaps",
+14.5,
+"1,450% of gaps"
+],
+[
+"pct:of gaps",
+23.99,
+"2,399% of gaps"
+],
+[
+"pct:of gaps",
+-4.0,
+"-400% of gaps"
+],
+[
+"pct:of gaps",
+5.5,
+"550% of gaps"
+],
+[
+"pct:of gaps",
+29.9,
+"2,990% of gaps"
+],
+[
+"pct:of gaps",
+30.4,
+"3,040% of gaps"
+],
+[
+"pct:of gaps",
+59.99,
+"5,999% of gaps"
+],
+[
+"pct:of gaps",
+729,
+"72,900% of gaps"
+],
+[
+"pct:of gaps",
+730,
+"73,000% of gaps"
+],
+[
+"pct:of gaps",
+812,
+"81,200% of gaps"
+],
+[
+"pct:of gaps",
+4380,
+"438,000% of gaps"
+],
+[
+"pct:of gaps",
+null,
+"not available"
+],
+[
+"pct:of gaps",
+null,
+"not available"
+],
+[
+"pct:of lines",
+0,
+"0% of lines"
+],
+[
+"pct:of lines",
+0.5,
+"50% of lines"
+],
+[
+"pct:of lines",
+1,
+"100% of lines"
+],
+[
+"pct:of lines",
+1.5,
+"150% of lines"
+],
+[
+"pct:of lines",
+2,
+"200% of lines"
+],
+[
+"pct:of lines",
+7,
+"700% of lines"
+],
+[
+"pct:of lines",
+12.75,
+"1,275% of lines"
+],
+[
+"pct:of lines",
+59.5,
+"5,950% of lines"
+],
+[
+"pct:of lines",
+89.5,
+"8,950% of lines"
+],
+[
+"pct:of lines",
+90,
+"9,000% of lines"
+],
+[
+"pct:of lines",
+1180,
+"118,000% of lines"
+],
+[
+"pct:of lines",
+5399,
+"539,900% of lines"
+],
+[
+"pct:of lines",
+5400,
+"540,000% of lines"
+],
+[
+"pct:of lines",
+70172,
+"7,017,200% of lines"
+],
+[
+"pct:of lines",
+172799,
+"17,279,900% of lines"
+],
+[
+"pct:of lines",
+172800,
+"17,280,000% of lines"
+],
+[
+"pct:of lines",
+1000000.5,
+"100,000,050% of lines"
+],
+[
+"pct:of lines",
+-5,
+"-500% of lines"
+],
+[
+"pct:of lines",
+-0.4,
+"-40% of lines"
+],
+[
+"pct:of lines",
+0.345,
+"35% of lines"
+],
+[
+"pct:of lines",
+0.7142857,
+"71% of lines"
+],
+[
+"pct:of lines",
+8.7,
+"870% of lines"
+],
+[
+"pct:of lines",
+0.6931471805599453,
+"69% of lines"
+],
+[
+"pct:of lines",
+8.700181192753352,
+"870% of lines"
+],
+[
+"pct:of lines",
+10.773776229848487,
+"1,077% of lines"
+],
+[
+"pct:of lines",
+14.5,
+"1,450% of lines"
+],
+[
+"pct:of lines",
+23.99,
+"2,399% of lines"
+],
+[
+"pct:of lines",
+-4.0,
+"-400% of lines"
+],
+[
+"pct:of lines",
+5.5,
+"550% of lines"
+],
+[
+"pct:of lines",
+29.9,
+"2,990% of lines"
+],
+[
+"pct:of lines",
+30.4,
+"3,040% of lines"
+],
+[
+"pct:of lines",
+59.99,
+"5,999% of lines"
+],
+[
+"pct:of lines",
+729,
+"72,900% of lines"
+],
+[
+"pct:of lines",
+730,
+"73,000% of lines"
+],
+[
+"pct:of lines",
+812,
+"81,200% of lines"
+],
+[
+"pct:of lines",
+4380,
+"438,000% of lines"
+],
+[
+"pct:of lines",
+null,
+"not available"
+],
+[
+"pct:of lines",
+null,
+"not available"
+],
+[
+"pct:of replies",
+0,
+"0% of replies"
+],
+[
+"pct:of replies",
+0.5,
+"50% of replies"
+],
+[
+"pct:of replies",
+1,
+"100% of replies"
+],
+[
+"pct:of replies",
+1.5,
+"150% of replies"
+],
+[
+"pct:of replies",
+2,
+"200% of replies"
+],
+[
+"pct:of replies",
+7,
+"700% of replies"
+],
+[
+"pct:of replies",
+12.75,
+"1,275% of replies"
+],
+[
+"pct:of replies",
+59.5,
+"5,950% of replies"
+],
+[
+"pct:of replies",
+89.5,
+"8,950% of replies"
+],
+[
+"pct:of replies",
+90,
+"9,000% of replies"
+],
+[
+"pct:of replies",
+1180,
+"118,000% of replies"
+],
+[
+"pct:of replies",
+5399,
+"539,900% of replies"
+],
+[
+"pct:of replies",
+5400,
+"540,000% of replies"
+],
+[
+"pct:of replies",
+70172,
+"7,017,200% of replies"
+],
+[
+"pct:of replies",
+172799,
+"17,279,900% of replies"
+],
+[
+"pct:of replies",
+172800,
+"17,280,000% of replies"
+],
+[
+"pct:of replies",
+1000000.5,
+"100,000,050% of replies"
+],
+[
+"pct:of replies",
+-5,
+"-500% of replies"
+],
+[
+"pct:of replies",
+-0.4,
+"-40% of replies"
+],
+[
+"pct:of replies",
+0.345,
+"35% of replies"
+],
+[
+"pct:of replies",
+0.7142857,
+"71% of replies"
+],
+[
+"pct:of replies",
+8.7,
+"870% of replies"
+],
+[
+"pct:of replies",
+0.6931471805599453,
+"69% of replies"
+],
+[
+"pct:of replies",
+8.700181192753352,
+"870% of replies"
+],
+[
+"pct:of replies",
+10.773776229848487,
+"1,077% of replies"
+],
+[
+"pct:of replies",
+14.5,
+"1,450% of replies"
+],
+[
+"pct:of replies",
+23.99,
+"2,399% of replies"
+],
+[
+"pct:of replies",
+-4.0,
+"-400% of replies"
+],
+[
+"pct:of replies",
+5.5,
+"550% of replies"
+],
+[
+"pct:of replies",
+29.9,
+"2,990% of replies"
+],
+[
+"pct:of replies",
+30.4,
+"3,040% of replies"
+],
+[
+"pct:of replies",
+59.99,
+"5,999% of replies"
+],
+[
+"pct:of replies",
+729,
+"72,900% of replies"
+],
+[
+"pct:of replies",
+730,
+"73,000% of replies"
+],
+[
+"pct:of replies",
+812,
+"81,200% of replies"
+],
+[
+"pct:of replies",
+4380,
+"438,000% of replies"
+],
+[
+"pct:of replies",
+null,
+"not available"
+],
+[
+"pct:of replies",
+null,
+"not available"
+],
+[
+"pct:of sentences",
+0,
+"0% of sentences"
+],
+[
+"pct:of sentences",
+0.5,
+"50% of sentences"
+],
+[
+"pct:of sentences",
+1,
+"100% of sentences"
+],
+[
+"pct:of sentences",
+1.5,
+"150% of sentences"
+],
+[
+"pct:of sentences",
+2,
+"200% of sentences"
+],
+[
+"pct:of sentences",
+7,
+"700% of sentences"
+],
+[
+"pct:of sentences",
+12.75,
+"1,275% of sentences"
+],
+[
+"pct:of sentences",
+59.5,
+"5,950% of sentences"
+],
+[
+"pct:of sentences",
+89.5,
+"8,950% of sentences"
+],
+[
+"pct:of sentences",
+90,
+"9,000% of sentences"
+],
+[
+"pct:of sentences",
+1180,
+"118,000% of sentences"
+],
+[
+"pct:of sentences",
+5399,
+"539,900% of sentences"
+],
+[
+"pct:of sentences",
+5400,
+"540,000% of sentences"
+],
+[
+"pct:of sentences",
+70172,
+"7,017,200% of sentences"
+],
+[
+"pct:of sentences",
+172799,
+"17,279,900% of sentences"
+],
+[
+"pct:of sentences",
+172800,
+"17,280,000% of sentences"
+],
+[
+"pct:of sentences",
+1000000.5,
+"100,000,050% of sentences"
+],
+[
+"pct:of sentences",
+-5,
+"-500% of sentences"
+],
+[
+"pct:of sentences",
+-0.4,
+"-40% of sentences"
+],
+[
+"pct:of sentences",
+0.345,
+"35% of sentences"
+],
+[
+"pct:of sentences",
+0.7142857,
+"71% of sentences"
+],
+[
+"pct:of sentences",
+8.7,
+"870% of sentences"
+],
+[
+"pct:of sentences",
+0.6931471805599453,
+"69% of sentences"
+],
+[
+"pct:of sentences",
+8.700181192753352,
+"870% of sentences"
+],
+[
+"pct:of sentences",
+10.773776229848487,
+"1,077% of sentences"
+],
+[
+"pct:of sentences",
+14.5,
+"1,450% of sentences"
+],
+[
+"pct:of sentences",
+23.99,
+"2,399% of sentences"
+],
+[
+"pct:of sentences",
+-4.0,
+"-400% of sentences"
+],
+[
+"pct:of sentences",
+5.5,
+"550% of sentences"
+],
+[
+"pct:of sentences",
+29.9,
+"2,990% of sentences"
+],
+[
+"pct:of sentences",
+30.4,
+"3,040% of sentences"
+],
+[
+"pct:of sentences",
+59.99,
+"5,999% of sentences"
+],
+[
+"pct:of sentences",
+729,
+"72,900% of sentences"
+],
+[
+"pct:of sentences",
+730,
+"73,000% of sentences"
+],
+[
+"pct:of sentences",
+812,
+"81,200% of sentences"
+],
+[
+"pct:of sentences",
+4380,
+"438,000% of sentences"
+],
+[
+"pct:of sentences",
+null,
+"not available"
+],
+[
+"pct:of sentences",
+null,
+"not available"
+],
+[
+"utc_offset",
+0,
+"UTC+0"
+],
+[
+"utc_offset",
+0.5,
+"UTC+0:30"
+],
+[
+"utc_offset",
+1,
+"UTC+1"
+],
+[
+"utc_offset",
+1.5,
+"UTC+1:30"
+],
+[
+"utc_offset",
+2,
+"UTC+2"
+],
+[
+"utc_offset",
+7,
+"UTC+7"
+],
+[
+"utc_offset",
+12.75,
+"UTC+12:45"
+],
+[
+"utc_offset",
+59.5,
+"UTC+59:30"
+],
+[
+"utc_offset",
+89.5,
+"UTC+89:30"
+],
+[
+"utc_offset",
+90,
+"UTC+90"
+],
+[
+"utc_offset",
+1180,
+"UTC+1180"
+],
+[
+"utc_offset",
+5399,
+"UTC+5399"
+],
+[
+"utc_offset",
+5400,
+"UTC+5400"
+],
+[
+"utc_offset",
+70172,
+"UTC+70172"
+],
+[
+"utc_offset",
+172799,
+"UTC+172799"
+],
+[
+"utc_offset",
+172800,
+"UTC+172800"
+],
+[
+"utc_offset",
+1000000.5,
+"UTC+1000000:30"
+],
+[
+"utc_offset",
+-5,
+"UTC-5"
+],
+[
+"utc_offset",
+-0.4,
+"UTC-0:24"
+],
+[
+"utc_offset",
+0.345,
+"UTC+0:21"
+],
+[
+"utc_offset",
+0.7142857,
+"UTC+0:43"
+],
+[
+"utc_offset",
+8.7,
+"UTC+8:42"
+],
+[
+"utc_offset",
+0.6931471805599453,
+"UTC+0:42"
+],
+[
+"utc_offset",
+8.700181192753352,
+"UTC+8:42"
+],
+[
+"utc_offset",
+10.773776229848487,
+"UTC+10:46"
+],
+[
+"utc_offset",
+14.5,
+"UTC+14:30"
+],
+[
+"utc_offset",
+23.99,
+"UTC+23:59"
+],
+[
+"utc_offset",
+-4.0,
+"UTC-4"
+],
+[
+"utc_offset",
+5.5,
+"UTC+5:30"
+],
+[
+"utc_offset",
+29.9,
+"UTC+29:54"
+],
+[
+"utc_offset",
+30.4,
+"UTC+30:24"
+],
+[
+"utc_offset",
+59.99,
+"UTC+59:59"
+],
+[
+"utc_offset",
+729,
+"UTC+729"
+],
+[
+"utc_offset",
+730,
+"UTC+730"
+],
+[
+"utc_offset",
+812,
+"UTC+812"
+],
+[
+"utc_offset",
+4380,
+"UTC+4380"
+],
+[
+"utc_offset",
+null,
+"not available"
+],
+[
+"utc_offset",
+null,
+"not available"
+],
+[
+"yesno",
+0,
+"no"
+],
+[
+"yesno",
+0.5,
+"yes"
+],
+[
+"yesno",
+1,
+"yes"
+],
+[
+"yesno",
+1.5,
+"yes"
+],
+[
+"yesno",
+2,
+"yes"
+],
+[
+"yesno",
+7,
+"yes"
+],
+[
+"yesno",
+12.75,
+"yes"
+],
+[
+"yesno",
+59.5,
+"yes"
+],
+[
+"yesno",
+89.5,
+"yes"
+],
+[
+"yesno",
+90,
+"yes"
+],
+[
+"yesno",
+1180,
+"yes"
+],
+[
+"yesno",
+5399,
+"yes"
+],
+[
+"yesno",
+5400,
+"yes"
+],
+[
+"yesno",
+70172,
+"yes"
+],
+[
+"yesno",
+172799,
+"yes"
+],
+[
+"yesno",
+172800,
+"yes"
+],
+[
+"yesno",
+1000000.5,
+"yes"
+],
+[
+"yesno",
+-5,
+"no"
+],
+[
+"yesno",
+-0.4,
+"no"
+],
+[
+"yesno",
+0.345,
+"no"
+],
+[
+"yesno",
+0.7142857,
+"yes"
+],
+[
+"yesno",
+8.7,
+"yes"
+],
+[
+"yesno",
+0.6931471805599453,
+"yes"
+],
+[
+"yesno",
+8.700181192753352,
+"yes"
+],
+[
+"yesno",
+10.773776229848487,
+"yes"
+],
+[
+"yesno",
+14.5,
+"yes"
+],
+[
+"yesno",
+23.99,
+"yes"
+],
+[
+"yesno",
+-4.0,
+"no"
+],
+[
+"yesno",
+5.5,
+"yes"
+],
+[
+"yesno",
+29.9,
+"yes"
+],
+[
+"yesno",
+30.4,
+"yes"
+],
+[
+"yesno",
+59.99,
+"yes"
+],
+[
+"yesno",
+729,
+"yes"
+],
+[
+"yesno",
+730,
+"yes"
+],
+[
+"yesno",
+812,
+"yes"
+],
+[
+"yesno",
+4380,
+"yes"
+],
+[
+"yesno",
+null,
+"not available"
+],
+[
+"yesno",
+null,
+"not available"
+]
+]

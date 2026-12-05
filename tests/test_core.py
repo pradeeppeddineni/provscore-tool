@@ -153,14 +153,3 @@ def test_action_never_fails_the_check(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(action.Client, "fetch", boom)
     assert action.main() == 0
     assert "::warning::" in capsys.readouterr().out
-
-
-def test_fmt_g_rounds_half_up():
-    from provscore.cli import fmt_g
-    assert fmt_g(104.5) == "105"
-    assert fmt_g(17.2) == "17.2"
-    assert fmt_g(4327.0) == "4.33e+03"
-    assert fmt_g(0.5) == "0.5"
-    assert fmt_g(-2.25) == "-2.25"
-    assert fmt_g(0.00012345) == "0.000123"
-    assert fmt_g(1e-5) == "1e-05"

@@ -3,7 +3,7 @@
  *   npx provscore info
  *   npx provscore aggregate scores.csv [--band strong|weak] [--model live]   (CSV columns: score,repo) */
 import fs from "node:fs";
-import { NOTE, Scorer, scoreUrl } from "./scorer.js";
+import { EVIDENCE_NOTE, NOTE, Scorer, scoreUrl } from "./scorer.js";
 import { correctedShare } from "./aggregate.js";
 import { GitHubError } from "./github.js";
 import { pyRound } from "./py.js";
@@ -12,19 +12,6 @@ import { VERSION } from "./index.js";
 type J = any;
 const fix = (x: number, d: number) => pyRound(x, d).toFixed(d);
 const pyStr = (x: number) => (Number.isInteger(x) ? x.toFixed(1) : String(x));
-function fmtG(x: number, p = 3): string {
-  if (x === 0) return "0";
-  const exp = Math.floor(Math.log10(Math.abs(Number(x.toPrecision(p)))));
-  if (exp < -4 || exp >= p) {
-    let [m, e] = x.toExponential(p - 1).split("e");
-    if (m.includes(".")) m = m.replace(/0+$/, "").replace(/\.$/, "");
-    const n = parseInt(e, 10);
-    return `${m}e${n < 0 ? "-" : "+"}${String(Math.abs(n)).padStart(2, "0")}`;
-  }
-  let s = x.toFixed(Math.max(0, p - 1 - exp));
-  if (s.includes(".")) s = s.replace(/0+$/, "").replace(/\.$/, "");
-  return s;
-}
 const bar = (points: number, width = 18) => (points > 0 ? "+" : "-").repeat(Math.min(width, Math.trunc(pyRound(Math.abs(points) / 3))));
 const signed = (x: number, w: number, d: number) => {
   const s = (x >= 0 ? "+" : "") + fix(x, d);
@@ -38,8 +25,7 @@ export function printReport(r: J, top = 10, w: (s: string) => void = (s) => proc
   if (h) w(`  Held-out error rates of the strong band: finds ${fix(h.tpr_strong * 100, 0)}% of AI-assisted PRs, flags ${fix(h.fpr_strong * 100, 1)}% of human PRs.\n`);
   w(`\n  Top signals (points; +20 doubles the odds of AI help):\n`);
   for (const s of r.signals.filter((x: J) => x.available).slice(0, top)) {
-    const val = s.value === null ? "missing" : fmtG(s.value);
-    w(`   ${signed(s.points, 7, 1)}  ${bar(s.points).padEnd(18)} ${s.name}  [${val}]\n`);
+    w(`   ${signed(s.points, 7, 1)}  ${bar(s.points).padEnd(18)} ${s.name}  [${s.value_text}]\n`);
   }
   if (r.n_unavailable) w(`\n  ${r.n_unavailable} of ${r.n_signals} signals could not be measured here and count as 0 points.\n`);
   const ev = r.explicit_evidence;
@@ -47,7 +33,7 @@ export function printReport(r: J, top = 10, w: (s: string) => void = (s) => proc
   if (ev.self_declared) bits.push(`author's own AI answer: ${ev.self_declared}`);
   if (ev.traces.length) bits.push("tool traces: " + ev.traces.join("; "));
   if (ev.agent_branch_prefix) bits.push(`agent branch prefix: ${ev.agent_branch_prefix}/`);
-  if (bits.length) w("\n  Explicit evidence (not part of the score): " + bits.join(" | ") + "\n");
+  if (bits.length) w("\n  Explicit evidence (not part of the score): " + bits.join(" | ") + "\n  " + EVIDENCE_NOTE + "\n");
   for (const n of r.scope_notes || []) w(`  Note: ${n}\n`);
   w(`\n  ${NOTE}\n  model ${r.model_version}, fetched via ${r.fetch_mode}, ${r.api_calls} API call(s)\n\n`);
 }
@@ -58,7 +44,7 @@ const HELP = `usage: provscore [score] <PR URL> [--json] [--model live] [--token
 
 Explainable AI-involvement score for GitHub pull requests (aggregate use only).
 A GitHub token is optional (read from $GITHUB_TOKEN by default, never printed); without one, unauthenticated
-requests are used (about 60 per hour per IP; one PR costs 4 to 5, plus the .patch file, which does not count).`;
+requests are used (about 60 per hour per IP; one PR costs up to 5, usually 4 or 5, not counting the .patch file).`;
 
 function parseArgs(argv: string[]) {
   const pos: string[] = [];

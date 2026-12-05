@@ -253,405 +253,489 @@
 ],
 "signal_names": {
 "T1": {
-"name": "Em dash rate in body",
+"name": "Em dashes in description",
 "view": "text",
-"column": "tx_emdash_rate"
+"column": "tx_emdash_rate",
+"unit": "num:per 1,000 words"
 },
 "T2": {
-"name": "\"## Summary\" heading",
+"name": "Has a \"Summary\" heading",
 "view": "text",
-"column": "tx_h2_summary"
+"column": "tx_h2_summary",
+"unit": "yesno"
 },
 "T3": {
-"name": "\"## Test plan\"/Testing heading",
+"name": "Has a \"Test plan\" or \"Testing\" heading",
 "view": "text",
-"column": "tx_h2_testplan"
+"column": "tx_h2_testplan",
+"unit": "yesno"
 },
 "T4": {
-"name": "\"Root cause\" heading",
+"name": "Has a \"Root cause\", \"Problem\" or \"Changes\" style heading",
 "view": "text",
-"column": "tx_h_rootcause"
+"column": "tx_h_rootcause",
+"unit": "yesno"
 },
 "T5": {
-"name": "Bold lead-in bullets (\"**Fix:** ...\")",
+"name": "Bullets that start with a bold label",
 "view": "text",
-"column": "tx_bold_lead"
+"column": "tx_bold_lead",
+"unit": "pct:of lines"
 },
 "T6": {
-"name": "Curly quotes",
+"name": "Curly quotes in description",
 "view": "text",
-"column": "tx_curly_quote"
+"column": "tx_curly_quote",
+"unit": "num:per 1,000 words"
 },
 "T7": {
-"name": "Arrow characters (->, →)",
+"name": "Arrow characters in description",
 "view": "text",
-"column": "tx_arrow_rate"
+"column": "tx_arrow_rate",
+"unit": "num:per 1,000 words"
 },
 "T8": {
-"name": "\"not X but Y\" construction",
+"name": "\"Not X but Y\" phrases",
 "view": "text",
-"column": "tx_not_x_but_y"
+"column": "tx_not_x_but_y",
+"unit": "num"
 },
 "T9": {
-"name": "Number of headings",
+"name": "Headings in description",
 "view": "text",
-"column": "tx_n_headings"
+"column": "tx_n_headings",
+"unit": "num"
 },
 "T10": {
-"name": "Inline code density",
+"name": "Inline code in description",
 "view": "text",
-"column": "tx_code_inline"
+"column": "tx_code_inline",
+"unit": "num:per 1,000 words"
 },
 "T11": {
-"name": "LLM-favoured words (delve, comprehensive, ...)",
+"name": "Words often used by AI text (such as \"comprehensive\")",
 "view": "text",
-"column": "tx_aiword_rate"
+"column": "tx_aiword_rate",
+"unit": "num:per 1,000 words"
 },
 "T12": {
-"name": "En dash rate",
+"name": "En dashes in description",
 "view": "text",
-"column": "tx_endash_rate"
+"column": "tx_endash_rate",
+"unit": "num:per 1,000 words"
 },
 "T13": {
-"name": "Emoji rate",
+"name": "Emoji in description",
 "view": "text",
-"column": "tx_emoji_rate"
+"column": "tx_emoji_rate",
+"unit": "num:per 1,000 words"
 },
 "T14": {
-"name": "Emoji in headings",
+"name": "Emoji in a heading",
 "view": "text",
-"column": "tx_emoji_heading"
+"column": "tx_emoji_heading",
+"unit": "yesno"
 },
 "T15": {
-"name": "Share of bullet lines",
+"name": "Bullet lines",
 "view": "text",
-"column": "tx_bullet_frac"
+"column": "tx_bullet_frac",
+"unit": "pct:of lines"
 },
 "T16": {
-"name": "Bold text rate",
+"name": "Bold text in description",
 "view": "text",
-"column": "tx_bold_rate"
+"column": "tx_bold_rate",
+"unit": "num:per 1,000 words"
 },
 "T17": {
-"name": "Fenced code blocks",
+"name": "Code blocks in description",
 "view": "text",
-"column": "tx_code_blocks"
+"column": "tx_code_blocks",
+"unit": "num"
 },
 "T18": {
-"name": "Checkbox lines left after stripping",
+"name": "Checkbox lines left in description",
 "view": "text",
-"column": "tx_checkbox"
+"column": "tx_checkbox",
+"unit": "num"
 },
 "T19": {
-"name": "Links",
+"name": "Links in description",
 "view": "text",
-"column": "tx_links"
+"column": "tx_links",
+"unit": "num"
 },
 "T20": {
-"name": "Issue references",
+"name": "Issue references (#123)",
 "view": "text",
-"column": "tx_issue_refs"
+"column": "tx_issue_refs",
+"unit": "num"
 },
 "T21": {
 "name": "File paths mentioned",
 "view": "text",
-"column": "tx_file_paths"
+"column": "tx_file_paths",
+"unit": "num"
 },
 "T22": {
-"name": "Mean sentence length",
+"name": "Average sentence length",
 "view": "text",
-"column": "tx_sent_mean"
+"column": "tx_sent_mean",
+"unit": "num:words"
 },
 "T23": {
-"name": "Sentence-length spread",
+"name": "Sentence-length variation (standard deviation)",
 "view": "text",
-"column": "tx_sent_sd"
+"column": "tx_sent_sd",
+"unit": "num:words"
 },
 "T24": {
-"name": "Burstiness of sentence length",
+"name": "Sentence-length burstiness (standard deviation divided by mean)",
 "view": "text",
-"column": "tx_burst"
+"column": "tx_burst",
+"unit": "num2"
 },
 "T25": {
-"name": "Lines ending with colon",
+"name": "Lines ending with a colon",
 "view": "text",
-"column": "tx_colon_lines"
+"column": "tx_colon_lines",
+"unit": "pct:of lines"
 },
 "T26": {
-"name": "Body length",
+"name": "Description length",
 "view": "text",
-"column": "tx_len_chars"
+"column": "tx_len_chars",
+"unit": "chars_ln"
 },
 "T27": {
-"name": "Body line count",
+"name": "Description line count",
 "view": "text",
-"column": "tx_n_lines"
+"column": "tx_n_lines",
+"unit": "lines_ln"
 },
 "T28": {
 "name": "Title length",
 "view": "text",
-"column": "tx_title_len"
+"column": "tx_title_len",
+"unit": "num:words"
 },
 "T29": {
-"name": "Conventional-commit title (feat:, fix:)",
+"name": "Title in feat: or fix: style",
 "view": "text",
-"column": "tx_title_conv"
+"column": "tx_title_conv",
+"unit": "yesno"
 },
 "T30": {
-"name": "Capitalised title",
+"name": "Title starts with a capital letter",
 "view": "text",
-"column": "tx_title_cap"
+"column": "tx_title_cap",
+"unit": "yesno"
 },
 "T31": {
-"name": "Title ends with period",
+"name": "Title ends with a period",
 "view": "text",
-"column": "tx_title_period"
+"column": "tx_title_period",
+"unit": "yesno"
 },
 "T32": {
-"name": "Non-ASCII share",
+"name": "Non-ASCII characters",
 "view": "text",
-"column": "tx_nonascii"
+"column": "tx_nonascii",
+"unit": "num:per 1,000 characters"
 },
 "T33": {
-"name": "First person \"I\"",
+"name": "First-person words (I, my, me)",
 "view": "text",
-"column": "tx_first_person"
+"column": "tx_first_person",
+"unit": "num:per 1,000 words"
 },
 "T34": {
-"name": "\"we\" rate",
+"name": "\"We\", \"our\" and \"us\" words",
 "view": "text",
-"column": "tx_we_rate"
+"column": "tx_we_rate",
+"unit": "num:per 1,000 words"
 },
 "T35": {
-"name": "Lower-case sentence starts",
+"name": "Sentences starting in lower case",
 "view": "text",
-"column": "tx_lowercase_start"
+"column": "tx_lowercase_start",
+"unit": "pct:of sentences"
 },
 "T36": {
-"name": "Typo proxy",
+"name": "Casual spellings (dont, thx, plz)",
 "view": "text",
-"column": "tx_typo_proxy"
+"column": "tx_typo_proxy",
+"unit": "num:per 1,000 words"
 },
 "T37": {
 "name": "Exclamation marks",
 "view": "text",
-"column": "tx_exclaim"
+"column": "tx_exclaim",
+"unit": "num:per 1,000 words"
 },
 "T38": {
-"name": "Questions",
+"name": "Question marks",
 "view": "text",
-"column": "tx_question"
+"column": "tx_question",
+"unit": "num:per 1,000 words"
 },
 "T39": {
-"name": "Empty body",
+"name": "Empty description",
 "view": "text",
-"column": "tx_empty_body"
+"column": "tx_empty_body",
+"unit": "yesno"
 },
 "P7": {
-"name": "Commit timezone is UTC (+0000)",
+"name": "Commits stamped UTC (+0000)",
 "view": "process",
-"column": "pt_tz0"
+"column": "pt_tz0",
+"unit": "pct:of commits"
 },
 "P8": {
-"name": "Minimum gap between commits",
+"name": "Shortest gap between commits",
 "view": "process",
-"column": "pt_gap_min_s"
+"column": "pt_gap_min_s",
+"unit": "dur_s"
 },
 "P9": {
-"name": "Commits <60 s apart",
+"name": "Commit gaps under 1 minute",
 "view": "process",
-"column": "pt_gap_lt60"
+"column": "pt_gap_lt60",
+"unit": "pct:of gaps"
 },
 "P10": {
-"name": "Commits <5 min apart",
+"name": "Commit gaps under 5 minutes",
 "view": "process",
-"column": "pt_gap_lt300"
+"column": "pt_gap_lt300",
+"unit": "pct:of gaps"
 },
 "P11": {
-"name": "Median inter-commit gap",
+"name": "Typical (median) gap between commits",
 "view": "process",
-"column": "pt_gap_med_s"
+"column": "pt_gap_med_s",
+"unit": "dur_s"
 },
 "P12": {
-"name": "First commit -> PR open time",
+"name": "Time from first commit to opening the PR",
 "view": "process",
-"column": "pt_first_to_open_min"
+"column": "pt_first_to_open_min",
+"unit": "dur_min"
 },
 "P13": {
-"name": "Last commit -> PR open time",
+"name": "Time from last commit to opening the PR",
 "view": "process",
-"column": "pt_last_to_open_min"
+"column": "pt_last_to_open_min",
+"unit": "dur_min"
 },
 "P14": {
-"name": "Commit time span",
+"name": "Time between first and last commit",
 "view": "process",
-"column": "pt_span_min"
+"column": "pt_span_min",
+"unit": "dur_min"
 },
 "P15": {
-"name": "Commits after open",
+"name": "Commits made after the PR was opened",
 "view": "process",
-"column": "pt_after_open"
+"column": "pt_after_open",
+"unit": "pct:of commits"
 },
 "P16": {
-"name": "Lines written per minute",
+"name": "Lines added per minute of work",
 "view": "process",
-"column": "pt_lines_per_min"
+"column": "pt_lines_per_min",
+"unit": "num:lines per minute"
 },
 "P17": {
 "name": "Files per commit",
 "view": "process",
-"column": "pt_files_per_commit"
+"column": "pt_files_per_commit",
+"unit": "num:files per commit"
 },
 "P18": {
-"name": "Lines per commit",
+"name": "Lines added per commit",
 "view": "process",
-"column": "pt_add_per_commit"
+"column": "pt_add_per_commit",
+"unit": "num:lines per commit"
 },
 "P19": {
-"name": "Local-night commits",
+"name": "Commits made at night (local time)",
 "view": "process",
-"column": "pt_night"
+"column": "pt_night",
+"unit": "pct:of commits"
 },
 "P20": {
-"name": "Local commit hour",
+"name": "Typical commit time of day (local time)",
 "view": "process",
-"column": "pt_local_hour"
+"column": "pt_local_hour",
+"unit": "hour"
 },
 "P21": {
-"name": "Spread of commit hours",
+"name": "Different hours of the day with commits",
 "view": "process",
-"column": "pt_hour_spread"
+"column": "pt_hour_spread",
+"unit": "num:hours"
 },
 "P26": {
-"name": "Authored vs committed date gap (rebases/amend)",
+"name": "Delay between writing and committing (rebase or amend)",
 "view": "process",
-"column": "gq_auth_commit_gap_med_s"
+"column": "gq_auth_commit_gap_med_s",
+"unit": "dur_s"
 },
 "P27": {
-"name": "Opened as draft / ready-for-review flips",
+"name": "Times switched between draft and ready",
 "view": "process",
-"column": "gq_draft_flips"
+"column": "gq_draft_flips",
+"unit": "num"
 },
 "P28": {
-"name": "Bot reviewer present (Copilot/CodeRabbit)",
+"name": "Reviewed by a review bot (such as Copilot or CodeRabbit)",
 "view": "process",
-"column": "gq_bot_reviewed"
+"column": "gq_bot_reviewed",
+"unit": "yesno"
 },
 "A6": {
-"name": "No association",
+"name": "Author has no tie to the repository",
 "view": "process",
-"column": "as_NONE"
+"column": "as_NONE",
+"unit": "yesno"
 },
 "A7": {
-"name": "Member",
+"name": "Author is an organization member",
 "view": "process",
-"column": "as_MEMBER"
+"column": "as_MEMBER",
+"unit": "yesno"
 },
 "A8": {
-"name": "Prior contributor",
+"name": "Author has contributed before",
 "view": "process",
-"column": "as_CONTRIBUTOR"
+"column": "as_CONTRIBUTOR",
+"unit": "yesno"
 },
 "A9": {
-"name": "Account age at PR (GraphQL createdAt)",
+"name": "Author account age when the PR was opened",
 "view": "process",
-"column": "gq_account_age_days"
+"column": "gq_account_age_days",
+"unit": "age_days"
 },
 "P32": {
-"name": "Share of commits rewritten (committed >60 s after authored)",
+"name": "Commits rewritten after writing (amend or rebase)",
 "view": "process",
-"column": "gq_frac_rewritten"
+"column": "gq_frac_rewritten",
+"unit": "pct:of commits"
 },
 "P33": {
-"name": "First authored commit -> PR open (GraphQL)",
+"name": "Time from first commit to opening the PR (author dates)",
 "view": "process",
-"column": "gq_first_commit_to_open_min"
+"column": "gq_first_commit_to_open_min",
+"unit": "dur_min"
 },
 "P34": {
-"name": "Authored commit span (GraphQL)",
+"name": "Time between first and last commit (author dates)",
 "view": "process",
-"column": "gq_commit_span_min"
+"column": "gq_commit_span_min",
+"unit": "dur_min"
 },
 "P35": {
-"name": "Commits added after open",
+"name": "Commits added after the PR was opened",
 "view": "process",
-"column": "gq_commits_after_open"
+"column": "gq_commits_after_open",
+"unit": "num"
 },
 "P36": {
-"name": "Commits (GraphQL)",
+"name": "Number of commits",
 "view": "process",
-"column": "gq_n_commits"
+"column": "gq_n_commits",
+"unit": "num"
 },
 "P37": {
-"name": "Force-push events (GraphQL timeline)",
+"name": "Force-pushes",
 "view": "process",
-"column": "gq_force_push"
+"column": "gq_force_push",
+"unit": "num"
 },
 "P38": {
-"name": "Opened as draft then marked ready",
+"name": "Opened as draft, then marked ready",
 "view": "process",
-"column": "gq_ready_for_review"
+"column": "gq_ready_for_review",
+"unit": "yesno"
 },
 "P39": {
-"name": "Author comments/reviews",
+"name": "Comments and reviews by the author",
 "view": "process",
-"column": "gq_n_author_msgs"
+"column": "gq_n_author_msgs",
+"unit": "num"
 },
 "P40": {
-"name": "Human non-author comments/reviews",
+"name": "Comments and reviews by other people (not bots)",
 "view": "process",
-"column": "gq_n_other_msgs"
+"column": "gq_n_other_msgs",
+"unit": "num"
 },
 "P41": {
-"name": "Author reply latency to human review (GraphQL)",
+"name": "Typical time for the author to reply to a reviewer",
 "view": "process",
-"column": "gq_reply_med_s"
+"column": "gq_reply_med_s",
+"unit": "dur_s"
 },
 "P42": {
-"name": "Share of author replies <2 min (GraphQL)",
+"name": "Author replies sent within 2 minutes",
 "view": "process",
-"column": "gq_reply_lt120"
+"column": "gq_reply_lt120",
+"unit": "pct:of replies"
 },
 "A21": {
-"name": "Repo owner",
+"name": "Author owns the repository",
 "view": "process",
-"column": "as_OWNER"
+"column": "as_OWNER",
+"unit": "yesno"
 },
 "A22": {
-"name": "Collaborator",
+"name": "Author is a collaborator",
 "view": "process",
-"column": "as_COLLABORATOR"
+"column": "as_COLLABORATOR",
+"unit": "yesno"
 },
 "P49": {
-"name": "Commits in patch",
+"name": "Commits in the PR",
 "view": "process",
-"column": "pt_n"
+"column": "pt_n",
+"unit": "num"
 },
 "P50": {
-"name": "Lines added (patch)",
+"name": "Lines added",
 "view": "process",
-"column": "pt_add"
+"column": "pt_add",
+"unit": "num:lines"
 },
 "P51": {
-"name": "Files touched (patch)",
+"name": "Files changed",
 "view": "process",
-"column": "pt_files"
+"column": "pt_files",
+"unit": "num:files"
 },
 "P52": {
-"name": "Median commit UTC offset",
+"name": "Typical commit time zone",
 "view": "process",
-"column": "pt_tz"
+"column": "pt_tz",
+"unit": "utc_offset"
 },
 "P53": {
-"name": "Commit subject length (patch)",
+"name": "Commit title length (average)",
 "view": "process",
-"column": "pt_subj_len"
+"column": "pt_subj_len",
+"unit": "num:characters"
 },
 "P54": {
-"name": "Commit body lines (patch)",
+"name": "Commit message body lines (average)",
 "view": "process",
-"column": "pt_body_lines"
+"column": "pt_body_lines",
+"unit": "num:lines per commit"
 }
+},
+"signal_groups": {
+"text": "Writing style",
+"process": "How the PR was made"
 }
 },
 "live": {

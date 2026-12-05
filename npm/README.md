@@ -21,7 +21,7 @@ node dist/cli.js https://github.com/OWNER/REPO/pull/123
 Node.js 20 or newer. The built package has no runtime dependencies, no Python and no language model.
 
 - `--json` prints everything, including all signals.
-- Without a token it uses GitHub's public API. That allows about 60 requests per hour per address, and one PR needs 4 to 5 API requests.
+- Without a token it uses GitHub's public API. That allows about 60 requests per hour per address, and one PR needs up to 5 API requests (usually 4 or 5), not counting the `.patch` file.
   The `.patch` file comes from GitHub's public patch server and does not count against that limit.
 - If `GITHUB_TOKEN` is set, it uses 2 API requests per PR instead (one GraphQL query and the `.patch` file). The token is never printed or stored.
   Use `--no-token` to ignore it, or `--token-env NAME` to read a different variable.

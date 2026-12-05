@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "provscore"
-version = "0.1.1"
+version = "0.1.2"
 description = "Explainable scorer for AI involvement in GitHub pull requests, for error-corrected aggregate estimates only"
 readme = "README.md"
 license = "Apache-2.0"

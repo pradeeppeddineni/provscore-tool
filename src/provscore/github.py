@@ -3,7 +3,7 @@
 Two ways to fetch, same output:
   * token given (for example GITHUB_TOKEN inside a GitHub Action): one GraphQL query plus the PR's .patch file.
   * no token (the public demo): the REST API without authentication (GitHub allows about 60 requests per hour per IP;
-    one PR costs 4 to 5 requests) plus the public .patch file, which does not count against that limit.
+    one PR costs up to 5 requests, usually 4 or 5) plus the public .patch file, which does not count against that limit.
 Contributor logins are used only in memory, to tell the author's own comments from other people's. They are never
 returned, stored or printed."""
 import re

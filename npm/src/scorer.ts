@@ -7,17 +7,20 @@ import * as textclean from "./textclean.js";
 import { Features, PRRecord, allFeatures, unavailableColumns } from "./features.js";
 import { interp, pyRound, searchRight } from "./py.js";
 import { Client, parsePrUrl } from "./github.js";
+import { formatValue } from "./display.js";
 
 type J = any;
 export const BAND_TEXT: Record<string, string> = { strong: "Strong signal", weak: "Weak signal", none: "No clear signal" };
+export const EVIDENCE_NOTE = "The score does not look for these, so a PR with a tool trace can still score low.";
 export const NOTE = "This score estimates AI involvement for counting across many PRs. It is often wrong for a single PR " +
   "and must not be used to judge, reject, or sanction anyone.";
 const MODELS: Record<string, J> = { live: LIVE };
 
-export interface SignalRow { id: string; name: string; view: string | null; column: string; value: number | null; points: number; available: boolean }
+export interface SignalRow { id: string; name: string; view: string | null; group: string | null; unit: string | null; column: string; value: number | null;
+  value_text: string; points: number; available: boolean }
 
 export class Scorer {
-  W: J; version: string; thr: Record<string, number>; k: number; names: J; heldout: J;
+  W: J; version: string; thr: Record<string, number>; k: number; names: J; groups: Record<string, string>; heldout: J;
   constructor(model: string | J = "live") {
     this.W = typeof model === "string" ? MODELS[model] : model;
     if (!this.W) throw new Error(`unknown model '${model}' (use live, or pass a model object)`);
@@ -25,6 +28,7 @@ export class Scorer {
     this.thr = this.W.thresholds;
     this.k = this.W.pdo / Math.log(2);
     this.names = rules.signal_names;
+    this.groups = rules.signal_groups;
     this.heldout = ((HELDOUT as J) || {})[this.version] ?? null;
   }
   band(s: number): "strong" | "weak" | "none" {
@@ -37,7 +41,8 @@ export class Scorer {
       const col: string = w.column;
       const meta = this.names[sid] || {};
       if (unavailable.has(col)) {
-        rows.push({ id: sid, name: meta.name ?? col, view: meta.view ?? null, column: col, value: null, points: 0.0, available: false });
+        rows.push({ id: sid, name: meta.name ?? col, view: meta.view ?? null, group: this.groups[meta.view] ?? null, unit: meta.unit ?? null,
+          column: col, value: null, value_text: formatValue(meta.unit, null), points: 0.0, available: false });
         continue;
       }
       const raw = f[col];
@@ -46,8 +51,9 @@ export class Scorer {
       let pts = 0.0;
       for (const d of w.bins) if (d.bin === b) pts = d.points;
       tot += pts;
-      rows.push({ id: sid, name: meta.name ?? col, view: meta.view ?? null, column: col, value: isNaN(x) ? null : x,
-        points: pyRound(pts, 2), available: true });
+      const v = isNaN(x) ? null : x;
+      rows.push({ id: sid, name: meta.name ?? col, view: meta.view ?? null, group: this.groups[meta.view] ?? null, unit: meta.unit ?? null,
+        column: col, value: v, value_text: formatValue(meta.unit, v), points: pyRound(pts, 2), available: true });
     }
     const logit = this.W.intercept + tot / this.k;
     const s = 100 * interp(logit, this.W.calibration.x, this.W.calibration.y);

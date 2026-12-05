@@ -1,7 +1,7 @@
 /**
  * Fetches one PR and normalises it into the record the feature code expects (port of provscore/github.py).
  *  - token given: one GraphQL query plus the PR's .patch via the API
- *  - no token: the REST API without authentication (about 60 requests per hour per IP; one PR costs 4 to 5)
+ *  - no token: the REST API without authentication (about 60 requests per hour per IP; one PR costs up to 5, usually 4 or 5)
  *    plus the public .patch file, which does not count against that limit.
  * Logins are compared in memory only and are never returned, stored or printed.
  */

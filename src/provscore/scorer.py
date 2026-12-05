@@ -6,6 +6,7 @@ import numpy as np
 import yaml
 
 from . import textclean
+from .display import format_value
 from .features import all_features, unavailable_columns
 from .rules import DATA, rules
 
@@ -14,6 +15,7 @@ BAND_TEXT = {
     "weak": "Weak signal",
     "none": "No clear signal",
 }
+EVIDENCE_NOTE = "The score does not look for these, so a PR with a tool trace can still score low."
 NOTE = ("This score estimates AI involvement for counting across many PRs. It is often wrong for a single PR "
         "and must not be used to judge, reject, or sanction anyone.")
 
@@ -39,6 +41,7 @@ class Scorer:
         self.thr = self.W["thresholds"]
         self.k = self.W["pdo"] / np.log(2)
         self.names = rules()["signal_names"]
+        self.groups = rules()["signal_groups"]
         self.heldout = _eval_stats(self.version)
         c = self.W["calibration"]
         self._cx, self._cy = np.array(c["x"]), np.array(c["y"])
@@ -53,7 +56,8 @@ class Scorer:
             col = w["column"]
             meta = self.names.get(sid, {})
             if col in unavailable:
-                rows.append(dict(id=sid, name=meta.get("name", col), view=meta.get("view"), column=col, value=None,
+                rows.append(dict(id=sid, name=meta.get("name", col), view=meta.get("view"), group=self.groups.get(meta.get("view")),
+                                 unit=meta.get("unit"), column=col, value=None, value_text=format_value(meta.get("unit"), None),
                                  points=0.0, available=False))
                 continue
             x = f.get(col)
@@ -62,8 +66,10 @@ class Scorer:
             P = {d["bin"]: d["points"] for d in w["bins"]}
             pts = float(P.get(b, 0.0))
             tot += pts
-            rows.append(dict(id=sid, name=meta.get("name", col), view=meta.get("view"), column=col,
-                             value=None if np.isnan(x) else x, points=round(pts, 2), available=True))
+            v = None if np.isnan(x) else x
+            rows.append(dict(id=sid, name=meta.get("name", col), view=meta.get("view"), group=self.groups.get(meta.get("view")),
+                             unit=meta.get("unit"), column=col, value=v, value_text=format_value(meta.get("unit"), v),
+                             points=round(pts, 2), available=True))
         logit = self.W["intercept"] + tot / self.k
         s = float(100 * np.interp(logit, self._cx, self._cy))
         rows.sort(key=lambda r: -abs(r["points"]))

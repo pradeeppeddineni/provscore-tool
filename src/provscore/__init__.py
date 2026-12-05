@@ -2,6 +2,6 @@
 
 Scores are for error-corrected estimates over many PRs. They must never be used to judge,
 reject, or sanction an individual PR or contributor."""
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 from .scorer import Scorer, load_model  # noqa: E402,F401
