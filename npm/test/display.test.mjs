@@ -55,6 +55,8 @@ test("saved demo examples agree with the Node.js formatter and the live model ve
   }
 });
 
-test("explicit-evidence note text is the same as in the Python package", () => {
+test("explicit-evidence and points notes are the same as in the Python package", () => {
   assert.equal(P.EVIDENCE_NOTE, "The score does not look for these, so a PR with a tool trace can still score low.");
+  assert.equal(P.POINTS_NOTE, "Points are raw log-odds before calibration: +20 raw points doubles the odds of AI help. " +
+    "The 0 to 100 score comes from an isotonic calibration of the total, so the points do not add up to the score.");
 });

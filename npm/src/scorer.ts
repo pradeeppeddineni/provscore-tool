@@ -1,4 +1,4 @@
-/** Applies a scorecard (port of provscore/scorer.py): signal value -> bin -> points (20 points = odds x2),
+/** Applies a scorecard (port of provscore/scorer.py): signal value -> bin -> raw points (20 raw points = odds x2, before calibration),
  * total -> isotonic calibration -> 0-100 score -> band. */
 import LIVE from "./data/live.json" with { type: "json" };
 import HELDOUT from "./data/heldout_eval.json" with { type: "json" };
@@ -11,6 +11,8 @@ import { formatValue } from "./display.js";
 
 type J = any;
 export const BAND_TEXT: Record<string, string> = { strong: "Strong signal", weak: "Weak signal", none: "No clear signal" };
+export const POINTS_NOTE = "Points are raw log-odds before calibration: +20 raw points doubles the odds of AI help. " +
+  "The 0 to 100 score comes from an isotonic calibration of the total, so the points do not add up to the score.";
 export const EVIDENCE_NOTE = "The score does not look for these, so a PR with a tool trace can still score low.";
 export const NOTE = "This score estimates AI involvement for counting across many PRs. It is often wrong for a single PR " +
   "and must not be used to judge, reject, or sanction anyone.";

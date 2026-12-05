@@ -8,7 +8,7 @@ import pytest
 from provscore import action, cli
 from provscore.display import format_value
 from provscore.rules import rules
-from provscore.scorer import EVIDENCE_NOTE, Scorer
+from provscore.scorer import EVIDENCE_NOTE, POINTS_NOTE, Scorer
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -93,6 +93,7 @@ def test_cli_and_action_text():
     assert f"[{top['value_text']}]" in out
     body = action.render(r)
     assert "| Signal | Value | Points |" in body and EVIDENCE_NOTE in body
+    assert POINTS_NOTE in out and POINTS_NOTE in body and "raw points" in POINTS_NOTE and "\u2014" not in POINTS_NOTE
 
 
 def test_demo_examples_file():

@@ -1,4 +1,4 @@
-"""Applies a scorecard: each signal value falls into a bin, each bin has points (20 points = odds x2),
+"""Applies a scorecard: each signal value falls into a bin, each bin has raw points (20 raw points = odds x2, before calibration),
 the total maps through the isotonic calibration curve to a 0-100 score, and the score falls into a band."""
 import os
 
@@ -15,6 +15,8 @@ BAND_TEXT = {
     "weak": "Weak signal",
     "none": "No clear signal",
 }
+POINTS_NOTE = ("Points are raw log-odds before calibration: +20 raw points doubles the odds of AI help. "
+               "The 0 to 100 score comes from an isotonic calibration of the total, so the points do not add up to the score.")
 EVIDENCE_NOTE = "The score does not look for these, so a PR with a tool trace can still score low."
 NOTE = ("This score estimates AI involvement for counting across many PRs. It is often wrong for a single PR "
         "and must not be used to judge, reject, or sanction anyone.")

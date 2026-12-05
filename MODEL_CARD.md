@@ -27,8 +27,9 @@ It is built for **error-corrected estimates over many PRs**. It must **not** be 
 
 Each signal (for example description length, share of bullet lines, commit-message body length, commit timing,
 reply speed, account age) is cut into at most 5 bins. Each bin has a smoothed weight-of-evidence value; a ridge
-logistic regression with class-balanced weights combines them; points are scaled so that **+20 points doubles the
-odds** of AI help; isotonic regression on out-of-fold scores maps the total to a score from 0 to 100. The *strong*
+logistic regression with class-balanced weights combines them; points are raw log-odds before calibration, scaled
+so that **+20 raw points doubles the odds** of AI help; isotonic regression on out-of-fold scores then maps the total to
+a score from 0 to 100, so the points do not add up to the score. The *strong*
 band starts where 1% of human training PRs scored higher, the *weak* band where 5% did.
 
 - **Developed by:** Pradeep Peddineni

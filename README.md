@@ -40,11 +40,12 @@ Example output (shortened):
   OWNER/REPO#123   (MERGED, opened 2026-09-17)
   Score: 80.4 / 100   Band: Weak signal  (strong >= 91.9, weak >= 65.7)
 
-  Top signals (points; +20 doubles the odds of AI help):
+  Top signals (raw points before calibration):
      +41.1  ++++++++++++++     Commit message body lines (average)  [22 lines per commit]
      +29.7  ++++++++++         Description length  [2,489 characters]
      -15.4  -----              Has a "Root cause", "Problem" or "Changes" style heading  [yes]
      -13.8  -----              Comments and reviews by other people (not bots)  [2]
+  Points are raw log-odds before calibration: +20 raw points doubles the odds of AI help. The 0 to 100 score comes from an isotonic calibration of the total, so the points do not add up to the score.
 ```
 
 - `--json` prints everything, including all signals.
@@ -106,8 +107,10 @@ the Action never checks out or runs the PR's code; it only reads PR data through
    (Explicit evidence such as a tool footer or the author's own "AI used: yes/no" answer is shown separately
    and never changes the score.)
 3. **Bin and add points.** Each signal value falls into a bin. Each bin has points learned from labelled PRs
-   (weight of evidence combined by a ridge logistic regression). **+20 points doubles the odds** of AI help.
-4. **Calibrate.** The total goes through an isotonic calibration curve to give a score from 0 to 100.
+   (weight of evidence combined by a ridge logistic regression). Points are raw log-odds before calibration:
+   **+20 raw points doubles the odds** of AI help.
+4. **Calibrate.** The total goes through an isotonic calibration curve to give a score from 0 to 100, so the points
+   do not add up to the score.
 5. **Band.** *Strong* starts at the score above which only 1% of human training PRs fell; *weak* at 5%.
 
 Every threshold, bin edge and point value is in plain YAML under `src/provscore/data/`.

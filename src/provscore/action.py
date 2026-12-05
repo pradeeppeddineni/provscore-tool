@@ -7,7 +7,7 @@ import sys
 import requests
 
 from .github import API, UA, Client, GitHubError
-from .scorer import EVIDENCE_NOTE, NOTE, Scorer
+from .scorer import EVIDENCE_NOTE, NOTE, POINTS_NOTE, Scorer
 
 from .github import OWN_MARKER as MARKER
 
@@ -38,7 +38,7 @@ def render(r):
     for n in r.get("scope_notes") or []:
         lines += ["", f"_Note: {n}_"]
     lines += ["", f"> **Please read:** {NOTE} Use it to estimate AI use across many PRs, with error correction.",
-              "", f"<sub>+20 points doubles the odds of AI help. Model `{r['model_version']}`. "
+              "", f"<sub>{POINTS_NOTE} Model `{r['model_version']}`. "
               "[How it works](https://github.com/pradeeppeddineni/provscore-tool#how-the-score-works)</sub>"]
     return "\n".join(lines)
 

@@ -75,8 +75,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;ba
     <ol>
       <li>Your browser reads public data about the PR from GitHub: the title and description, the commits in its <code>.patch</code> file, the comment timeline, the branch name and the author's account age. Logins are used only in memory, to tell the author's own comments from other people's.</li>
       <li>Words that would give the answer away are removed first: AI disclosure sections, checkboxes, tool names and "Generated with" footers. So text signals measure writing style only.</li>
-      <li>Each of 80 signals falls into a bin, and each bin has points learned from 125,843 labelled PRs. +20 points doubles the odds of AI help.</li>
-      <li>The points add up, and a calibration curve turns the total into a score from 0 to 100.</li>
+      <li>Each of 80 signals falls into a bin, and each bin has raw points (log-odds before calibration) learned from 125,843 labelled PRs. +20 raw points doubles the odds of AI help.</li>
+      <li>The points add up to a raw total, and an isotonic calibration curve turns that total into the score from 0 to 100. So the points do not add up to the score.</li>
       <li><b>Strong</b> band: the score above which only 1% of human training PRs fell. <b>Weak</b>: the 5% level.</li>
     </ol>
     <h3>What it is for</h3>
@@ -148,7 +148,7 @@ function card(r){
   <div class="scale" style="${grad}"><div class="dot" style="left:${r.score}%"></div></div>
   <div class="scl"><span class="l0">0</span><span class="m" style="left:${w}%">weak from ${w}</span><span class="m" style="left:${st}%;transform:translateX(-100%);padding-right:4px">strong from ${st}</span><span class="l1">100</span></div>
   <div class="h">What moved the score</div><div class="axis"><div></div><div class="lr"><span>&larr; toward human</span><span>toward AI help &rarr;</span></div><div></div></div>${bars}
-  <div class="legend">Points: +20 doubles the odds of AI help, &minus;20 halves them. Blue pushes toward AI help, grey toward human.${unav}</div>${evh}${notes}
+  <div class="legend">Points are raw log-odds before calibration: +20 raw points doubles the odds of AI help, &minus;20 halves them. The 0 to 100 score comes from an isotonic calibration of the total, so the points do not add up to the score. Blue pushes toward AI help, grey toward human.${unav}</div>${evh}${notes}
   <div class="note"><b>Please read.</b> ${rates}So this score is often wrong for a single PR. It is built to estimate AI use across many PRs, with error correction, and must not be used to judge, reject, or sanction anyone.</div>
   <div class="legend">Model <code>${esc(r.model_version)}</code>${r._saved?" · saved example result, no GitHub request used":""}${r._cached?" · from your browser cache":""}${remaining!==null&&!r._saved?` · GitHub requests left this hour from your network: ${remaining}`:""}</div></div>`;
 }

@@ -1,4 +1,4 @@
-export { Scorer, scoreUrl, NOTE, EVIDENCE_NOTE, BAND_TEXT } from "./scorer.js";
+export { Scorer, scoreUrl, NOTE, EVIDENCE_NOTE, POINTS_NOTE, BAND_TEXT } from "./scorer.js";
 export { formatValue } from "./display.js";
 export { Client, parsePrUrl, normalizeRest, normalizeGraphql, GitHubError, NotFound, RateLimited, OWN_MARKER } from "./github.js";
 export { prepare, stripDecl, cleanText, declaration, traces } from "./textclean.js";

@@ -3,7 +3,7 @@
  *   npx provscore info
  *   npx provscore aggregate scores.csv [--band strong|weak] [--model live]   (CSV columns: score,repo) */
 import fs from "node:fs";
-import { EVIDENCE_NOTE, NOTE, Scorer, scoreUrl } from "./scorer.js";
+import { EVIDENCE_NOTE, NOTE, POINTS_NOTE, Scorer, scoreUrl } from "./scorer.js";
 import { correctedShare } from "./aggregate.js";
 import { GitHubError } from "./github.js";
 import { pyRound } from "./py.js";
@@ -23,10 +23,11 @@ export function printReport(r: J, top = 10, w: (s: string) => void = (s) => proc
   w(`  Score: ${fix(r.score, 1)} / 100   Band: ${r.band_label}  (strong >= ${pyStr(r.thresholds.strong)}, weak >= ${pyStr(r.thresholds.weak)})\n`);
   const h = r.heldout_error_rates;
   if (h) w(`  Held-out error rates of the strong band: finds ${fix(h.tpr_strong * 100, 0)}% of AI-assisted PRs, flags ${fix(h.fpr_strong * 100, 1)}% of human PRs.\n`);
-  w(`\n  Top signals (points; +20 doubles the odds of AI help):\n`);
+  w(`\n  Top signals (raw points before calibration):\n`);
   for (const s of r.signals.filter((x: J) => x.available).slice(0, top)) {
     w(`   ${signed(s.points, 7, 1)}  ${bar(s.points).padEnd(18)} ${s.name}  [${s.value_text}]\n`);
   }
+  w(`  ${POINTS_NOTE}\n`);
   if (r.n_unavailable) w(`\n  ${r.n_unavailable} of ${r.n_signals} signals could not be measured here and count as 0 points.\n`);
   const ev = r.explicit_evidence;
   const bits: string[] = [];

@@ -6,7 +6,7 @@ import os
 import sys
 
 from . import __version__
-from .scorer import EVIDENCE_NOTE, NOTE, Scorer, score_url
+from .scorer import EVIDENCE_NOTE, NOTE, POINTS_NOTE, Scorer, score_url
 
 
 def _bar(points, width=18):
@@ -22,9 +22,10 @@ def print_report(r, top=10, out=sys.stdout):
     if h:
         w(f"  Held-out error rates of the strong band: finds {h['tpr_strong']*100:.0f}% of AI-assisted PRs, "
           f"flags {h['fpr_strong']*100:.1f}% of human PRs.\n")
-    w(f"\n  Top signals (points; +20 doubles the odds of AI help):\n")
+    w(f"\n  Top signals (raw points before calibration):\n")
     for s in [x for x in r["signals"] if x["available"]][:top]:
         w(f"   {s['points']:+7.1f}  {_bar(s['points']):<18} {s['name']}  [{s['value_text']}]\n")
+    w(f"  {POINTS_NOTE}\n")
     if r["n_unavailable"]:
         w(f"\n  {r['n_unavailable']} of {r['n_signals']} signals could not be measured here and count as 0 points.\n")
     ev = r["explicit_evidence"]
